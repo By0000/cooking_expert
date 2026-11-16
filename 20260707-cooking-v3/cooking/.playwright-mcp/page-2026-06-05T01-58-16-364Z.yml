@@ -1,0 +1,206 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - heading "MCP视觉检查导出3" [level=1] [ref=e3]
+    - generic [ref=e4]: 导出时间：2026-06-05 09:58:05 · 菜谱数量：1
+  - main [ref=e5]:
+    - navigation [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]: 麻婆豆腐
+        - button "图谱" [ref=e9] [cursor=pointer]
+        - button "文本" [ref=e10] [cursor=pointer]
+        - button "JSON" [ref=e11] [cursor=pointer]
+    - article [ref=e13]:
+      - generic [ref=e14]:
+        - heading "麻婆豆腐" [level=2] [ref=e15]
+        - generic [ref=e16]:
+          - text: "ID:"
+          - code [ref=e17]: dish_mapo_tofu
+      - generic [ref=e18]:
+        - heading "上下分层知识图谱" [level=3] [ref=e19]
+        - img "麻婆豆腐分层知识图谱" [ref=e22]:
+          - generic [ref=e23]: L0 菜品
+          - generic [ref=e24]: L1 标签
+          - generic [ref=e25]: L2 阶段
+          - generic [ref=e26]: L3 抽象步骤
+          - generic [ref=e27]: L4 具体步骤
+          - generic [ref=e28]: 状态 输入 / 输出状态
+          - generic "标签" [ref=e29]
+          - generic "标签" [ref=e30]
+          - generic "标签"
+          - generic "标签" [ref=e31]
+          - generic "标签" [ref=e32]
+          - generic "标签" [ref=e33]
+          - generic "标签" [ref=e34]
+          - generic "阶段" [ref=e35]
+          - generic "阶段" [ref=e36]
+          - generic "阶段" [ref=e37]
+          - generic "阶段" [ref=e38]
+          - generic "抽象" [ref=e39]
+          - generic "抽象" [ref=e40]
+          - generic "抽象" [ref=e41]
+          - generic "抽象" [ref=e42]
+          - generic "抽象" [ref=e43]
+          - generic "抽象" [ref=e44]
+          - generic "抽象" [ref=e45]
+          - generic "抽象" [ref=e46]
+          - generic "步骤"
+          - generic "输入"
+          - generic "输出"
+          - generic "步骤" [ref=e47]
+          - generic "输入" [ref=e48]
+          - generic "输出"
+          - generic "步骤" [ref=e49]
+          - generic "输入" [ref=e50]
+          - generic "输出" [ref=e51]
+          - generic "步骤" [ref=e52]
+          - generic "输入" [ref=e53]
+          - generic "输出"
+          - generic "步骤" [ref=e54]
+          - generic "输入" [ref=e55]
+          - generic "输出" [ref=e56]
+          - generic "步骤" [ref=e57]
+          - generic "输入"
+          - generic "输出"
+          - generic "步骤" [ref=e58]
+          - generic "输入" [ref=e59]
+          - generic "输出" [ref=e60]
+          - generic "步骤"
+          - generic "输入" [ref=e61]
+          - generic "输出" [ref=e62]
+          - generic "步骤"
+          - generic "输入" [ref=e63]
+          - generic "输出" [ref=e64]
+          - generic "步骤" [ref=e65]
+          - generic "输入" [ref=e66]
+          - generic "输出" [ref=e67]
+          - generic "步骤" [ref=e68]
+          - generic "输入" [ref=e69]
+          - generic "输出" [ref=e70]
+          - generic "步骤" [ref=e71]
+          - generic "输入" [ref=e72]
+          - generic "输出" [ref=e73]
+          - generic "步骤" [ref=e74]
+          - generic "输入" [ref=e75]
+          - generic "输出" [ref=e76]
+          - generic "步骤" [ref=e77]
+          - generic "输入" [ref=e78]
+          - generic "输出" [ref=e79]
+          - generic "步骤" [ref=e80]
+          - generic "输入" [ref=e81]
+          - generic "输出" [ref=e82]
+          - generic "步骤" [ref=e83]
+          - generic "输入" [ref=e84]
+          - generic "输出" [ref=e85]
+          - generic "步骤" [ref=e86]
+          - generic "输入" [ref=e87]
+          - generic "输出" [ref=e88]
+          - generic "步骤" [ref=e89]
+          - generic "输入" [ref=e90]
+          - generic "输出" [ref=e91]
+          - generic "步骤" [ref=e92]
+          - generic "输入" [ref=e93]
+          - generic "输出" [ref=e94]
+          - generic "麻婆豆腐" [ref=e95]:
+            - generic: 麻婆豆腐
+          - generic "口味:麻辣" [ref=e97]:
+            - generic: 口味:麻辣
+          - generic "场景:下饭" [ref=e99]:
+            - generic: 场景:下饭
+          - generic "场景:家常" [ref=e101]:
+            - generic: 场景:家常
+          - generic "烹饪方式:炒" [ref=e103]:
+            - generic: 烹饪方式:炒
+          - generic "菜系:川菜" [ref=e105]:
+            - generic: 菜系:川菜
+          - generic "难度:中等" [ref=e107]:
+            - generic: 难度:中等
+          - generic "难度:低" [ref=e109]:
+            - generic: 难度:低
+          - generic "1. 备菜" [ref=e111]:
+            - generic: 1. 备菜
+          - generic "2. 烹制" [ref=e113]:
+            - generic: 2. 烹制
+          - generic "3. 调味" [ref=e115]:
+            - generic: 3. 调味
+          - generic "4. 美化" [ref=e117]:
+            - generic: 4. 美化
+          - generic "豆腐焯水去豆腥" [ref=e119]:
+            - generic: 豆腐焯水去豆腥
+          - generic "豆腐沥干切块" [ref=e121]:
+            - generic: 豆腐沥干切块
+          - generic "小葱切葱花" [ref=e123]:
+            - generic: 小葱切葱花
+          - generic "牛肉末煸炒散开变色" [ref=e125]:
+            - generic: 牛肉末煸炒散开变色
+          - generic "加豆瓣酱炒出红油" [ref=e127]:
+            - generic: 加豆瓣酱炒出红油
+          - generic "豆腐入锅炖煮入味" [ref=e129]:
+            - generic: 豆腐入锅炖煮入味
+          - generic "水淀粉勾芡" [ref=e131]:
+            - generic: 水淀粉勾芡
+          - generic "装盘撒花椒面和葱花" [ref=e133]:
+            - generic: 装盘撒花椒面和葱花
+          - generic "烧沸水" [ref=e135]:
+            - generic: 烧沸水
+          - generic "放入豆腐焯水" [ref=e137]:
+            - generic: 放入豆腐焯水
+          - generic "捞出沥干" [ref=e139]:
+            - generic: 捞出沥干
+          - generic "取出豆腐吸干水分" [ref=e141]:
+            - generic: 取出豆腐吸干水分
+          - generic "切成方块" [ref=e143]:
+            - generic: 切成方块
+          - generic "盐水浸泡" [ref=e145]:
+            - generic: 盐水浸泡
+          - generic "洗净去根" [ref=e147]:
+            - generic: 洗净去根
+          - generic "切葱花" [ref=e149]:
+            - generic: 切葱花
+          - generic "热锅凉油" [ref=e151]:
+            - generic: 热锅凉油
+          - generic "煸炒牛肉末" [ref=e153]:
+            - generic: 煸炒牛肉末
+          - generic "烹入料酒去腥" [ref=e155]:
+            - generic: 烹入料酒去腥
+          - generic "下豆瓣酱" [ref=e157]:
+            - generic: 下豆瓣酱
+          - generic "炒出红油" [ref=e159]:
+            - generic: 炒出红油
+          - generic "加蒜末姜末" [ref=e161]:
+            - generic: 加蒜末姜末
+          - generic "加汤放入豆腐" [ref=e163]:
+            - generic: 加汤放入豆腐
+          - generic "炖煮入味" [ref=e165]:
+            - generic: 炖煮入味
+          - generic "调水淀粉大火收汁" [ref=e167]:
+            - generic: 调水淀粉大火收汁
+          - generic "淋入水淀粉勾芡" [ref=e169]:
+            - generic: 淋入水淀粉勾芡
+          - generic "装盘撒料出品" [ref=e171]:
+            - generic: 装盘撒料出品
+          - generic "沥干切块豆腐" [ref=e173]:
+            - generic: 沥干切块豆腐
+          - generic "焯水后的嫩豆腐块" [ref=e175]:
+            - generic: 焯水后的嫩豆腐块
+          - generic "嫩豆腐（整块）" [ref=e177]:
+            - generic: 嫩豆腐（整块）
+          - generic "嫩豆腐（吸干水分）" [ref=e179]:
+            - generic: 嫩豆腐（吸干水分）
+          - generic "整葱" [ref=e181]:
+            - generic: 整葱
+          - generic "干净葱" [ref=e183]:
+            - generic: 干净葱
+          - generic "葱花" [ref=e185]:
+            - generic: 葱花
+          - generic "生牛肉末" [ref=e187]:
+            - generic: 生牛肉末
+          - generic "煸炒散开的牛肉末" [ref=e189]:
+            - generic: 煸炒散开的牛肉末
+          - generic "豆瓣酱红油牛肉末" [ref=e191]:
+            - generic: 豆瓣酱红油牛肉末
+          - generic "炖煮入味的豆腐" [ref=e193]:
+            - generic: 炖煮入味的豆腐
+          - generic "勾芡后的麻婆豆腐" [ref=e195]:
+            - generic: 勾芡后的麻婆豆腐
+          - generic "装盘完成的麻婆豆腐" [ref=e197]:
+            - generic: 装盘完成的麻婆豆腐

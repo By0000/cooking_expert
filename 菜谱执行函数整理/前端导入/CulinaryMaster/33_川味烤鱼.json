@@ -1,0 +1,134 @@
+{
+  "name": "川味烤鱼",
+  "category": "智能餐厅",
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "莲藕",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "海鲈鱼",
+      "amount": 1000,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "辣椒干段",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "蒜头",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱花",
+      "amount": 20,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜末",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "香菜段",
+      "amount": 20,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "熟白芝麻",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "洋葱丝",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蚝油",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "豆瓣酱",
+      "amount": 40,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "辣妹子酱",
+      "amount": 20,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "料酒",
+      "amount": 20,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "姜汁酒",
+      "amount": 25,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "干花椒",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白糖",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "火锅底料",
+      "amount": 50,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "鱼去鳃和内脏洗净，背部切花刀；用姜汁酒、盐抹匀全身，腌制15分钟；烤盘铺油纸刷油放鱼。",
+    "蒸烤箱启动【川味烤鱼】菜单，上下火模式230℃开始预热。",
+    "装有鱼的烤盘放入中上层，上下火模式230℃烤18分钟，取出备用。",
+    "（外部炒锅工序，超出腔体）莲藕、土豆去皮切0.5cm片，焯熟；炒锅放油、姜蒜、干花椒、干辣椒段、豆瓣酱、火锅底料、辣妹子酱、盐、白糖、料酒、蚝油、洋葱爆香，加热水煮沸成汤汁。",
+    "容器中放土豆片、莲藕片垫底，铺烤好的鱼，淋汤汁，撒葱花、香菜段和芝麻。"
+  ],
+  "dishId": "dish_川味烤鱼"
+}

@@ -1,0 +1,15 @@
+| 函数名 | 参数 | 说明 | 示例 |
+|---|---|---|---|
+| `crack(food, tool)` | Food, Tool | 在器具中对食材执行破碎类操作 | `crack(eggs, bowl)` |
+| `mix(tool, u=None)` | Tool, Tool? | 混合器具中的内容物，可选辅助器具 | `mix(bowl, whisk)` |
+| `wash(food)` | Food | 清洗食材 | `wash(tomatoes)` |
+| `cut(food, appr, size=None)` | Food, Appr, Appr? | 将食材切配为指定外观 | `cut(carrots, "细丝")` |
+| `heat(tool, temp)` | Tool, Temp | 设置器具的温度或火力状态 | `heat(wok, "中火")` |
+| `add(tool, item, q=None)` | Tool, Food\|Cond\|State, Quant? | 向器具中加入内容物 | `add(wok, veg)` |
+| `pour(item, tool)` | Food\|Cond\|State, Tool | 将内容物倒入器具 | `pour(egg_mixture, pan)` |
+| `process(tool, op, dur=None, temp=None, u=None)` | Tool, ChefAct, Dur?, Temp?, Tool? | 对器具隐式内容状态执行加工过程 | `process(wok, "stir_fry", dur="3min")` |
+| `serve(tool)` | Tool | 出品或装盘 | `serve(pan)` |
+| `*parallel(T)` | list[ChefAct] | 并行执行动作 | `*parallel([wash(veg), cut(meat,"丁")])` |
+| `*sequence(T)` | list[ChefAct] | 顺序执行动作 | `*sequence([cut(veg,"片"), process(wok,"炒")])` |
+
+其中，Tool 统一表示所有器具并维护其隐式内容状态，process 默认作用于该状态，因此无需在参数中显式枚举具体食材或中间产物。

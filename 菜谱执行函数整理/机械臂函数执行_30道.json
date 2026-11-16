@@ -1,0 +1,530 @@
+{
+  "meta": {
+    "title": "机械臂（BTBU）函数执行文件",
+    "device_type": "robot",
+    "source": "D:/work/cooking-code/data/cooking_data/*.json",
+    "dish_count": 30,
+    "generated_by": "依据机械臂函数生成约束手工生成（未执行代码）",
+    "function_vocabulary": ["crack", "mix", "wash", "cut", "heat", "add", "pour", "process", "serve", "*parallel", "*sequence"],
+    "constraint_summary": [
+      "序列必须以设备复位/初始化开头：BTBU_robot = BtbuCookingDeviceAPI()（对应文档 _int_）",
+      "Tool 统一表示器具并维护隐式内容状态，process(tool, op) 默认作用于该状态，不显式枚举食材",
+      "白名单调度：调料（盐/糖/酱油/醋/油/鸡精/味精）走炒锅 deliver_seasoning；净菜/肉类走净菜柜 deliver_ingredient",
+      "NAME_ALIASES 别名归一（如 黄瓜丁→黄瓜块）",
+      "动作语义：cooking(set_power, is_rotate)、sleep(毫秒)、plating()、cleaning()",
+      "抽象函数签名遵循 function_define.txt：cut(food,appr,size?)、heat(tool,temp)、add(tool,item,q?)、process(tool,op,dur?,temp?) 等"
+    ]
+  },
+  "dishes": [
+    {
+      "dish_id": 0,
+      "name": "青椒炒肉丝",
+      "device_type": "robot",
+      "ingredients": ["150g青椒", "150g红椒", "500g猪肉", "3g盐", "10ml料酒", "10g淀粉", "10g生姜", "10g蒜", "10ml酱油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(生姜, \"丝\"); cut(蒜, \"片\")",
+        "cut(青椒, \"丝\"); cut(红椒, \"丝\")",
+        "cut(猪肉, \"丝\"); mix(bowl)  # 猪肉+盐+淀粉+料酒 腌拌",
+        "add(wok, 食用油, 10ml); heat(wok, \"160℃\")",
+        "add(wok, 姜); add(wok, 蒜); process(wok, \"爆香\")",
+        "add(wok, 肉丝); add(wok, 酱油); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 青椒丝); add(wok, 红椒丝); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)  # 出锅装盘"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 10,
+      "name": "洋葱炒肉片",
+      "device_type": "robot",
+      "ingredients": ["100g洋葱", "100g青椒", "200g猪肉", "5g姜", "5g蒜", "2g盐", "20ml酱油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "wash(猪肉); cut(猪肉, \"片\")",
+        "add(wok, 食用油, 10ml); heat(wok, \"180℃\")",
+        "add(wok, 猪肉片); process(wok, \"煎\", dur=\"180s\")",
+        "add(wok, 姜); add(wok, 蒜); process(wok, \"爆香\")",
+        "add(wok, 洋葱); add(wok, 青椒); process(wok, \"翻炒\")",
+        "add(wok, 酱油, 20ml); add(wok, 盐, 2g); process(wok, \"翻炒\", dur=\"120s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 11,
+      "name": "笋尖炒肉",
+      "device_type": "robot",
+      "ingredients": ["500g笋", "100g猪肉", "10g盐", "20ml生抽", "30g泡椒", "20g朝天椒", "15g大蒜", "10g生姜"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(笋, \"段\"); cut(猪肉, \"片\"); cut(朝天椒, \"段\"); cut(泡椒, \"段\"); cut(大蒜, \"碎\"); cut(生姜, \"片\")",
+        "add(wok, 食用油); heat(wok, \"180℃\"); add(wok, 朝天椒); add(wok, 生姜); add(wok, 大蒜); process(wok, \"炒香\")",
+        "add(wok, 肉片); process(wok, \"炒\")",
+        "add(wok, 笋尖); process(wok, \"翻炒\")",
+        "add(wok, 盐, 10g); add(wok, 生抽, 20ml)",
+        "add(wok, 生粉水); process(wok, \"焖\")  # 收干汤汁",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 12,
+      "name": "芹菜炒肉丝",
+      "device_type": "robot",
+      "ingredients": ["300g芹菜", "150g猪肉", "50g青椒", "10g姜蒜"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(芹菜, \"段\"); cut(青椒, \"丝\"); cut(姜蒜, \"末\")",
+        "cut(猪肉, \"丝\"); mix(bowl)  # 猪肉+姜+料酒+淀粉+生抽 腌制",
+        "add(wok, 食用油, 15ml); heat(wok, \"160℃\")",
+        "add(wok, 姜蒜); process(wok, \"爆香\"); add(wok, 肉丝); add(wok, 醋, 5ml); process(wok, \"翻炒\")",
+        "add(wok, 芹菜); add(wok, 青椒); process(wok, \"翻炒\", dur=\"180s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 13,
+      "name": "荷兰豆炒腊肉",
+      "device_type": "robot",
+      "ingredients": ["250g荷兰豆", "100g腊肉", "5g干辣椒"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "wash(荷兰豆); cut(腊肉, \"片\")",
+        "add(wok, 腊肉); heat(wok, \"160℃\"); process(wok, \"干煸\", dur=\"120s\")  # 盛出备用",
+        "add(wok, 干辣椒); process(wok, \"翻炒\", dur=\"10s\")",
+        "add(wok, 荷兰豆); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 腊肉); add(wok, 水, 10ml); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 14,
+      "name": "蒜苗炒腊肉",
+      "device_type": "robot",
+      "ingredients": ["100g蒜苗", "150g腊肉", "50g辣椒", "2g盐"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(腊肉, \"片\"); cut(辣椒, \"块\"); cut(蒜苗, \"段\")  # 梗叶分开",
+        "add(wok, 食用油, 10ml); heat(wok, \"180℃\")",
+        "add(wok, 肥腊肉); process(wok, \"煸炒\", dur=\"120s\")",
+        "add(wok, 瘦肉); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 辣椒); add(wok, 蒜白梗); add(wok, 盐, 1g); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 蒜苗叶); add(wok, 盐, 1g); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 15,
+      "name": "干豆角炒腊肉",
+      "device_type": "robot",
+      "ingredients": ["100g豇豆", "150g腊肉", "10g姜", "10g葱", "10g蒜", "30g辣椒", "2g麻椒", "2g花椒"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "wash(葱); wash(姜); wash(蒜); cut(葱, \"片\"); cut(姜, \"片\"); cut(蒜, \"片\")",
+        "wash(辣椒); cut(辣椒, \"片\"); cut(腊肉, \"片\")",
+        "wash(干豆角)  # 泡发",
+        "add(wok, 食用油, 10ml); heat(wok, \"160℃\")",
+        "add(wok, 葱); add(wok, 姜); add(wok, 蒜); process(wok, \"炒香\")",
+        "add(wok, 腊肉); add(wok, 水); process(wok, \"煮沸\")",
+        "add(wok, 干豆角); add(wok, 麻椒); add(wok, 花椒); process(wok, \"翻炒\")",
+        "add(wok, 辣椒); process(wok, \"翻炒\", dur=\"60s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 16,
+      "name": "茭白丝炒肉丝",
+      "device_type": "robot",
+      "ingredients": ["300g猪肉", "300g茭白", "50g胡萝卜", "15ml食用油", "5ml生抽", "5ml蚝油", "2g盐", "2g糖", "2g鸡精", "5g葱", "5g蒜"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(猪肉, \"丝\"); mix(bowl)  # 猪肉+蚝油+生抽 腌300s",
+        "cut(茭白, \"丝\"); process(茭白, \"焯水\"); wash(茭白丝)  # 过凉沥干",
+        "cut(胡萝卜, \"丝\"); cut(葱, \"花\"); cut(蒜, \"末\")",
+        "add(wok, 食用油, 10ml); heat(wok, \"180℃\"); add(wok, 肉丝); process(wok, \"炒熟\")  # 盛出",
+        "add(wok, 食用油, 5ml); heat(wok, \"160℃\"); add(wok, 葱花); add(wok, 蒜末); process(wok, \"爆香\", dur=\"30s\")",
+        "add(wok, 胡萝卜丝); add(wok, 水, 10ml); process(wok, \"炒\")",
+        "add(wok, 茭白丝); add(wok, 盐, 2g); add(wok, 糖, 2g); add(wok, 鸡精, 2g); add(wok, 生抽, 5ml)",
+        "add(wok, 肉丝); process(wok, \"翻炒\"); serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 17,
+      "name": "冬笋炒肉丝",
+      "device_type": "robot",
+      "ingredients": ["200g冬笋", "150g猪肉", "10ml米酒", "10g蒜", "5g姜", "10g葱"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(猪肉, \"丝\"); mix(bowl)  # 猪肉+盐+糖+淀粉 腌600s",
+        "cut(冬笋, \"丝\"); process(冬笋, \"焯水\", dur=\"300s\"); wash(冬笋丝)  # 过冷水",
+        "add(wok, 肉丝); heat(wok, \"160℃\"); process(wok, \"炒\", dur=\"60s\")  # 盛出",
+        "add(wok, 葱丝); add(wok, 姜丝); add(wok, 蒜); process(wok, \"爆香\"); add(wok, 冬笋丝); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 水, 30ml); process(wok, \"焖\", dur=\"120s\")",
+        "add(wok, 盐, 2g)",
+        "add(wok, 肉丝); add(wok, 米酒, 10ml); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 18,
+      "name": "泡椒猪皮",
+      "device_type": "robot",
+      "ingredients": ["80g泡椒", "20g泡姜", "300g猪皮", "2g盐", "10ml料酒", "2g味精", "10g老姜", "5ml老抽", "2g白糖"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(猪皮, \"条\"); cut(老姜, \"片\")",
+        "add(pot, 猪皮条); add(pot, 老姜片); add(pot, 料酒, 10ml); process(pot, \"煮\", dur=\"900s\")",
+        "cut(泡椒, \"丝\"); cut(泡姜, \"丝\")",
+        "add(wok, 食用油); heat(wok, \"160℃\")",
+        "add(wok, 泡椒丝); add(wok, 泡姜丝); process(wok, \"爆香\")",
+        "add(wok, 猪皮条); add(wok, 盐, 2g); process(wok, \"翻炒\")",
+        "add(wok, 料酒, 10ml); add(wok, 老抽, 5ml); process(wok, \"翻炒\", dur=\"120s\")",
+        "add(wok, 白糖, 2g); add(wok, 味精, 2g); serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 100,
+      "name": "清炒时蔬",
+      "device_type": "robot",
+      "ingredients": ["100g胡萝卜", "150g玉米粒", "200g豌豆", "150g山药", "5g盐", "3g姜丝", "30ml水淀粉", "5ml芝麻油", "10ml食用油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(胡萝卜, \"丁\"); cut(山药, \"丁\"); wash(山药丁)  # 冷水浸泡",
+        "add(wok, 食用油, 10ml); heat(wok, \"160℃\"); add(wok, 姜丝); process(wok, \"爆香\", dur=\"30s\")",
+        "add(wok, 全部食材); heat(wok, \"180℃\"); process(wok, \"翻炒\", dur=\"150s\"); add(wok, 盐, 5g)",
+        "add(wok, 水淀粉, 30ml); process(wok, \"翻炒\", dur=\"30s\"); add(wok, 芝麻油, 5ml); process(wok, \"翻炒\", dur=\"10s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 101,
+      "name": "醋溜土豆丝",
+      "device_type": "robot",
+      "ingredients": ["400g土豆", "10g蒜", "30ml醋", "2g干辣椒", "10g盐", "10g糖", "15ml食用油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(土豆, \"丝\"); wash(土豆丝)  # 浸泡凉水900s",
+        "add(wok, 食用油, 15ml); heat(wok, \"180℃\"); add(wok, 干辣椒); add(wok, 蒜); process(wok, \"爆香\", dur=\"30s\")",
+        "add(wok, 土豆丝); heat(wok, \"170℃\"); process(wok, \"翻炒\", dur=\"300s\")",
+        "add(wok, 盐, 10g); add(wok, 糖, 10g)",
+        "add(wok, 醋, 30ml); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 102,
+      "name": "酸辣土豆肉丝",
+      "device_type": "robot",
+      "ingredients": ["100g青椒", "30ml醋", "5g盐", "5g味精", "30g白砂糖", "200g土豆", "10g蒜", "4g干辣椒", "5g姜", "100g猪肉", "50g洋葱", "30ml食用油", "10ml生抽"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(土豆, \"丝\"); wash(土豆丝)  # 泡水5分钟",
+        "cut(猪肉, \"丝\"); cut(青椒, \"丝\"); cut(洋葱, \"丝\"); cut(蒜, \"末\"); cut(姜, \"片\"); cut(干辣椒, \"段\")",
+        "add(wok, 食用油, 30ml); heat(wok, \"180℃\")",
+        "add(wok, 蒜末); add(wok, 姜片); add(wok, 干辣椒段); process(wok, \"爆香\", dur=\"30s\")",
+        "add(wok, 猪肉丝); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 青椒丝); add(wok, 洋葱丝); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 土豆丝); process(wok, \"翻炒\", dur=\"30s\")",
+        "add(wok, 盐, 5g); add(wok, 味精, 5g); add(wok, 白砂糖, 30g); add(wok, 白醋, 30ml); add(wok, 生抽, 10ml); add(wok, 水, 30ml); process(wok, \"翻炒\", dur=\"30s\")",
+        "process(wok, \"翻炒\", dur=\"120s\"); serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 103,
+      "name": "手撕包菜",
+      "device_type": "robot",
+      "ingredients": ["500g包菜", "20ml陈醋", "15g白糖", "5g盐", "10ml生抽", "10ml油", "5g蒜蓉", "20ml水淀粉", "10g干辣椒"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(包菜, \"片\"); wash(包菜)  # 手撕",
+        "cut(干辣椒, \"段\"); mix(bowl)  # 陈醋+白糖+盐+生抽+水淀粉+蒜蓉 调酱汁",
+        "add(wok, 油, 10ml); heat(wok, \"240℃\")",
+        "add(wok, 包菜); process(wok, \"翻炒\", dur=\"90s\")",
+        "add(wok, 酱汁); process(wok, \"翻炒\", dur=\"60s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 104,
+      "name": "干煸豆角",
+      "device_type": "robot",
+      "ingredients": ["30ml食用油", "2g花椒", "2g麻椒", "10g干辣椒", "500g四季豆", "15g蒜", "10g葱", "5g姜", "100g猪肉馅", "30ml生抽", "15g蚝油", "4g盐", "2g糖"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "wash(四季豆); cut(四季豆, \"段\")",
+        "cut(葱, \"段\"); cut(姜, \"片\"); cut(蒜, \"片\"); cut(干辣椒, \"段\")",
+        "add(wok, 食用油, 30ml); heat(wok, \"150℃\")",
+        "add(wok, 四季豆); heat(wok, \"160℃\"); process(wok, \"干煸\", dur=\"240s\")  # 盛出",
+        "add(wok, 葱段); add(wok, 姜片); add(wok, 蒜片); add(wok, 干辣椒段); add(wok, 花椒); add(wok, 麻椒); process(wok, \"煸炒\", dur=\"30s\")",
+        "add(wok, 猪肉馅); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 四季豆); process(wok, \"翻炒\", dur=\"30s\")",
+        "add(wok, 盐, 4g); add(wok, 生抽, 30ml); add(wok, 蚝油, 15g); add(wok, 糖, 2g)",
+        "process(wok, \"翻炒\"); serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 105,
+      "name": "蒜蓉西兰花",
+      "device_type": "robot",
+      "ingredients": ["300g西兰花", "40g蒜", "5g盐", "5g小米辣", "15g蚝油", "3g糖", "30ml食用油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(西兰花, \"小朵\"); wash(西兰花)  # 泡盐水600s",
+        "process(西兰花, \"焯水\", dur=\"60s\")  # 100℃+盐+油",
+        "cut(蒜, \"末\"); cut(小米辣, \"圈\")",
+        "add(wok, 食用油, 25ml); heat(wok, \"160℃\"); add(wok, 蒜末); add(wok, 小米辣); process(wok, \"爆香\", dur=\"30s\")",
+        "add(wok, 西兰花); heat(wok, \"180℃\"); process(wok, \"翻炒\", dur=\"60s\"); add(wok, 蚝油, 15g); add(wok, 糖, 3g); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 106,
+      "name": "清炒油麦菜",
+      "device_type": "robot",
+      "ingredients": ["400g油麦菜", "10g蒜"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "add(wok, 食用油); heat(wok, \"180℃\"); add(wok, 蒜末); process(wok, \"爆香\", dur=\"10s\")",
+        "add(wok, 油麦菜); process(wok, \"翻炒\", dur=\"120s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 107,
+      "name": "蒜蓉空心菜",
+      "device_type": "robot",
+      "ingredients": ["300g空心菜", "15g蒜末", "2g盐", "20ml食用油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "wash(空心菜); cut(空心菜, \"段\", 3)",
+        "cut(蒜, \"末\")",
+        "add(wok, 食用油, 20ml); heat(wok, \"180℃\"); add(wok, 蒜末, 7g); process(wok, \"爆香\", dur=\"15s\")",
+        "add(wok, 空心菜); heat(wok, \"200℃\"); process(wok, \"翻炒\", dur=\"30s\")",
+        "add(wok, 盐, 2g); add(wok, 蒜末, 8g); process(wok, \"翻炒\", dur=\"10s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 108,
+      "name": "清炒小菜",
+      "device_type": "robot",
+      "ingredients": ["100g长豆角", "150g胡萝卜", "80g香菇", "10g葱", "10g姜", "10ml料酒", "15ml食用油", "2g盐"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(胡萝卜, \"条\"); cut(香菇, \"片\"); cut(长豆角, \"段\"); cut(葱, \"片\"); cut(姜, \"片\")",
+        "add(wok, 食用油, 15ml); heat(wok, \"180℃\")",
+        "add(wok, 葱); add(wok, 姜); process(wok, \"翻炒\", dur=\"30s\")",
+        "add(wok, 胡萝卜条); process(wok, \"翻炒\", dur=\"30s\")",
+        "add(wok, 长豆角段); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 香菇片); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 料酒, 10ml); process(wok, \"翻炒\", dur=\"30s\")",
+        "add(wok, 盐, 2g); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 109,
+      "name": "蒜蓉上海青",
+      "device_type": "robot",
+      "ingredients": ["200g上海青", "30g大蒜", "15ml蒸鱼豉油", "5ml芝麻油", "5g盐", "15ml植物油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(上海青, \"花刀\")",
+        "process(上海青, \"焯水\", dur=\"45s\")  # 100℃+盐+植物油",
+        "serve(上海青)  # 摆盘",
+        "cut(蒜, \"末\")",
+        "add(wok, 植物油, 10ml); heat(wok, \"160℃\"); add(wok, 蒜末); process(wok, \"翻炒\", dur=\"30s\")",
+        "add(wok, 盐, 2g); add(wok, 水, 75ml); process(wok, \"煮沸\"); add(wok, 蒸鱼豉油, 15ml); add(wok, 芝麻油, 5ml)  # 酱汁",
+        "pour(酱汁, 上海青)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 110,
+      "name": "鱼香茄子",
+      "device_type": "robot",
+      "ingredients": ["500g茄子", "10g葱", "5g姜", "10g蒜", "100g猪肉末", "30g郫县豆瓣酱", "20g白糖", "30ml醋", "15ml生抽", "200ml食用油", "2g盐"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "wash(茄子); cut(茄子, \"条\"); cut(葱, \"花\"); cut(姜, \"末\"); cut(蒜, \"末\")",
+        "mix(bowl)  # 生抽+醋+白糖+盐 调鱼香汁",
+        "add(wok, 食用油, 200ml); heat(wok, \"180℃\"); add(wok, 茄条); process(wok, \"炸\", dur=\"120s\")  # 沥油",
+        "add(wok, 葱末); add(wok, 姜末); add(wok, 蒜末); add(wok, 郫县豆瓣酱, 30g); process(wok, \"炒\", dur=\"30s\")",
+        "add(wok, 茄条); add(wok, 猪肉末, 100g); heat(wok, \"200℃\"); process(wok, \"翻炒\", dur=\"120s\")",
+        "add(wok, 鱼香汁); add(wok, 葱花); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 111,
+      "name": "酱爆茄子",
+      "device_type": "robot",
+      "ingredients": ["300g长茄子", "15g黄豆酱", "50g大葱", "5g盐", "500ml食用油", "15ml食用油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(茄子, \"滚刀块\"); mix(茄子)  # 加盐拌匀静置600s 沥黑水",
+        "add(wok, 食用油); heat(wok, \"180℃\"); add(wok, 茄子); process(wok, \"炸\", dur=\"90s\")",
+        "add(wok, 食用油, 15ml); heat(wok, \"120℃\"); add(wok, 葱丝); process(wok, \"煸炒\", dur=\"30s\"); add(wok, 黄豆酱, 15g); process(wok, \"翻炒\", dur=\"10s\")",
+        "add(wok, 茄子); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 112,
+      "name": "地三鲜",
+      "device_type": "robot",
+      "ingredients": ["150g土豆", "150g茄子", "80g青椒", "50ml水淀粉", "3g盐", "2g鸡精"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(茄子, \"滚刀块\"); cut(青椒, \"块\"); cut(土豆, \"厚片\")",
+        "add(wok, 油, 15ml); heat(wok, \"180℃\"); add(wok, 茄子); add(wok, 土豆); add(wok, 青椒); process(wok, \"煎\", dur=\"120s\")  # 盛出",
+        "add(wok, 蔬菜); heat(wok, \"200℃\"); process(wok, \"翻炒\", dur=\"30s\")",
+        "add(wok, 水, 30ml); process(wok, \"焖\", dur=\"60s\")",
+        "add(wok, 盐, 3g); add(wok, 鸡精, 2g)",
+        "add(wok, 水淀粉, 50ml); process(wok, \"翻炒\"); serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 113,
+      "name": "青椒炒土豆片",
+      "device_type": "robot",
+      "ingredients": ["200g青椒", "400g土豆", "20ml食用油", "1g胡椒粉", "1g五香粉", "15ml生抽", "10g蒜末", "5g姜末", "5g葱花", "2g鸡精", "3g盐"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "wash(青椒); cut(青椒, \"片\"); cut(土豆, \"片\")",
+        "add(wok, 食用油); heat(wok, \"180℃\")",
+        "add(wok, 蒜末); add(wok, 姜末); process(wok, \"爆香\", dur=\"10s\")",
+        "add(wok, 土豆片); heat(wok, \"160℃\"); process(wok, \"翻炒\", dur=\"120s\")",
+        "add(wok, 五香粉); add(wok, 胡椒粉); add(wok, 生抽); process(wok, \"翻炒\", dur=\"30s\")",
+        "add(wok, 青椒片); heat(wok, \"160℃\"); process(wok, \"翻炒\", dur=\"90s\")",
+        "add(wok, 盐, 3g); add(wok, 葱花); add(wok, 鸡精, 2g); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 114,
+      "name": "西红柿炒土豆片",
+      "device_type": "robot",
+      "ingredients": ["240g小土豆", "150g西红柿", "15ml酱油", "10g葱", "3g盐", "30ml番茄酱", "15ml食用油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "wash(土豆); cut(土豆, \"片\")",
+        "cut(西红柿, \"块\"); cut(葱, \"花\")",
+        "add(wok, 食用油, 15ml); heat(wok, \"180℃\")",
+        "add(wok, 葱花); process(wok, \"翻炒\", dur=\"15s\")",
+        "add(wok, 土豆片); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 西红柿); process(wok, \"翻炒\", dur=\"60s\")",
+        "add(wok, 酱油, 15ml); add(wok, 盐, 3g)",
+        "add(wok, 番茄酱, 30ml); process(wok, \"炒\", dur=\"60s\")",
+        "process(wok, \"翻炒\", dur=\"60s\"); serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 115,
+      "name": "清炒山药",
+      "device_type": "robot",
+      "ingredients": ["300g铁棍山药", "200g黄瓜", "150g胡萝卜", "15g干木耳", "5g鸡精", "5g盐"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(山药, \"片\"); wash(山药)  # 白醋水浸泡120s",
+        "cut(胡萝卜, \"菱形块\"); cut(黄瓜, \"菱形块\")",
+        "wash(木耳)  # 盐水泡发600s",
+        "process(黄瓜, \"焯水\", dur=\"30s\"); process(山药, \"焯水\", dur=\"60s\"); process(木耳, \"焯水\", dur=\"30s\")",
+        "add(wok, 油, 15ml); heat(wok, \"180℃\"); add(wok, 胡萝卜); process(wok, \"煸炒\", dur=\"60s\")",
+        "add(wok, 山药); add(wok, 黄瓜); add(wok, 木耳); add(wok, 盐, 5g); add(wok, 鸡精, 5g); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 116,
+      "name": "黑木耳炒山药",
+      "device_type": "robot",
+      "ingredients": ["200g山药", "100g泡发的木耳", "50g青椒", "100g胡萝卜", "3g盐", "5g蒜", "15ml食用油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "cut(胡萝卜, \"片\"); cut(青椒, \"片\"); cut(山药, \"薄片\"); wash(山药)  # 浸泡300s",
+        "add(wok, 食用油, 15ml); heat(wok, \"180℃\"); add(wok, 蒜片); process(wok, \"爆香\", dur=\"30s\")",
+        "add(wok, 胡萝卜); process(wok, \"翻炒\", dur=\"120s\")",
+        "add(wok, 黑木耳); add(wok, 青椒); add(wok, 山药); process(wok, \"翻炒\", dur=\"180s\")",
+        "add(wok, 盐, 3g); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 117,
+      "name": "清炒西兰花",
+      "device_type": "robot",
+      "ingredients": ["200g西兰花", "50g胡萝卜", "80g木耳（泡发）", "50g鸡蛋", "37.5ml生抽", "30ml蚝油", "1g黑胡椒", "15g大蒜", "5g马铃薯淀粉", "30ml食用油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "wash(西兰花); process(西兰花, \"焯水\", dur=\"60s\")",
+        "cut(蒜, \"碎\"); cut(胡萝卜, \"片\"); wash(木耳)",
+        "mix(bowl)  # 鸡蛋打散",
+        "add(wok, 食用油, 15ml); heat(wok, \"160℃\"); add(wok, 蛋液); process(wok, \"炒熟\")  # 盛出",
+        "add(wok, 食用油, 15ml); heat(wok, \"180℃\"); add(wok, 胡萝卜); process(wok, \"炒\", dur=\"60s\")",
+        "add(wok, 木耳); process(wok, \"炒\", dur=\"30s\")",
+        "add(wok, 西兰花); process(wok, \"炒\", dur=\"30s\")",
+        "add(wok, 生抽, 37.5ml); add(wok, 蚝油, 30ml); process(wok, \"炒\", dur=\"20s\")",
+        "add(wok, 黑胡椒, 1g)",
+        "add(wok, 鸡蛋); add(wok, 大蒜, 15g); process(wok, \"翻炒\", dur=\"10s\")",
+        "add(wok, 水淀粉); process(wok, \"翻炒\", dur=\"15s\"); serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 118,
+      "name": "蚝油包生菜",
+      "device_type": "robot",
+      "ingredients": ["400g包生菜", "15g蒜", "15ml蚝油", "15ml生抽", "2g鸡精", "5g白糖"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "wash(包生菜); cut(包生菜, \"片\")",
+        "cut(蒜, \"末\")",
+        "mix(bowl)  # 蚝油+生抽+鸡精+白糖+水 调汁",
+        "add(wok, 油, 15ml); heat(wok, \"180℃\"); add(wok, 蒜末); process(wok, \"爆香\", dur=\"30s\"); add(wok, 包生菜); process(wok, \"翻炒\", dur=\"120s\")",
+        "add(wok, 料汁); process(wok, \"翻炒\", dur=\"30s\")",
+        "serve(wok)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    },
+    {
+      "dish_id": 119,
+      "name": "白灼生菜",
+      "device_type": "robot",
+      "ingredients": ["250g生菜", "2.5g盐", "5ml色拉油", "15ml蒸鱼豉油"],
+      "device_init": "BTBU_robot = BtbuCookingDeviceAPI()",
+      "function_sequence": [
+        "wash(生菜)",
+        "add(pot, 水, 500ml); heat(pot, \"100℃\"); add(pot, 盐, 2.5g); add(pot, 色拉油, 5ml)",
+        "add(pot, 生菜); process(pot, \"汆烫\", dur=\"15s\")",
+        "serve(生菜)  # 摆盘",
+        "pour(蒸鱼豉油, 生菜)"
+      ],
+      "constraints_applied": ["复位开头", "隐式Tool状态", "白名单调度(调料→炒锅)", "抽象函数词表"]
+    }
+  ]
+}

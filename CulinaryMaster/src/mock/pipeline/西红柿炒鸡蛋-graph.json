@@ -1,0 +1,301 @@
+{
+  "dish": {
+    "dish_id": "dish_西红柿炒鸡蛋",
+    "name": "西红柿炒鸡蛋"
+  },
+  "ingredients": [
+    {
+      "name": "西红柿",
+      "amount": 2,
+      "unit": "个",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": 3,
+      "unit": "个",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱花",
+      "amount": null,
+      "unit": "适量",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": null,
+      "unit": "适量",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": null,
+      "unit": "适量",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": null,
+      "unit": "适量",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸甜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "场景",
+      "value": "日常晚餐"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "原料清洗、切配、预处理"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "加热烹制、翻炒煎炸、调味入味的过程"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘、点缀、摆盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材初步处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制鸡蛋"
+      },
+      {
+        "name": "炒制西红柿并混合"
+      },
+      {
+        "name": "调味收尾"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘点缀"
+      }
+    ]
+  },
+  "steps": {
+    "dish_西红柿炒鸡蛋_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "西红柿洗净切成块状。",
+        "actions": [
+          "切"
+        ],
+        "times": [
+          ""
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "西红柿",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "西红柿块",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒鸡蛋_ph1_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "鸡蛋打散搅匀。",
+        "actions": [
+          "打散",
+          "搅匀"
+        ],
+        "times": [
+          ""
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "鸡蛋",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "蛋液",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒鸡蛋_ph1_ab0"
+        }
+      }
+    ],
+    "dish_西红柿炒鸡蛋_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "热锅倒油，在180°C下倒入鸡蛋液翻炒至凝固，盛出备用。",
+        "actions": [
+          "热锅",
+          "倒油",
+          "炒",
+          "盛出"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "蛋液",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒鸡蛋",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒鸡蛋_ph2_ab0"
+        }
+      }
+    ],
+    "dish_西红柿炒鸡蛋_ph2_ab1": [
+      {
+        "step_id": "s0",
+        "name": "锅中留底油，加热至170°C，倒入西红柿块翻炒出汁。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "西红柿块",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "出汁的西红柿块",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒鸡蛋_ph2_ab1"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "加入炒好的鸡蛋一起翻炒均匀。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "炒鸡蛋",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "混合西红柿鸡蛋的菜肴",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒鸡蛋_ph2_ab1"
+        }
+      }
+    ],
+    "dish_西红柿炒鸡蛋_ph2_ab2": [
+      {
+        "step_id": "s0",
+        "name": "加入盐3克和糖5克调味，翻炒均匀。",
+        "actions": [
+          "调味",
+          "翻炒"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "混合西红柿鸡蛋的菜肴",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "混合西红柿鸡蛋的菜肴",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒鸡蛋_ph2_ab2"
+        }
+      }
+    ],
+    "dish_西红柿炒鸡蛋_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "出锅前撒上葱花。",
+        "actions": [
+          "撒"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "葱花",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "混合西红柿鸡蛋的菜肴",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒鸡蛋_ph3_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "混合西红柿鸡蛋的菜肴",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "混合西红柿鸡蛋的菜肴",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒鸡蛋_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

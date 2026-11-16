@@ -1,0 +1,8 @@
+data/output/*.json
+data/intermediate/*/
+data/review/*.json
+data/failed/*.json
+!data/*/.gitkeep
+config/config.json
+__pycache__/
+*.pyc

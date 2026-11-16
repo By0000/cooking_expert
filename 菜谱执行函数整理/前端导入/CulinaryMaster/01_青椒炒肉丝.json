@@ -1,0 +1,70 @@
+{
+  "name": "青椒炒肉丝",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "青椒",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "红椒",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪肉",
+      "amount": 500,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "料酒",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "淀粉",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "生姜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "酱油",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "生姜切丝，蒜切片。",
+    "青椒切丝，红椒切丝。",
+    "猪肉切丝，加入盐、淀粉、料酒，拌匀。",
+    "加热至160℃，倒入10ml食用油，放入姜蒜爆香。",
+    "倒入肉丝，加入酱油，翻炒60s。",
+    "放入青椒丝、红椒丝，翻炒30s，出锅。",
+    "出锅装盘。"
+  ],
+  "dishId": "dish_青椒炒肉丝"
+}

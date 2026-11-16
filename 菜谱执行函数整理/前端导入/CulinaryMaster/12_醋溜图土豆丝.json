@@ -1,0 +1,57 @@
+{
+  "name": "醋溜图土豆丝",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": 400,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "醋",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "干辣椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "steps": [
+    "土豆切丝，浸泡凉水900s，捞出沥干。",
+    "锅加热倒入15ml食用油，加热至180℃，放入干辣椒和蒜，爆香30s。",
+    "放入土豆丝，中火（170℃）翻炒300s。",
+    "加入盐和糖，翻炒均匀。",
+    "加入醋，继续翻炒30s。",
+    "装盘。"
+  ],
+  "dishId": "dish_醋溜图土豆丝"
+}

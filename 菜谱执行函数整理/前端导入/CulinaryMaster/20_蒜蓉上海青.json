@@ -1,0 +1,49 @@
+{
+  "name": "蒜蓉上海青",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "上海青",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "大蒜",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒸鱼豉油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "芝麻油",
+      "amount": 5,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "植物油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "steps": [
+    "上海青根部切十字花刀；水烧开至100℃，加盐、植物油，放入上海青茎部焯45s，捞出摆盘。",
+    "大蒜切末。",
+    "锅中加10ml植物油，加热至160℃，放入蒜末翻炒30s；加入盐、水，烧开至沸腾，加入蒸鱼豉油、芝麻油，搅匀成酱汁。",
+    "将酱汁淋在上海青上。"
+  ],
+  "dishId": "dish_蒜蓉上海青"
+}

@@ -1,0 +1,84 @@
+{
+  "name": "枸杞百合蒸鸡",
+  "category": "家庭厨房",
+  "ingredients": [
+    {
+      "name": "鸡肉",
+      "amount": 450,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鲜百合",
+      "amount": 20,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "枸杞",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "红枣",
+      "amount": 20,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱花",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡粉",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "姜",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "料酒",
+      "amount": 6,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "生抽",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "生粉",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "红枣切开去核切条，鸡肉斩小块，姜切片，葱切葱花；鸡块加枣肉、百合、枸杞、姜片、盐、鸡粉、生粉、料酒、生抽、油拌匀腌15分钟。",
+    "碟子放蒸盘置腔体中层，关炉门，水盒加水，蒸烤箱启动【枸杞百合蒸鸡】菜单，营养纯蒸模式100℃烹饪16分钟。",
+    "烹饪结束后取出，趁热撒上葱花即可享用。"
+  ],
+  "dishId": "dish_枸杞百合蒸鸡"
+}

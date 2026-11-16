@@ -1,0 +1,40 @@
+{
+  "name": "蒜苗炒腊肉",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "蒜苗",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "腊肉",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "辣椒",
+      "amount": 50,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "腊肉切片，肥瘦肉分开；辣椒切块；蒜苗切段，梗叶分开。",
+    "锅加热至180℃，加入10ml食用油。",
+    "放入肥腊肉，煸炒120s至金黄出油。",
+    "加入瘦肉，翻炒60s至炒熟。",
+    "加入辣椒、蒜白梗、1g盐，翻炒60s。",
+    "加入蒜苗叶、1g盐，翻炒30s至断生，装盘。",
+    "装盘完成。"
+  ],
+  "dishId": "dish_蒜苗炒腊肉"
+}

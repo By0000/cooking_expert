@@ -1,0 +1,14 @@
+{
+  "env": {
+    "CLAUDE_CODE_ATTRIBUTION_HEADER": "0",
+    "ANTHROPIC_BASE_URL": "https://mirror.xinshu.ai",
+    "ANTHROPIC_AUTH_TOKEN": "sk-573a940bbf29957f1aaf0c893a657b527dc9a3814165f30321629a35812509cf",
+    "DISABLE_AUTOUPDATER": "1",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": "1",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "claude-opus-4-8",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "claude-opus-4-8",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "claude-opus-4-8",
+    "API_TIMEOUT_MS": "3000000"
+  },
+  "skipDangerousModePermissionPrompt": true
+}

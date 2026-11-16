@@ -1,0 +1,56 @@
+{
+  "name": "蒜蓉西兰花",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "西兰花",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 40,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "小米辣",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "蚝油",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 30,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "steps": [
+    "西兰花剪小朵，泡盐水600s；烧开水至100℃，加盐和油，放入西兰花焯水60s，捞出沥干。",
+    "蒜切末，小米辣切圈。",
+    "锅内加25ml食用油，加热至160℃，放入蒜末和小米辣爆香30s。",
+    "加入西兰花，180℃翻炒60s，加入蚝油和糖，继续翻炒30s。",
+    "装盘。"
+  ],
+  "dishId": "dish_蒜蓉西兰花"
+}

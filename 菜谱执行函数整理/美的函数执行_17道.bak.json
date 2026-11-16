@@ -1,0 +1,267 @@
+{
+  "meta": {
+    "title": "美的微蒸烤一体机（steam_roast）函数执行文件",
+    "device_type": "steam_roast",
+    "source": "D:/work/data/美的菜谱资料(1)/美的微蒸烤菜谱.pdf",
+    "dish_count": 17,
+    "note": "用户指定仅使用此PDF，故美的侧为17道（非30道）。",
+    "constraint_summary": [
+      "动作三分类：PREHEAT / COOK / OPERATOR_CONFIRM（默认落 OPERATOR_CONFIRM）",
+      "执行者三分类：DEVICE / HUMAN / SYSTEM，并由此计算 requires_confirmation（HUMAN恒需确认；PREHEAT不需；COOK无时长则需确认）",
+      "模式枚举：steam / roast / steam_roast / grill（文档实际程序名为 upper_lower_heat 上下管烤、convection 热风、steam 纯蒸）",
+      "核心参数：mode + temperature_c(℃) + duration_seconds(秒)，由文本正则抽取",
+      "物理层位：place_tray(level, container) —— middle/lower 层位、baking_tray/steam_tray 容器",
+      "暂停/继续：pause_cooking(reason) → manual_operation → resume_cooking()，配 check_endpoint 判定终点",
+      "安全门：check_door_closed / check_water_level / wait_preheat_complete / alarm",
+      "运行时告警：未能识别模式、COOK缺温度、需确认的设备步骤均写入 warnings"
+    ]
+  },
+  "dishes": [
+    {
+      "recipe_name": "焗口蘑配鱼子酱",
+      "device_type": "steam_roast",
+      "ingredients": ["口蘑160克", "三明治奶酪1片约10克", "鱼子酱10克", "罗勒叶2克", "油10克", "黑胡椒粉0.5克", "盐0.5克"],
+      "cooking_workflow": [
+        {"step_id": "S1.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S1.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "口蘑去柄洗净沥干，三明治奶酪片切小块", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S1.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "口蘑撒盐黑胡椒刷油，塞奶酪块，放垫烘焙纸烤盘", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S1.4", "action": "PREHEAT", "executor": "DEVICE", "instruction": "210℃开始预热", "parameters": {"mode": "upper_lower_heat", "temperature_c": 210, "duration_seconds": null, "note": "wait_preheat_complete()"}, "requires_confirmation": false, "preconditions": [], "completion_condition": "预热完成"},
+        {"step_id": "S1.5", "action": "COOK", "executor": "DEVICE", "instruction": "放腔体中层关炉门，210℃烘烤约11分钟至芝士全融汁水丰盈", "parameters": {"mode": "upper_lower_heat", "temperature_c": 210, "duration_seconds": 660, "note": "place_tray(middle,baking_tray)"}, "requires_confirmation": false, "preconditions": ["S1.4"], "completion_condition": "芝士融化、汁水丰盈"},
+        {"step_id": "S1.6", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出放鱼子酱与罗勒叶装饰", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S1.5"], "completion_condition": ""}
+      ],
+      "warnings": []
+    },
+    {
+      "recipe_name": "和风柚子酱烧鲷鱼",
+      "device_type": "steam_roast",
+      "ingredients": ["鲷鱼片800克", "味啉15克", "清酒15克", "麻油15克", "日式酱油22克", "柚子胡椒2克"],
+      "cooking_workflow": [
+        {"step_id": "S2.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S2.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "鲷鱼边红肌红组织切除，辅料拌匀", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S2.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "鲷鱼放垫纸烤盘，淋和风酱汁", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S2.4", "action": "PREHEAT", "executor": "DEVICE", "instruction": "230℃开始预热", "parameters": {"mode": "upper_lower_heat", "temperature_c": 230, "duration_seconds": null, "note": "wait_preheat_complete()"}, "requires_confirmation": false, "preconditions": [], "completion_condition": "预热完成"},
+        {"step_id": "S2.5", "action": "COOK", "executor": "DEVICE", "instruction": "放腔体中层关炉门，230℃烤约14分钟至鱼肉变白", "parameters": {"mode": "upper_lower_heat", "temperature_c": 230, "duration_seconds": 840, "note": "place_tray(middle,baking_tray)"}, "requires_confirmation": false, "preconditions": ["S2.4"], "completion_condition": "鱼肉变白"},
+        {"step_id": "S2.6", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出装盘", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S2.5"], "completion_condition": ""}
+      ],
+      "warnings": []
+    },
+    {
+      "recipe_name": "川味烤鱼",
+      "device_type": "steam_roast",
+      "ingredients": ["土豆150克", "莲藕150克", "海鲈鱼1000克", "辣椒干段10克", "蒜头50克", "葱花20克", "姜末30克", "香菜段20克", "熟白芝麻10克", "洋葱丝50克", "热水600克", "食用油50克", "蚝油5克", "豆瓣酱40克", "辣妹子酱20克", "料酒20克", "姜汁酒25克", "干花椒10克", "白糖10克", "盐5克", "火锅底料50克"],
+      "cooking_workflow": [
+        {"step_id": "S3.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S3.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "鱼去鳃内脏洗净背部切花刀", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S3.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "姜汁酒盐抹匀全身腌制15分钟", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 900, "note": "marinate"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S3.4", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "烤盘铺油纸刷油放入鱼", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S3.5", "action": "COOK", "executor": "DEVICE", "instruction": "烤盘放中上层，上下火230℃烤约18分钟", "parameters": {"mode": "upper_lower_heat", "temperature_c": 230, "duration_seconds": 1080, "note": "place_tray(middle_upper,baking_tray)"}, "requires_confirmation": false, "preconditions": [], "completion_condition": "鱼烤好取出备用"},
+        {"step_id": "S3.6", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "莲藕土豆去皮切0.5cm片泡水", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S3.7", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "莲藕土豆焯熟", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "外部焯水，超出腔体"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S3.8", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "炒锅爆香煮汤汁（豆瓣酱火锅底料等）", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "外部炒锅工序，超出微蒸烤腔体能力"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S3.9", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "装盘：蔬菜垫底放鱼淋汤汁撒葱花香菜芝麻", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S3.5", "S3.7", "S3.8"], "completion_condition": ""}
+      ],
+      "warnings": ["步骤8为外部炒锅工序，超出微蒸烤腔体能力，需人工在另一设备完成"]
+    },
+    {
+      "recipe_name": "烤秋刀鱼",
+      "device_type": "steam_roast",
+      "ingredients": ["秋刀鱼2条约180克", "柠檬1个约100克", "油10克", "料酒5克", "孜然粉5克", "黑胡椒碎2克", "白砂糖5克", "海盐3克", "烧烤汁15克"],
+      "cooking_workflow": [
+        {"step_id": "S4.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S4.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "秋刀鱼洗净去内脏沥干盐涂鱼身柠檬汁腌15分钟调酱汁", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 900, "note": "marinate"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S4.3", "action": "PREHEAT", "executor": "DEVICE", "instruction": "210℃开始预热", "parameters": {"mode": "upper_lower_heat", "temperature_c": 210, "duration_seconds": null, "note": "wait_preheat_complete()"}, "requires_confirmation": false, "preconditions": [], "completion_condition": "预热完成"},
+        {"step_id": "S4.4", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "鱼放垫油纸烤盘刷酱汁撒孜然柠檬皮屑", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S4.3"], "completion_condition": ""},
+        {"step_id": "S4.5", "action": "COOK", "executor": "DEVICE", "instruction": "放腔体中层关炉门，210℃烤约14分钟至鱼皮金黄", "parameters": {"mode": "upper_lower_heat", "temperature_c": 210, "duration_seconds": 840, "note": "place_tray(middle,baking_tray)"}, "requires_confirmation": false, "preconditions": ["S4.4"], "completion_condition": "鱼皮上色金黄"},
+        {"step_id": "S4.6", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出装盘", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S4.5"], "completion_condition": ""}
+      ],
+      "warnings": []
+    },
+    {
+      "recipe_name": "脆皮乳鸽",
+      "device_type": "steam_roast",
+      "ingredients": ["鸽子2只约600克", "葱10克", "姜10克", "八角1颗", "陈皮2克", "香叶2片", "豆蔻5颗", "丁香1颗", "草果1颗", "桂皮3克", "米酒20克", "盐10克", "热开水1500克", "大红浙醋20克", "麦芽糖10克", "五香粉1克"],
+      "cooking_workflow": [
+        {"step_id": "S5.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S5.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "鸽子宰好洗净脚塞肚膛翅尖搭翅根", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S5.3", "action": "COOK", "executor": "DEVICE", "instruction": "辅料包+热开水+米酒盐放蒸盘下层，100℃蒸30分钟制白卤水", "parameters": {"mode": "steam", "temperature_c": 100, "duration_seconds": 1800, "note": "place_tray(lower,steam_tray)"}, "requires_confirmation": false, "preconditions": [], "completion_condition": "白卤水完成"},
+        {"step_id": "S5.4", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "鸽子热水浸泡20秒去血污放白卤水", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 20, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S5.3"], "completion_condition": ""},
+        {"step_id": "S5.5", "action": "COOK", "executor": "DEVICE", "instruction": "白卤水放蒸盘下层，100℃蒸25分钟", "parameters": {"mode": "steam", "temperature_c": 100, "duration_seconds": 1500, "note": "place_tray(lower,steam_tray)"}, "requires_confirmation": false, "preconditions": ["S5.4"], "completion_condition": "蒸熟"},
+        {"step_id": "S5.6", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "麦芽糖大红浙醋拌匀", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": ["S5.5"], "completion_condition": ""},
+        {"step_id": "S5.7", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "刷麦芽糖醋汁通风晾约3小时；180℃开始预热", "parameters": {"mode": null, "temperature_c": 180, "duration_seconds": 10800, "note": "manual_operation + PREHEAT convection 180"}, "requires_confirmation": true, "preconditions": ["S5.6"], "completion_condition": "表皮干爽；预热完成"},
+        {"step_id": "S5.8", "action": "COOK", "executor": "DEVICE", "instruction": "鸽翅嘴包锡纸放烤盘，中层180℃热风烤20分钟", "parameters": {"mode": "convection", "temperature_c": 180, "duration_seconds": 1200, "note": "place_tray(middle,baking_tray) + pause_cooking(\"20分钟后换向\")"}, "requires_confirmation": false, "preconditions": ["S5.7"], "completion_condition": "暂停提示"},
+        {"step_id": "S5.9", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "暂停后开炉门调换烤盘位置，关门继续；180℃热风再烤10分钟至上色", "parameters": {"mode": "convection", "temperature_c": 180, "duration_seconds": 600, "note": "resume_cooking()"}, "requires_confirmation": true, "preconditions": ["S5.8"], "completion_condition": "表皮整体上色"}
+      ],
+      "warnings": ["含蒸+烤复合工艺，不能仅保留最终热风段", "步骤7晾干约3小时为人工长时间等待"]
+    },
+    {
+      "recipe_name": "港式菠萝包",
+      "device_type": "steam_roast",
+      "ingredients": ["低筋面粉60克", "高筋面粉230克", "纯牛奶140克", "全蛋液30克", "细砂糖45克", "盐3.5克", "干酵母3.5克", "黄油30克", "菠萝皮黄油57克", "菠萝皮细砂糖30克", "糖粉25克", "鸡蛋液57克", "菠萝皮低筋面粉145克", "粗砂糖5克"],
+      "cooking_workflow": [
+        {"step_id": "S6.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S6.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "主面团搅打至扩展阶段", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S6.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "盖膜28-30℃发酵1小时至2.5倍大", "parameters": {"mode": null, "temperature_c": 30, "duration_seconds": 3600, "note": "发酵（可入蒸烤箱发酵程序）"}, "requires_confirmation": true, "preconditions": [], "completion_condition": "2.5倍大"},
+        {"step_id": "S6.4", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "做菠萝皮冷藏松弛半小时", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 1800, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S6.5", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "整形分份压菠萝皮纹", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S6.6", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "水盒装满水，发酵程序35℃发酵45分钟至2倍大", "parameters": {"mode": "steam", "temperature_c": 35, "duration_seconds": 2700, "note": "发酵程序（温度采用正文值）"}, "requires_confirmation": true, "preconditions": ["S6.5"], "completion_condition": "2倍大"},
+        {"step_id": "S6.7", "action": "PREHEAT", "executor": "DEVICE", "instruction": "180℃开始预热", "parameters": {"mode": "upper_lower_heat", "temperature_c": 180, "duration_seconds": null, "note": "wait_preheat_complete()"}, "requires_confirmation": false, "preconditions": [], "completion_condition": "预热完成"},
+        {"step_id": "S6.8", "action": "COOK", "executor": "DEVICE", "instruction": "面包胚放中层，180℃烤22分钟", "parameters": {"mode": "upper_lower_heat", "temperature_c": 180, "duration_seconds": 1320, "note": "place_tray(middle,baking_tray)"}, "requires_confirmation": false, "preconditions": ["S6.7"], "completion_condition": "烤好"},
+        {"step_id": "S6.9", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出晾3分钟", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 180, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S6.8"], "completion_condition": ""}
+      ],
+      "warnings": ["菜谱表头标210℃而正文为180℃，已采用正文180℃"]
+    },
+    {
+      "recipe_name": "意大利水果派",
+      "device_type": "steam_roast",
+      "ingredients": ["低筋面粉300克", "黄油125克", "鸡蛋100克约2个", "草莓酱120克", "白砂糖75克", "泡打粉5克", "香草精1克"],
+      "cooking_workflow": [
+        {"step_id": "S7.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好食材，黄油软化", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S7.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "黄油糖打发分次加蛋液", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S7.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "加粉拌团冷藏松弛20分钟", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 1200, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S7.4", "action": "PREHEAT", "executor": "DEVICE", "instruction": "190℃开始预热", "parameters": {"mode": "upper_lower_heat", "temperature_c": 190, "duration_seconds": null, "note": "wait_preheat_complete()"}, "requires_confirmation": false, "preconditions": [], "completion_condition": "预热完成"},
+        {"step_id": "S7.5", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "分面团擀皮，派模放面皮倒草莓酱织网", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S7.4"], "completion_condition": ""},
+        {"step_id": "S7.6", "action": "COOK", "executor": "DEVICE", "instruction": "模具放烤架中层，190℃烤22分钟至上色", "parameters": {"mode": "upper_lower_heat", "temperature_c": 190, "duration_seconds": 1320, "note": "place_tray(middle,baking_tray)"}, "requires_confirmation": false, "preconditions": ["S7.5"], "completion_condition": "上色金黄"},
+        {"step_id": "S7.7", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出切块", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S7.6"], "completion_condition": ""}
+      ],
+      "warnings": []
+    },
+    {
+      "recipe_name": "芝士虾仁披萨",
+      "device_type": "steam_roast",
+      "ingredients": ["高筋面粉200克", "甜椒100克", "培根3片约60克", "芝士条6根约120克", "虾仁180克", "洋葱100克", "帕玛森干酪番茄酱150克", "大蒜粉1克", "马苏里拉奶酪丝30克", "帕玛森芝士粉10克", "水110克", "橄榄油15克", "胡椒粉3克", "糖15克", "盐3克", "干酵母粉5克"],
+      "cooking_workflow": [
+        {"step_id": "S8.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S8.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "揉面加酵母盐糖水和橄榄油，38℃发酵45分钟至2倍大", "parameters": {"mode": "steam", "temperature_c": 38, "duration_seconds": 2700, "note": "发酵功能"}, "requires_confirmation": true, "preconditions": [], "completion_condition": "2倍大"},
+        {"step_id": "S8.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "排气静置15-20分钟", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 1200, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S8.4", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "虾仁腌制，洋葱甜椒切块培根切片", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 600, "note": "prepare_ingredient + marinate"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S8.5", "action": "PREHEAT", "executor": "DEVICE", "instruction": "190℃开始预热", "parameters": {"mode": "upper_lower_heat", "temperature_c": 190, "duration_seconds": null, "note": "wait_preheat_complete()"}, "requires_confirmation": false, "preconditions": [], "completion_condition": "预热完成"},
+        {"step_id": "S8.6", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "擀饼皮卷边放烤盘，涂蒜味番茄酱撒料", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S8.5"], "completion_condition": ""},
+        {"step_id": "S8.7", "action": "COOK", "executor": "DEVICE", "instruction": "放中层，190℃烤21分钟至芝士融化饼皮上色", "parameters": {"mode": "upper_lower_heat", "temperature_c": 190, "duration_seconds": 1260, "note": "place_tray(middle,baking_tray)"}, "requires_confirmation": false, "preconditions": ["S8.6"], "completion_condition": "芝士全融上色"},
+        {"step_id": "S8.8", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出切块", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S8.7"], "completion_condition": ""}
+      ],
+      "warnings": []
+    },
+    {
+      "recipe_name": "发酵酸奶",
+      "device_type": "steam_roast",
+      "ingredients": ["原味发酵乳200克", "纯牛奶800克"],
+      "cooking_workflow": [
+        {"step_id": "S9.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S9.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "容器勺子开水消毒晾干", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation 容器消毒"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S9.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "酸奶牛奶混合均匀盖保鲜膜", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S9.4", "action": "COOK", "executor": "DEVICE", "instruction": "深碗放蒸盘下层，水盒满水，40℃发酵6小时", "parameters": {"mode": "steam", "temperature_c": 40, "duration_seconds": 21600, "note": "place_tray(lower,steam_tray) + 发酵程序"}, "requires_confirmation": false, "preconditions": ["S9.3"], "completion_condition": "发酵完成"},
+        {"step_id": "S9.5", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出冷藏4小时", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 14400, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S9.4"], "completion_condition": ""}
+      ],
+      "warnings": ["原文蒸汽40℃与发酵6小时，底层模式为发酵/低温蒸汽，需核实设备模式编码"]
+    },
+    {
+      "recipe_name": "糟卤鸭",
+      "device_type": "steam_roast",
+      "ingredients": ["鸭腿600克", "糟卤汁500克", "香葱段20克", "姜片20克", "鸡汁5克", "热水600克", "八角2颗", "花椒2克", "盐5克"],
+      "cooking_workflow": [
+        {"step_id": "S10.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S10.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "鸭腿去杂质洗净焯水", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "外部焯水，步骤不可省"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S10.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "汤碗放鸭腿配料封保鲜膜", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S10.4", "action": "COOK", "executor": "DEVICE", "instruction": "汤碗放蒸盘下层，水盒满水，100℃蒸50分钟", "parameters": {"mode": "steam", "temperature_c": 100, "duration_seconds": 3000, "note": "place_tray(lower,steam_tray)"}, "requires_confirmation": false, "preconditions": ["S10.3"], "completion_condition": "蒸好"},
+        {"step_id": "S10.5", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "泡汤汁晾凉封膜冷藏4小时以上", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 14400, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S10.4"], "completion_condition": ""},
+        {"step_id": "S10.6", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "砍块摆盘淋糟卤汁", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S10.5"], "completion_condition": ""}
+      ],
+      "warnings": []
+    },
+    {
+      "recipe_name": "南瓜粉蒸排骨",
+      "device_type": "steam_roast",
+      "ingredients": ["排骨500克", "南瓜400克", "蒸肉粉50克", "豆豉20克", "姜5克", "蒜2瓣约10克", "玉米淀粉5克", "料酒5克", "生抽5克", "盐2克", "香油5克", "水15克", "香葱5克", "白糖3克"],
+      "cooking_workflow": [
+        {"step_id": "S11.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S11.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "排骨切段冲洗，豆豉剁碎姜蒜末，排骨腌20分钟", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 1200, "note": "prepare_ingredient + marinate"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S11.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "南瓜切块加蒸肉粉水拌匀", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S11.4", "action": "COOK", "executor": "DEVICE", "instruction": "南瓜垫底放排骨，蒸盘中层，水盒加水，100℃蒸30分钟", "parameters": {"mode": "steam", "temperature_c": 100, "duration_seconds": 1800, "note": "place_tray(middle,steam_tray)"}, "requires_confirmation": false, "preconditions": ["S11.3"], "completion_condition": "蒸好"},
+        {"step_id": "S11.5", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "撒葱花", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S11.4"], "completion_condition": ""}
+      ],
+      "warnings": []
+    },
+    {
+      "recipe_name": "枸杞百合蒸鸡",
+      "device_type": "steam_roast",
+      "ingredients": ["鸡肉450克", "鲜百合20克", "枸杞10克", "红枣20克", "葱花10克", "鸡粉2克", "姜15克", "料酒6克", "生抽10克", "生粉5克", "食用油10克", "盐3克"],
+      "cooking_workflow": [
+        {"step_id": "S12.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S12.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "红枣去核切条，鸡斩块，姜切片，葱切花", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S12.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "鸡块加配料腌15分钟", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 900, "note": "marinate"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S12.4", "action": "COOK", "executor": "DEVICE", "instruction": "碟放蒸盘中层，水盒加水，100℃蒸16分钟", "parameters": {"mode": "steam", "temperature_c": 100, "duration_seconds": 960, "note": "place_tray(middle,steam_tray)"}, "requires_confirmation": false, "preconditions": ["S12.3"], "completion_condition": "蒸好"},
+        {"step_id": "S12.5", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "趁热撒葱花", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S12.4"], "completion_condition": ""}
+      ],
+      "warnings": ["菜名枸杞百合蒸鸡与设备菜单枸杞百合整鸡不一致，需确认菜单ID"]
+    },
+    {
+      "recipe_name": "吉祥如意八宝饭",
+      "device_type": "steam_roast",
+      "ingredients": ["黑糯米200克", "白糯米200克", "红豆沙馅100克", "去核小红枣干24颗约65克", "蜜枣8颗约100克", "干莲子24粒约30克", "腰果12粒约30克", "葡萄干48颗约20克", "猪油25克", "白砂糖15克"],
+      "cooking_workflow": [
+        {"step_id": "S13.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好食材（莲子红枣提前泡发，蜜枣泡30分钟）", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S13.2", "action": "COOK", "executor": "DEVICE", "instruction": "黑白糯米泡软加水超米面1cm，蒸盘下层，100℃蒸40分钟至熟暂停", "parameters": {"mode": "steam", "temperature_c": 100, "duration_seconds": 2400, "note": "place_tray(lower,steam_tray) + pause_cooking(\"米饭蒸熟后取出装配\")"}, "requires_confirmation": false, "preconditions": [], "completion_condition": "米饭蒸熟"},
+        {"step_id": "S13.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出米饭趁热加白砂糖猪油拌匀", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S13.2"], "completion_condition": ""},
+        {"step_id": "S13.4", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "碗底铺蜜枣莲子等果干", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S13.5", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "压饭入碗壁，中间放豆沙馅盖饭按压", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S13.3", "S13.4"], "completion_condition": ""},
+        {"step_id": "S13.6", "action": "COOK", "executor": "DEVICE", "instruction": "装碗放蒸盘下层，水盒加水，继续100℃蒸50分钟", "parameters": {"mode": "steam", "temperature_c": 100, "duration_seconds": 3000, "note": "place_tray(lower,steam_tray) + resume_cooking()"}, "requires_confirmation": false, "preconditions": ["S13.5"], "completion_condition": "蒸好"},
+        {"step_id": "S13.7", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "倒扣装盘", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S13.6"], "completion_condition": ""}
+      ],
+      "warnings": []
+    },
+    {
+      "recipe_name": "花旗参炖鸡汤",
+      "device_type": "steam_roast",
+      "ingredients": ["乌鸡1只约650克", "水1350克", "红枣10颗约40克", "花旗参8克", "枸杞8克", "姜片3片约15克", "盐3克"],
+      "cooking_workflow": [
+        {"step_id": "S14.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S14.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "乌鸡切块开水汆水洗净", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "外部汆水"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S14.3", "action": "COOK", "executor": "DEVICE", "instruction": "材料放汤煲蒸盘下层，水盒加水，100℃炖2小时（约1小时补水一次）", "parameters": {"mode": "steam", "temperature_c": 100, "duration_seconds": 7200, "note": "place_tray(lower,steam_tray)"}, "requires_confirmation": false, "preconditions": ["S14.2"], "completion_condition": "炖好"},
+        {"step_id": "S14.4", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出按口味加盐拌匀", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S14.3"], "completion_condition": ""}
+      ],
+      "warnings": ["约1小时需补水一次"]
+    },
+    {
+      "recipe_name": "鸡头米浓汤烩羊肚菌",
+      "device_type": "steam_roast",
+      "ingredients": ["红彩椒15克", "黄彩椒15克", "新鲜百合30克", "芦笋30克", "干羊肚菌80克", "干鸡头米60克", "清水600克", "旧庄蚝油15克", "白糖3克", "盐3克", "鸡汁50克"],
+      "cooking_workflow": [
+        {"step_id": "S15.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S15.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "鸡头米泡发，羊肚菌泡半小时", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 1800, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S15.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "彩椒菱形片，芦笋段，百合处理", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S15.4", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "汤煲加鸡汁水调料封保鲜膜", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S15.5", "action": "COOK", "executor": "DEVICE", "instruction": "汤煲放蒸盘下层，水盒加水，100℃合计蒸1小时", "parameters": {"mode": "steam", "temperature_c": 100, "duration_seconds": 3600, "note": "place_tray(lower,steam_tray)"}, "requires_confirmation": false, "preconditions": ["S15.4"], "completion_condition": "倒计时剩余10分钟"},
+        {"step_id": "S15.6", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "剩余10分钟开炉门加彩椒芦笋百合封膜放回继续", "parameters": {"mode": "steam", "temperature_c": 100, "duration_seconds": 600, "note": "pause_cooking(\"剩余10分钟加蔬菜\") + resume_cooking()"}, "requires_confirmation": true, "preconditions": ["S15.5"], "completion_condition": "蒸完剩余时间"},
+        {"step_id": "S15.7", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出盛碗", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S15.6"], "completion_condition": ""}
+      ],
+      "warnings": []
+    },
+    {
+      "recipe_name": "桃胶雪燕糖水",
+      "device_type": "steam_roast",
+      "ingredients": ["干桃胶8克", "干雪燕7克", "冰糖15克", "水300克"],
+      "cooking_workflow": [
+        {"step_id": "S16.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S16.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "桃胶雪燕分别泡发12小时以上", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 43200, "note": "prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S16.3", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "挑去桃胶黑杂质沥水", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S16.2"], "completion_condition": ""},
+        {"step_id": "S16.4", "action": "COOK", "executor": "DEVICE", "instruction": "桃胶雪燕冰糖水放汤煲盖好，蒸盘下层，水盒加水，100℃蒸1小时", "parameters": {"mode": "steam", "temperature_c": 100, "duration_seconds": 3600, "note": "place_tray(lower,steam_tray)"}, "requires_confirmation": false, "preconditions": ["S16.3"], "completion_condition": "蒸好"},
+        {"step_id": "S16.5", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出加枸杞稍凉", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S16.4"], "completion_condition": ""}
+      ],
+      "warnings": []
+    },
+    {
+      "recipe_name": "苹果烤猪排",
+      "device_type": "steam_roast",
+      "ingredients": ["红薯1个约120克", "苹果1个约240克", "猪排300克", "蒜瓣3瓣约15克", "柠檬3-4片约15克", "植物油10克", "烧烤酱50克", "黑胡椒碎1克", "红糖10克"],
+      "cooking_workflow": [
+        {"step_id": "S17.1", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "准备好所有食材", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": ""}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S17.2", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "猪排加烧烤酱黑胡椒蒜瓣腌2小时以上，红薯苹果去皮切块", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": 7200, "note": "marinate + prepare_ingredient"}, "requires_confirmation": true, "preconditions": [], "completion_condition": ""},
+        {"step_id": "S17.3", "action": "PREHEAT", "executor": "DEVICE", "instruction": "200℃开始预热（红薯苹果先用外部炒锅炒软）", "parameters": {"mode": "upper_lower_heat", "temperature_c": 200, "duration_seconds": null, "note": "wait_preheat_complete()；炒红薯苹果为外部工序"}, "requires_confirmation": false, "preconditions": [], "completion_condition": "预热完成"},
+        {"step_id": "S17.4", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "烤盘垫烘焙纸放炒好红薯苹果猪排柠檬片", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S17.3"], "completion_condition": ""},
+        {"step_id": "S17.5", "action": "COOK", "executor": "DEVICE", "instruction": "放中层，200℃烤40分钟至表面轻微上色", "parameters": {"mode": "upper_lower_heat", "temperature_c": 200, "duration_seconds": 2400, "note": "place_tray(middle,baking_tray)"}, "requires_confirmation": false, "preconditions": ["S17.4"], "completion_condition": "上色"},
+        {"step_id": "S17.6", "action": "OPERATOR_CONFIRM", "executor": "HUMAN", "instruction": "取出装盘", "parameters": {"mode": null, "temperature_c": null, "duration_seconds": null, "note": "manual_operation"}, "requires_confirmation": true, "preconditions": ["S17.5"], "completion_condition": ""}
+      ],
+      "warnings": ["步骤3含外部炒锅工序（炒红薯苹果），超出微蒸烤腔体能力"]
+    }
+  ]
+}

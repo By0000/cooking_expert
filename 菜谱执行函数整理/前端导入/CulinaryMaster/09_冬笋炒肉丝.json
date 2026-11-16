@@ -1,0 +1,53 @@
+{
+  "name": "冬笋炒肉丝",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "冬笋",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪肉",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "米酒",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    }
+  ],
+  "steps": [
+    "猪肉切丝，加入盐、糖、淀粉，腌制600s。",
+    "冬笋切丝，焯水300s，过冷水。",
+    "加热至160℃，放入肉丝，炒60s盛出。",
+    "加热至160℃，放入葱丝、姜丝、蒜爆香，倒入冬笋丝，翻炒60s。",
+    "加入30ml水，焖煮120s。",
+    "水收干时加入盐。",
+    "倒入肉丝、米酒，翻炒30s。",
+    "装盘。"
+  ],
+  "dishId": "dish_冬笋炒肉丝"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "泡椒猪皮",
+  "category": "川菜",
+  "ingredients": [
+    {
+      "name": "泡椒",
+      "amount": 80,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "泡姜",
+      "amount": 20,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪皮",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "料酒",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "味精",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "老姜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "老抽",
+      "amount": 5,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "白糖",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "猪皮去毛、切条；老姜切片；锅中加水，水开后放入猪皮条、老姜片、料酒，煮900s。",
+    "泡椒切丝，泡姜切丝。",
+    "锅中倒油，加热至160℃。",
+    "放入泡椒丝、泡姜丝爆香。",
+    "倒入煮熟的猪皮条，放入盐翻炒。",
+    "放入料酒、老抽翻炒120s。",
+    "撒入白糖、味精，关火装盘。",
+    "装盘完成。"
+  ],
+  "dishId": "dish_泡椒猪皮"
+}

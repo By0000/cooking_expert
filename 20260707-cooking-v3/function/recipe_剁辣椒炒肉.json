@@ -1,0 +1,363 @@
+{
+  "recipe_name": "剁辣椒炒肉",
+  "objects": [
+    {
+      "object_id": "obj_pork_raw",
+      "material": {"category": "Meat", "name": "Pork"},
+      "quantity": {"value": 250.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "whole", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "unseasoned",
+        "process": "unprepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_garlic_raw",
+      "material": {"category": "Seasoning", "name": "Garlic"},
+      "quantity": {"value": 10.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "whole", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "unseasoned",
+        "process": "unprepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_ginger_raw",
+      "material": {"category": "Seasoning", "name": "Ginger"},
+      "quantity": {"value": 10.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "whole", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "unseasoned",
+        "process": "unprepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_greenpepper_raw",
+      "material": {"category": "Vegetable", "name": "GreenPepper"},
+      "quantity": {"value": 100.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "whole", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "unseasoned",
+        "process": "unprepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_choppedchili",
+      "material": {"category": "Seasoning", "name": "ChoppedChili"},
+      "quantity": {"value": 30.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "minced", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "fermented",
+        "process": "prepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_starch",
+      "material": {"category": "Seasoning", "name": "Starch"},
+      "quantity": {"value": 5.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "mixture", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "unseasoned",
+        "process": "unprepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_salt",
+      "material": {"category": "Seasoning", "name": "Salt"},
+      "quantity": {"value": 2.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "mixture", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "unseasoned",
+        "process": "unprepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_oil",
+      "material": {"category": "Oil", "name": "CookingOil"},
+      "quantity": {"value": 15.0, "unit": "ml"},
+      "state": {
+        "physical": {"shape": "mixture", "structure": "liquid", "size": null},
+        "thermal": "unheated",
+        "chemical": "unseasoned",
+        "process": "unprepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_pork_minced",
+      "material": {"category": "Meat", "name": "Pork"},
+      "quantity": {"value": 250.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "minced", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "unseasoned",
+        "process": "prepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_garlic_minced",
+      "material": {"category": "Seasoning", "name": "Garlic"},
+      "quantity": {"value": 10.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "minced", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "unseasoned",
+        "process": "prepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_ginger_minced",
+      "material": {"category": "Seasoning", "name": "Ginger"},
+      "quantity": {"value": 10.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "minced", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "unseasoned",
+        "process": "prepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_greenpepper_chopped",
+      "material": {"category": "Vegetable", "name": "GreenPepper"},
+      "quantity": {"value": 100.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "minced", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "unseasoned",
+        "process": "prepared"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_pork_marinated",
+      "material": {"category": "Meat", "name": "Pork"},
+      "quantity": {"value": 257.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "minced", "structure": "solid", "size": null},
+        "thermal": "unheated",
+        "chemical": "seasoned",
+        "process": "marinated_ready"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    },
+    {
+      "object_id": "obj_dish_final",
+      "material": {"category": "Dish", "name": "ChoppedChiliPorkStirFry"},
+      "quantity": {"value": 412.0, "unit": "g"},
+      "state": {
+        "physical": {"shape": "mixture", "structure": "mixture", "size": null},
+        "thermal": "cooked",
+        "chemical": "seasoned",
+        "process": "finished"
+      },
+      "intrinsic_attributes": {"species": null, "origin": null, "quality": null, "freshness": null, "extra": {}}
+    }
+  ],
+  "hyperedges": [
+    {
+      "edge_id": "e_mince_pork",
+      "name": "MincePorkEdge",
+      "input_concepts": ["Pork"],
+      "action_concept": "Mince",
+      "output_concepts": ["PorkMinced"],
+      "device_capability_concepts": ["CuttingCapability"]
+    },
+    {
+      "edge_id": "e_mince_garlic",
+      "name": "MinceGarlicEdge",
+      "input_concepts": ["Garlic"],
+      "action_concept": "Mince",
+      "output_concepts": ["GarlicMinced"],
+      "device_capability_concepts": ["CuttingCapability"]
+    },
+    {
+      "edge_id": "e_mince_ginger",
+      "name": "MinceGingerEdge",
+      "input_concepts": ["Ginger"],
+      "action_concept": "Mince",
+      "output_concepts": ["GingerMinced"],
+      "device_capability_concepts": ["CuttingCapability"]
+    },
+    {
+      "edge_id": "e_chop_greenpepper",
+      "name": "ChopGreenPepperEdge",
+      "input_concepts": ["GreenPepper"],
+      "action_concept": "Chop",
+      "output_concepts": ["GreenPepperChopped"],
+      "device_capability_concepts": ["CuttingCapability"]
+    },
+    {
+      "edge_id": "e_marinate",
+      "name": "MarinatePorkEdge",
+      "input_concepts": ["PorkMinced", "Starch", "Salt"],
+      "action_concept": "Marinate",
+      "output_concepts": ["PorkMarinated"],
+      "device_capability_concepts": ["MixingCapability"]
+    },
+    {
+      "edge_id": "e_stirfry",
+      "name": "StirFryEdge",
+      "input_concepts": ["PorkMarinated", "GingerMinced", "GarlicMinced", "GreenPepperChopped", "ChoppedChili", "CookingOil"],
+      "action_concept": "StirFry",
+      "output_concepts": ["ChoppedChiliPorkStirFry"],
+      "device_capability_concepts": ["HeatingCapability", "StirringCapability"]
+    },
+    {
+      "edge_id": "e_serve",
+      "name": "ServeEdge",
+      "input_concepts": ["ChoppedChiliPorkStirFry"],
+      "action_concept": "Serve",
+      "output_concepts": ["ChoppedChiliPorkStirFry"],
+      "device_capability_concepts": ["MovingCapability"]
+    }
+  ],
+  "functions": [
+    {
+      "instance_id": "f1",
+      "hyperedge_id": "e_mince_pork",
+      "action": {"name": "Mince", "kind": "primitive"},
+      "inputs": ["obj_pork_raw"],
+      "devices": [
+        {"device_id": "knife01", "name": "Knife01", "capabilities": [{"name": "CuttingCapability"}]}
+      ],
+      "parameters": {"temperature_c": null, "duration_s": null, "speed": null, "amount": null, "custom": {}},
+      "expected_state_transitions": [
+        {"dimension": "physical", "source": "whole", "target": "minced"},
+        {"dimension": "process", "source": "unprepared", "target": "prepared"}
+      ],
+      "output_ids": ["obj_pork_minced"],
+      "constraints": []
+    },
+    {
+      "instance_id": "f2",
+      "hyperedge_id": "e_mince_garlic",
+      "action": {"name": "Mince", "kind": "primitive"},
+      "inputs": ["obj_garlic_raw"],
+      "devices": [
+        {"device_id": "knife01", "name": "Knife01", "capabilities": [{"name": "CuttingCapability"}]}
+      ],
+      "parameters": {"temperature_c": null, "duration_s": null, "speed": null, "amount": null, "custom": {}},
+      "expected_state_transitions": [
+        {"dimension": "physical", "source": "whole", "target": "minced"},
+        {"dimension": "process", "source": "unprepared", "target": "prepared"}
+      ],
+      "output_ids": ["obj_garlic_minced"],
+      "constraints": []
+    },
+    {
+      "instance_id": "f3",
+      "hyperedge_id": "e_mince_ginger",
+      "action": {"name": "Mince", "kind": "primitive"},
+      "inputs": ["obj_ginger_raw"],
+      "devices": [
+        {"device_id": "knife01", "name": "Knife01", "capabilities": [{"name": "CuttingCapability"}]}
+      ],
+      "parameters": {"temperature_c": null, "duration_s": null, "speed": null, "amount": null, "custom": {}},
+      "expected_state_transitions": [
+        {"dimension": "physical", "source": "whole", "target": "minced"},
+        {"dimension": "process", "source": "unprepared", "target": "prepared"}
+      ],
+      "output_ids": ["obj_ginger_minced"],
+      "constraints": []
+    },
+    {
+      "instance_id": "f4",
+      "hyperedge_id": "e_chop_greenpepper",
+      "action": {"name": "Chop", "kind": "primitive"},
+      "inputs": ["obj_greenpepper_raw"],
+      "devices": [
+        {"device_id": "knife01", "name": "Knife01", "capabilities": [{"name": "CuttingCapability"}]}
+      ],
+      "parameters": {"temperature_c": null, "duration_s": null, "speed": null, "amount": null, "custom": {}},
+      "expected_state_transitions": [
+        {"dimension": "physical", "source": "whole", "target": "minced"},
+        {"dimension": "process", "source": "unprepared", "target": "prepared"}
+      ],
+      "output_ids": ["obj_greenpepper_chopped"],
+      "constraints": []
+    },
+    {
+      "instance_id": "f5",
+      "hyperedge_id": "e_marinate",
+      "action": {"name": "Marinate", "kind": "primitive"},
+      "inputs": ["obj_pork_minced", "obj_starch", "obj_salt"],
+      "devices": [
+        {"device_id": "bowl01", "name": "Bowl01", "capabilities": [{"name": "MixingCapability"}]}
+      ],
+      "parameters": {"temperature_c": null, "duration_s": null, "speed": null, "amount": null, "custom": {}},
+      "expected_state_transitions": [
+        {"dimension": "chemical", "source": "unseasoned", "target": "seasoned"},
+        {"dimension": "process", "source": "prepared", "target": "marinated_ready"}
+      ],
+      "output_ids": ["obj_pork_marinated"],
+      "constraints": []
+    },
+    {
+      "instance_id": "f6",
+      "hyperedge_id": "e_stirfry",
+      "action": {"name": "StirFry", "kind": "composite", "sub_actions": ["Heat", "Pour", "Stir"]},
+      "inputs": [
+        "obj_pork_marinated",
+        "obj_ginger_minced",
+        "obj_garlic_minced",
+        "obj_greenpepper_chopped",
+        "obj_choppedchili",
+        "obj_oil"
+      ],
+      "devices": [
+        {"device_id": "pan01", "name": "Pan01", "capabilities": [{"name": "HeatingCapability"}, {"name": "StirringCapability"}]}
+      ],
+      "parameters": {"temperature_c": 160.0, "duration_s": 120.0, "speed": null, "amount": null, "custom": {}},
+      "expected_state_transitions": [
+        {"dimension": "physical", "source": "minced", "target": "mixture"},
+        {"dimension": "thermal", "source": "unheated", "target": "cooked"},
+        {"dimension": "process", "source": "marinated_ready", "target": "finished"}
+      ],
+      "output_ids": ["obj_dish_final"],
+      "constraints": ["temperature_c >= 160", "duration_s >= 120"]
+    }
+  ],
+  "state_edges": [
+    {"source_function": "f1", "target_function": "f5", "transferred_object_ids": ["obj_pork_minced"]},
+    {"source_function": "f5", "target_function": "f6", "transferred_object_ids": ["obj_pork_marinated"]},
+    {"source_function": "f2", "target_function": "f6", "transferred_object_ids": ["obj_garlic_minced"]},
+    {"source_function": "f3", "target_function": "f6", "transferred_object_ids": ["obj_ginger_minced"]},
+    {"source_function": "f4", "target_function": "f6", "transferred_object_ids": ["obj_greenpepper_chopped"]}
+  ],
+  "dependency_edges": [
+    {"predecessor": "f1", "successor": "f5"},
+    {"predecessor": "f5", "successor": "f6"},
+    {"predecessor": "f2", "successor": "f6"},
+    {"predecessor": "f3", "successor": "f6"},
+    {"predecessor": "f4", "successor": "f6"}
+  ],
+  "resource_edges": [
+    {"function_instance": "f1", "device_instance": "knife01", "relation": "uses"},
+    {"function_instance": "f2", "device_instance": "knife01", "relation": "uses"},
+    {"function_instance": "f3", "device_instance": "knife01", "relation": "uses"},
+    {"function_instance": "f4", "device_instance": "knife01", "relation": "uses"},
+    {"function_instance": "f5", "device_instance": "bowl01", "relation": "uses"},
+    {"function_instance": "f6", "device_instance": "pan01", "relation": "uses"}
+  ],
+  "constraint_edges": [
+    {"function_instance": "f6", "constraint": "temperature_c >= 160"},
+    {"function_instance": "f6", "constraint": "duration_s >= 120"}
+  ]
+}

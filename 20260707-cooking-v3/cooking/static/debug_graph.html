@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>图可视化调试工具</title>
+<style>
+body { margin: 20px; font-family: monospace; }
+.section { border: 1px solid #ddd; padding: 15px; margin-bottom: 15px; }
+h2 { margin-top: 0; }
+button { padding: 10px 15px; margin: 5px; cursor: pointer; }
+.log { background: #f5f5f5; padding: 10px; max-height: 400px; overflow: auto; font-size: 12px; }
+.log div { margin: 2px 0; }
+.error { color: red; }
+.success { color: green; }
+.info { color: blue; }
+</style>
+</head>
+<body>
+
+<h1>图可视化调试工具</h1>
+
+<div class="section">
+  <h2>1. 容器信息</h2>
+  <div id="containerInfo"></div>
+</div>
+
+<div class="section">
+  <h2>2. Cytoscape状态</h2>
+  <div id="cyInfo"></div>
+  <button onclick="checkCytoscape()">检查Cytoscape</button>
+</div>
+
+<div class="section">
+  <h2>3. API测试</h2>
+  <button onclick="testDishesAPI()">测试 /api/graph/dishes</button>
+  <div id="apiResult"></div>
+</div>
+
+<div class="section">
+  <h2>4. 操作日志</h2>
+  <button onclick="clearLog()">清空日志</button>
+  <div class="log" id="log"></div>
+</div>
+
+<div class="section">
+  <h2>5. 图可视化测试</h2>
+  <div id="graphView" style="width:100%; height:400px; border:2px solid #1f7a5a;"></div>
+  <button onclick="initTestGraph()">初始化图</button>
+  <button onclick="loadDishes()">加载菜品</button>
+  <button onclick="clearGraph()">清空图</button>
+  <button onclick="resizeGraph()">调整尺寸</button>
+</div>
+
+<script src="https://unpkg.com/cytoscape@3.28.1/dist/cytoscape.min.js"></script>
+<script>
+let cy = null;
+const logs = [];
+
+function log(message, type = 'info') {
+  const timestamp = new Date().toLocaleTimeString();
+  const entry = `[${timestamp}] ${message}`;
+  logs.push({time: timestamp, msg: message, type});
+
+  const logDiv = document.getElementById('log');
+  const div = document.createElement('div');
+  div.className = type;
+  div.textContent = entry;
+  logDiv.appendChild(div);
+  logDiv.scrollTop = logDiv.scrollHeight;
+
+  console.log(entry);
+}
+
+function clearLog() {
+  document.getElementById('log').innerHTML = '';
+  logs.length = 0;
+}
+
+function updateContainerInfo() {
+  const container = document.getElementById('graphView');
+  const info = `
+    存在: ${!!container}<br>
+    宽度: ${container.offsetWidth}px<br>
+    高度: ${container.offsetHeight}px<br>
+    可见: ${container.offsetWidth > 0 && container.offsetHeight > 0}
+  `;
+  document.getElementById('containerInfo').innerHTML = info;
+  log(`容器尺寸: ${container.offsetWidth}x${container.offsetHeight}`);
+}
+
+function checkCytoscape() {
+  if (!cy) {
+    document.getElementById('cyInfo').innerHTML = '<span class="error">Cytoscape未初始化</span>';
+    log('Cytoscape未初始化', 'error');
+    return;
+  }
+
+  const info = `
+    实例存在: ${!!cy}<br>
+    容器宽度: ${cy.width()}px<br>
+    容器高度: ${cy.height()}px<br>
+    节点数: ${cy.nodes().length}<br>
+    边数: ${cy.edges().length}
+  `;
+  document.getElementById('cyInfo').innerHTML = info;
+  log(`Cytoscape状态: ${cy.nodes().length}个节点, ${cy.edges().length}条边`, 'success');
+}
+
+async function testDishesAPI() {
+  try {
+    log('请求 /api/graph/dishes...');
+    const response = await fetch('/api/graph/dishes');
+
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+
+    const data = await response.json();
+    const result = `
+      <div class="success">API请求成功</div>
+      <pre>${JSON.stringify(data, null, 2)}</pre>
+    `;
+    document.getElementById('apiResult').innerHTML = result;
+    log(`API返回: ${data.nodes ? data.nodes.length : 0}个菜品`, 'success');
+  } catch (error) {
+    const result = `<div class="error">API请求失败: ${error.message}</div>`;
+    document.getElementById('apiResult').innerHTML = result;
+    log(`API失败: ${error.message}`, 'error');
+  }
+}
+
+function initTestGraph() {
+  const container = document.getElementById('graphView');
+
+  if (cy) {
+    log('Cytoscape已存在，先销毁', 'info');
+    cy.destroy();
+    cy = null;
+  }
+
+  log('初始化Cytoscape...', 'info');
+  updateContainerInfo();
+
+  try {
+    cy = cytoscape({
+      container: container,
+      style: [
+        {
+          selector: 'node',
+          style: {
+            'label': 'data(label)',
+            'text-valign': 'center',
+            'text-halign': 'center',
+            'background-color': '#1f7a5a',
+            'color': '#fff',
+            'width': 80,
+            'height': 80
+          }
+        },
+        {
+          selector: 'edge',
+          style: {
+            'width': 2,
+            'line-color': '#ccc',
+            'target-arrow-color': '#ccc',
+            'target-arrow-shape': 'triangle'
+          }
+        }
+      ],
+      layout: { name: 'grid' }
+    });
+
+    log('Cytoscape初始化成功', 'success');
+    checkCytoscape();
+
+    // 添加测试节点
+    cy.add([
+      { data: { id: 'test1', label: '测试节点1' } },
+      { data: { id: 'test2', label: '测试节点2' } }
+    ]);
+
+    cy.layout({ name: 'grid', padding: 30 }).run();
+    log('添加了2个测试节点', 'success');
+
+  } catch (error) {
+    log(`初始化失败: ${error.message}`, 'error');
+    console.error(error);
+  }
+}
+
+async function loadDishes() {
+  if (!cy) {
+    log('请先初始化图', 'error');
+    return;
+  }
+
+  try {
+    log('清空现有节点...', 'info');
+    cy.elements().remove();
+
+    log('请求菜品数据...', 'info');
+    const response = await fetch('/api/graph/dishes');
+
+    if (!response.ok) {
+      throw new Error(`HTTP ${response.status}`);
+    }
+
+    const data = await response.json();
+    log(`收到 ${data.nodes ? data.nodes.length : 0} 个菜品`, 'info');
+
+    if (data.nodes && data.nodes.length > 0) {
+      log('添加节点到图中...', 'info');
+      cy.add(data.nodes);
+
+      log('运行布局...', 'info');
+      const layout = cy.layout({
+        name: 'grid',
+        rows: Math.ceil(Math.sqrt(data.nodes.length)),
+        padding: 50
+      });
+      layout.run();
+
+      setTimeout(() => {
+        cy.fit(null, 50);
+        log(`✓ 完成！显示 ${cy.nodes().length} 个节点`, 'success');
+        checkCytoscape();
+      }, 500);
+
+    } else {
+      log('没有菜品数据', 'error');
+    }
+
+  } catch (error) {
+    log(`加载失败: ${error.message}`, 'error');
+    console.error(error);
+  }
+}
+
+function clearGraph() {
+  if (!cy) {
+    log('Cytoscape未初始化', 'error');
+    return;
+  }
+
+  log('清空图...', 'info');
+  cy.elements().remove();
+  log(`✓ 已清空，当前 ${cy.nodes().length} 个节点`, 'success');
+  checkCytoscape();
+}
+
+function resizeGraph() {
+  if (!cy) {
+    log('Cytoscape未初始化', 'error');
+    return;
+  }
+
+  log('调整容器尺寸...', 'info');
+  updateContainerInfo();
+  cy.resize();
+  log(`✓ 调整完成: ${cy.width()}x${cy.height()}`, 'success');
+  checkCytoscape();
+}
+
+// 页面加载时检查容器
+window.addEventListener('load', () => {
+  log('页面已加载', 'success');
+  updateContainerInfo();
+});
+
+// 监听窗口大小变化
+window.addEventListener('resize', () => {
+  log('窗口大小改变');
+  updateContainerInfo();
+  if (cy) {
+    cy.resize();
+  }
+});
+</script>
+
+</body>
+</html>

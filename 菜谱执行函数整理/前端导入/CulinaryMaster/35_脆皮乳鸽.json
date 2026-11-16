@@ -1,0 +1,103 @@
+{
+  "name": "脆皮乳鸽",
+  "category": "智能餐厅",
+  "ingredients": [
+    {
+      "name": "鸽子",
+      "amount": 600,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "八角",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "陈皮",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "香叶",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "豆蔻",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "丁香",
+      "amount": 0.5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "草果",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "桂皮",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "米酒",
+      "amount": 20,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "大红浙醋",
+      "amount": 20,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "麦芽糖",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "五香粉",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "鸽子宰好洗净，脚塞入肚膛，翅尖搭翅根；辅料包（姜葱八角陈皮香叶豆蔻丁香草果桂皮）加热开水、米酒、盐成白卤水，蒸盘放腔体下层100℃蒸30分钟。",
+    "蒸烤箱启动【脆皮乳鸽】菜单，180℃开始预热。",
+    "鸽身刷麦芽糖醋汁，晾至表皮干爽；预热结束后放入腔体中层，关炉门，热风烘烤模式180℃烤20分钟后暂停，打开炉门调换烤盘位置，关门继续热风180℃烤10分钟至整体上色。",
+    "烤好后取出装盘食用。"
+  ],
+  "dishId": "dish_脆皮乳鸽"
+}

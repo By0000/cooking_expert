@@ -1,0 +1,67 @@
+{
+  "name": "烤秋刀鱼",
+  "category": "智能餐厅",
+  "ingredients": [
+    {
+      "name": "秋刀鱼",
+      "amount": 180,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "柠檬",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "油",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "料酒",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "孜然粉",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "黑胡椒碎",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白砂糖",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "海盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "烧烤汁",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "秋刀鱼洗净去内脏沥干，盐涂满鱼身内外，半个柠檬挤汁腌15分钟；烧烤汁、白砂糖、料酒、黑胡椒碎调成酱汁。",
+    "蒸烤箱启动【烤秋刀鱼】菜单，210℃开始预热。",
+    "秋刀鱼放垫油纸烤盘，刷酱汁撒孜然粉、柠檬皮屑；预热结束后放入腔体中层，关炉门，烘烤模式210℃烤14分钟至鱼皮上色金黄。",
+    "烤好后取出装盘食用。"
+  ],
+  "dishId": "dish_烤秋刀鱼"
+}

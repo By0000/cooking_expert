@@ -1,0 +1,72 @@
+{
+  "name": "吉祥如意八宝饭",
+  "category": "家庭厨房",
+  "ingredients": [
+    {
+      "name": "黑糯米",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "白糯米",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "红豆沙馅",
+      "amount": 100,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "去核小红枣干",
+      "amount": 65,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蜜枣",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干莲子",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "腰果",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葡萄干",
+      "amount": 20,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪油",
+      "amount": 25,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "白砂糖",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "莲子红枣泡发，蜜枣浸泡30分钟；黑白糯米洗净泡软，深碗加水上锅，放蒸盘置腔体下层，关炉门，水盒加水，营养纯蒸模式100℃烹饪40分钟至熟后暂停。",
+    "取出米饭趁热加白砂糖和猪油拌匀；圆底碗铺蜜枣莲子腰果葡萄干小红枣，压入米饭形成四周高中间低，放豆沙馅，盖剩余米饭压实；装碗放蒸盘置腔体下层，关炉门，水盒加水，点击继续，营养纯蒸模式100℃继续烹饪50分钟。",
+    "烹饪结束后取出，倒扣在盘子上即可享用。"
+  ],
+  "dishId": "dish_吉祥如意八宝饭"
+}

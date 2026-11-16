@@ -1,0 +1,50 @@
+{
+  "name": "清炒山药",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "铁棍山药",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "黄瓜",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干木耳",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡精",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "山药去皮洗净切片，放入白醋水浸泡120s；胡萝卜去皮切菱形块，黄瓜去心切菱形块；干木耳泡发600s。",
+    "黄瓜在100℃沸水焯水30s，捞出过凉；山药焯水60s，捞出过凉；木耳焯水30s，捞出过凉。",
+    "锅中倒15ml油，180℃煸炒胡萝卜60s。",
+    "加入山药、黄瓜、木耳，加盐和鸡精，翻炒30s，出锅。",
+    "装盘。"
+  ],
+  "dishId": "dish_清炒山药"
+}

@@ -1,0 +1,28 @@
+[
+  {
+    "name": "recipe_extraction",
+    "description": "菜谱实体和关系抽取模板",
+    "system_prompt": "你是一个专业的中式菜谱分析专家，擅长从菜谱文本中抽取结构化的实体和关系。请仔细分析菜谱内容，准确识别所有实体和关系，确保实体ID引用正确，关系描述要准确反映实体间的逻辑关系。",
+    "user_prompt_template": "请分析以下中式菜谱文本，抽取其中的实体和关系，并按照指定格式输出。\n\n## 实体类型定义：\n{entity_types}\n\n## 关系类型定义：\n{relationship_types}\n\n\n## 菜谱文本：\n{recipe_text}\n\n## 输出要求：\n请以JSON格式输出，包含两个主要字段：entities和relationships。\n\n### entities格式：\n每个实体包含：\n- id: 实体唯一标识符（从0开始递增）\n- type: 实体类型（必须从上述定义的类型中选择）\n- text: 实体的具体文本内容\n- step: 实体所在的步骤编号（0表示初始信息）\n\n### relationships格式：\n每个关系包含：\n- from: 起始实体ID\n- to: 目标实体ID\n- type: 关系类型（必须从上述定义的类型中选择）\n- text: 关系的中文描述，格式为\"<实体1，关系类型，实体2>\"\n- step: 关系所在的步骤编号\n\n## 注意事项：\n1. 仔细分析菜谱的每个步骤，准确识别实体和关系\n2. 确保实体ID引用正确\n3. 关系描述要准确反映实体间的逻辑关系\n4. 步骤编号要准确对应菜谱中的步骤\n5. 输出必须是有效的JSON格式\n6. 优先识别食材、调料、工具、动作等核心实体\n7. 注意识别数量、时间、温度、外观等属性实体\n\n## 重要：固定关系方向示例\n请注意以下常见的固定关系方向，在抽取时务必遵循：\n- 数量 → 食材：'200g → 青椒'（Attr关系）\n- 食材 → 方法：'土豆 → 切块'（Handle关系）\n- 温度 → 动作：'180℃ → 炒'（Cond关系）\n- 时间 → 动作：'30秒 → 炒'（Cond关系）\n\n请开始分析：",
+    "parameters": [
+      "entity_types",
+      "relationship_types",
+      "recipe_text"
+    ],
+    "category": "recipe",
+    "version": "2.1"
+  },
+  {
+    "name": "relationship_extraction",
+    "description": "关系抽取模板",
+    "system_prompt": "你是一个专业的中式菜谱分析专家，擅长分析实体间的关系。请仔细分析菜谱内容，准确识别实体间的逻辑关系。",
+    "user_prompt_template": "基于已识别的实体，专门抽取它们之间的关系。\n\n## 关系类型定义：\n{relationship_types}\n\n## 已识别的实体：\n{entities_text}\n\n## 菜谱文本：\n{recipe_text}\n\n## 输出要求：\n请以JSON格式输出，包含一个relationships字段。每个关系包含：\n- from: 起始实体ID\n- to: 目标实体ID\n- type: 关系类型（必须从上述定义的类型中选择）\n- text: 关系的中文描述，格式为\"<实体1，关系类型，实体2>\"\n- step: 关系所在的步骤编号\n\n## 注意事项：\n1. 确保实体ID引用正确\n2. 关系描述要准确反映实体间的逻辑关系\n3. 只创建有意义的关系\n4. 输出必须是有效的JSON格式\n\n请开始分析：",
+    "parameters": [
+      "relationship_types",
+      "entities_text",
+      "recipe_text"
+    ],
+    "category": "extraction",
+    "version": "1.0"
+  }
+]

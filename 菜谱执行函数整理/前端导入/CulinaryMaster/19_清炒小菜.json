@@ -1,0 +1,65 @@
+{
+  "name": "清炒小菜",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "长豆角",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "香菇",
+      "amount": 80,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "料酒",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "胡萝卜切条，香菇切片，长豆角切段，葱切片，姜切片。",
+    "锅加热至180℃，倒入15ml食用油，加热至油温120℃。",
+    "加入葱、姜，在180℃下翻炒30s。",
+    "加入胡萝卜条，在180℃下翻炒30s。",
+    "加入长豆角段，在180℃下翻炒60s。",
+    "加入香菇片，在180℃下翻炒60s。",
+    "加入料酒，在180℃下翻炒30s；加入盐，在180℃下翻炒30s即可出锅。",
+    "装盘。"
+  ],
+  "dishId": "dish_清炒小菜"
+}

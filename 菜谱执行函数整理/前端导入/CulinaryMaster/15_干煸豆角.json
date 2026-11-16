@@ -1,0 +1,95 @@
+{
+  "name": "干煸豆角",
+  "category": "川菜",
+  "ingredients": [
+    {
+      "name": "食用油",
+      "amount": 30,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "花椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "麻椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "干辣椒",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "四季豆",
+      "amount": 500,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪肉馅",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "生抽",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "蚝油",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 4,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "清洗四季豆，折成段；葱切段，姜切片，蒜切片，干辣椒切段。",
+    "锅中加入30ml食用油，加热至150℃。",
+    "放入四季豆，保持160℃翻炒至表面微皱，约240s，盛出备用。",
+    "锅中留底油，放入葱段、姜片、蒜片、干辣椒段、花椒、麻椒，煸炒出香约30s。",
+    "加入猪肉馅，翻炒至变色约60s。",
+    "加入煸好的四季豆，翻炒均匀约30s。",
+    "加入盐、生抽、蚝油、糖，翻炒均匀，出锅。",
+    "装盘。"
+  ],
+  "dishId": "dish_干煸豆角"
+}

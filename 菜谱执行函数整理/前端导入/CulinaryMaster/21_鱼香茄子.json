@@ -1,0 +1,82 @@
+{
+  "name": "鱼香茄子",
+  "category": "川菜",
+  "ingredients": [
+    {
+      "name": "茄子",
+      "amount": 500,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪肉末",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "郫县豆瓣酱",
+      "amount": 30,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白糖",
+      "amount": 20,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "醋",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "生抽",
+      "amount": 15,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 200,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "茄子洗净，切成长条；葱切葱花（部分留作爆香，部分最后撒），姜切末，蒜切末。",
+    "调鱼香汁：将生抽、醋、白糖、盐混合均匀。",
+    "锅中倒入200ml食用油，加热至180℃，放入茄条炸至变软约120s，捞出沥油300s。",
+    "倒出大部分油，留15ml底油，加热至150℃，加入葱末、姜末、蒜末和郫县豆瓣酱，炒30s。",
+    "加入沥干的茄条和猪肉末，大火翻炒至200℃，约120s。",
+    "倒入鱼香汁，撒上剩余葱花，快速翻炒30s。",
+    "装盘。"
+  ],
+  "dishId": "dish_鱼香茄子"
+}

@@ -1,0 +1,285 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RecipeExtractionSchema",
+  "description": "供大模型从菜谱文本中抽取结构化信息使用。字段与 cooking_functional_model.py 中的数据类严格对应，抽取结果可直接映射为 CookingObject / ProcessHyperedge / FunctionInstance / RecipeExecutionGraph。",
+  "$defs": {
+    "Shape": {
+      "type": "string",
+      "enum": ["whole", "strip", "slice", "dice", "minced", "mixture"],
+      "description": "对象的几何切割形态：整体/条丝状/片状/丁状/碎末状/混合形态"
+    },
+    "Structure": {
+      "type": "string",
+      "enum": ["solid", "liquid", "paste", "mixture", "emulsion"],
+      "description": "对象的宏观物态：固态/液态/糊状/混合态/乳化态"
+    },
+    "ThermalState": {
+      "type": "string",
+      "enum": ["unheated", "heated", "partially_cooked", "cooked", "overcooked", "cooled"],
+      "description": "热处理历史语义状态，不含具体温度数值"
+    },
+    "ChemicalState": {
+      "type": "string",
+      "enum": ["unseasoned", "seasoned", "marinated", "fermented", "caramelized"],
+      "description": "调味/腌制/发酵/焦化等成分变化状态"
+    },
+    "ProcessState": {
+      "type": "string",
+      "enum": ["unprepared", "prepared", "marinated_ready", "precooked", "finished"],
+      "description": "对象在整体工艺流程中所处的阶段"
+    },
+    "Size": {
+      "type": "object",
+      "description": "尺寸信息，文本未提及的维度留空，不要臆造数值",
+      "properties": {
+        "length_mm": {"type": ["number", "null"]},
+        "width_mm": {"type": ["number", "null"]},
+        "thickness_mm": {"type": ["number", "null"]}
+      },
+      "additionalProperties": false
+    },
+    "PhysicalState": {
+      "type": "object",
+      "required": ["shape", "structure"],
+      "properties": {
+        "shape": {"$ref": "#/$defs/Shape"},
+        "structure": {"$ref": "#/$defs/Structure"},
+        "size": {"anyOf": [{"$ref": "#/$defs/Size"}, {"type": "null"}]}
+      },
+      "additionalProperties": false
+    },
+    "CookingState": {
+      "type": "object",
+      "description": "四维状态必须同时给出，缺乏文本依据时用最合理的默认值（如未提及热处理则为 unheated）",
+      "required": ["physical", "thermal", "chemical", "process"],
+      "properties": {
+        "physical": {"$ref": "#/$defs/PhysicalState"},
+        "thermal": {"$ref": "#/$defs/ThermalState"},
+        "chemical": {"$ref": "#/$defs/ChemicalState"},
+        "process": {"$ref": "#/$defs/ProcessState"}
+      },
+      "additionalProperties": false
+    },
+    "Material": {
+      "type": "object",
+      "required": ["category", "name"],
+      "properties": {
+        "category": {"type": "string", "description": "大类，如 Meat / Vegetable / Seasoning / Oil"},
+        "name": {"type": "string", "description": "具体名称，如 Pork / GreenPepper"}
+      },
+      "additionalProperties": false
+    },
+    "Quantity": {
+      "type": "object",
+      "required": ["value", "unit"],
+      "properties": {
+        "value": {"type": "number"},
+        "unit": {"type": "string", "description": "如 g / ml / 个 / 份"}
+      },
+      "additionalProperties": false
+    },
+    "IntrinsicAttributes": {
+      "type": "object",
+      "description": "对象固有属性，文本未提及的字段留 null，不要编造",
+      "properties": {
+        "species": {"type": ["string", "null"]},
+        "origin": {"type": ["string", "null"]},
+        "quality": {"type": ["string", "null"]},
+        "freshness": {"type": ["string", "null"]},
+        "extra": {"type": "object", "description": "其他未预定义的固有属性"}
+      },
+      "additionalProperties": false
+    },
+    "CookingObject": {
+      "type": "object",
+      "description": "一个具体的烹饪对象：原始食材、中间产物或最终成品",
+      "required": ["object_id", "material", "quantity", "state", "intrinsic_attributes"],
+      "properties": {
+        "object_id": {"type": "string", "description": "在本次抽取范围内唯一的对象标识，如 obj_pork_raw"},
+        "material": {"$ref": "#/$defs/Material"},
+        "quantity": {"$ref": "#/$defs/Quantity"},
+        "state": {"$ref": "#/$defs/CookingState"},
+        "intrinsic_attributes": {"$ref": "#/$defs/IntrinsicAttributes"}
+      },
+      "additionalProperties": false
+    },
+    "Action": {
+      "type": "object",
+      "description": "动作：原子动作只需 name；复合动作额外给出 sub_actions 序列",
+      "required": ["name", "kind"],
+      "properties": {
+        "name": {"type": "string", "description": "动作名，如 Cut / Heat / StirFry"},
+        "kind": {"type": "string", "enum": ["primitive", "composite"]},
+        "sub_actions": {
+          "type": "array",
+          "description": "仅当 kind=composite 时填写，按执行顺序列出原子动作名",
+          "items": {"type": "string"}
+        }
+      },
+      "additionalProperties": false
+    },
+    "DeviceCapability": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string", "description": "设备能力标签，如 CuttingCapability / HeatingCapability"}
+      },
+      "additionalProperties": false
+    },
+    "DeviceInstance": {
+      "type": "object",
+      "required": ["device_id", "name", "capabilities"],
+      "properties": {
+        "device_id": {"type": "string"},
+        "name": {"type": "string", "description": "设备名称，如 Knife01 / Pan01"},
+        "capabilities": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/DeviceCapability"}
+        }
+      },
+      "additionalProperties": false
+    },
+    "ProcessParameters": {
+      "type": "object",
+      "description": "执行控制变量，不是对象状态；文本未给出的字段留 null",
+      "properties": {
+        "temperature_c": {"type": ["number", "null"], "description": "温度，摄氏度"},
+        "duration_s": {"type": ["number", "null"], "description": "时长，秒"},
+        "speed": {"type": ["number", "null"]},
+        "amount": {"type": ["number", "null"]},
+        "custom": {"type": "object", "description": "其他未预定义的参数键值对"}
+      },
+      "additionalProperties": false
+    },
+    "StateTransition": {
+      "type": "object",
+      "description": "一次动作对某一状态维度造成的变化，从 source 变为 target",
+      "required": ["dimension", "source", "target"],
+      "properties": {
+        "dimension": {"type": "string", "enum": ["physical", "thermal", "chemical", "process"]},
+        "source": {"type": "string", "description": "变化前的取值（对应 dimension 所在枚举的字符串值）"},
+        "target": {"type": "string", "description": "变化后的取值（对应 dimension 所在枚举的字符串值）"}
+      },
+      "additionalProperties": false
+    },
+    "ProcessHyperedge": {
+      "type": "object",
+      "description": "工艺超边 e_i：知识层面的多输入-动作-多输出关系，只用概念名，不含具体对象/设备/参数",
+      "required": ["edge_id", "name", "input_concepts", "action_concept", "output_concepts"],
+      "properties": {
+        "edge_id": {"type": "string"},
+        "name": {"type": "string"},
+        "input_concepts": {"type": "array", "items": {"type": "string"}},
+        "action_concept": {"type": "string"},
+        "output_concepts": {"type": "array", "items": {"type": "string"}},
+        "device_capability_concepts": {"type": "array", "items": {"type": "string"}},
+        "parameter_concepts": {"type": "array", "items": {"type": "string"}},
+        "condition_concepts": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "FunctionInstance": {
+      "type": "object",
+      "description": "函数实例 f_i：菜谱中一个具体操作步骤",
+      "required": ["instance_id", "hyperedge_id", "action", "inputs", "devices", "parameters", "output_ids"],
+      "properties": {
+        "instance_id": {"type": "string", "description": "如 f1 / f2"},
+        "hyperedge_id": {"type": "string", "description": "引用 hyperedges 数组中某个 edge_id"},
+        "action": {"$ref": "#/$defs/Action"},
+        "inputs": {
+          "type": "array",
+          "description": "引用的输入对象 id 列表（对应 objects 数组中的 object_id）",
+          "items": {"type": "string"}
+        },
+        "devices": {
+          "type": "array",
+          "items": {"$ref": "#/$defs/DeviceInstance"}
+        },
+        "parameters": {"$ref": "#/$defs/ProcessParameters"},
+        "expected_state_transitions": {
+          "type": "array",
+          "description": "该步骤导致的状态变化，用于生成输出对象",
+          "items": {"$ref": "#/$defs/StateTransition"}
+        },
+        "output_ids": {
+          "type": "array",
+          "description": "该步骤产生的输出对象 id 列表（对应 objects 数组中的 object_id）",
+          "items": {"type": "string"}
+        },
+        "constraints": {
+          "type": "array",
+          "description": "该步骤需要满足的适用条件，用自然语言短句描述",
+          "items": {"type": "string"}
+        }
+      },
+      "additionalProperties": false
+    },
+    "StateFlowEdge": {
+      "type": "object",
+      "description": "E_s：某步骤产生的对象被另一步骤用作输入",
+      "required": ["source_function", "target_function", "transferred_object_ids"],
+      "properties": {
+        "source_function": {"type": "string", "description": "引用某个 instance_id"},
+        "target_function": {"type": "string", "description": "引用某个 instance_id"},
+        "transferred_object_ids": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": false
+    },
+    "DependencyEdge": {
+      "type": "object",
+      "description": "E_d：执行先后约束，predecessor 必须先于 successor",
+      "required": ["predecessor", "successor"],
+      "properties": {
+        "predecessor": {"type": "string"},
+        "successor": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "ResourceEdge": {
+      "type": "object",
+      "description": "E_r：某步骤占用某个设备实例",
+      "required": ["function_instance", "device_instance"],
+      "properties": {
+        "function_instance": {"type": "string"},
+        "device_instance": {"type": "string", "description": "引用某个 device_id"},
+        "relation": {"type": "string", "default": "uses"}
+      },
+      "additionalProperties": false
+    },
+    "ConstraintEdge": {
+      "type": "object",
+      "description": "E_c：某步骤必须满足的约束",
+      "required": ["function_instance", "constraint"],
+      "properties": {
+        "function_instance": {"type": "string"},
+        "constraint": {"type": "string", "description": "用自然语言短句描述，如 'temperature >= 150C'"}
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "required": ["objects", "hyperedges", "functions", "state_edges", "dependency_edges", "resource_edges", "constraint_edges"],
+  "properties": {
+    "recipe_name": {"type": "string", "description": "菜谱名称"},
+    "objects": {
+      "type": "array",
+      "description": "本菜谱涉及的全部对象：原始食材、每一步产生的中间产物、最终成品",
+      "items": {"$ref": "#/$defs/CookingObject"}
+    },
+    "hyperedges": {
+      "type": "array",
+      "description": "每个工艺步骤对应一条超边，表达知识层面的输入-动作-输出关系",
+      "items": {"$ref": "#/$defs/ProcessHyperedge"}
+    },
+    "functions": {
+      "type": "array",
+      "description": "每个工艺步骤对应一个函数实例，是超边在本次菜谱中的具体执行",
+      "items": {"$ref": "#/$defs/FunctionInstance"}
+    },
+    "state_edges": {"type": "array", "items": {"$ref": "#/$defs/StateFlowEdge"}},
+    "dependency_edges": {"type": "array", "items": {"$ref": "#/$defs/DependencyEdge"}},
+    "resource_edges": {"type": "array", "items": {"$ref": "#/$defs/ResourceEdge"}},
+    "constraint_edges": {"type": "array", "items": {"$ref": "#/$defs/ConstraintEdge"}}
+  },
+  "additionalProperties": false
+}

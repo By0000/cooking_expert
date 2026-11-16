@@ -1,0 +1,127 @@
+{
+  "dish_id": "dish_西红柿炒鸡蛋",
+  "name": "西红柿炒鸡蛋",
+  "ingredients": [
+    {
+      "name": "西红柿",
+      "amount": 2,
+      "unit": "个",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": 3,
+      "unit": "个",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱花",
+      "amount": null,
+      "unit": "适量",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": null,
+      "unit": "适量",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": null,
+      "unit": "适量",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": null,
+      "unit": "适量",
+      "category": "ingredient"
+    }
+  ],
+  "steps": [
+    "西红柿洗净切成块状。",
+    "鸡蛋打散搅匀。",
+    "热锅倒油，在180°C下倒入鸡蛋液翻炒至凝固，盛出备用。",
+    "锅中留底油，加热至170°C，倒入西红柿块翻炒出汁。",
+    "加入炒好的鸡蛋一起翻炒均匀。",
+    "加入盐3克和糖5克调味，翻炒均匀。",
+    "出锅前撒上葱花。",
+    "装盘。"
+  ],
+  "_refine_report": [
+    {
+      "index": 0,
+      "original": "西红柿洗净切块。",
+      "refined": "西红柿洗净切成块状。",
+      "task_category": [
+        "shape"
+      ],
+      "applied_task": "shape"
+    },
+    {
+      "index": 1,
+      "original": "鸡蛋打散搅匀。",
+      "refined": "鸡蛋打散搅匀。",
+      "task_category": [
+        "other"
+      ],
+      "applied_task": null
+    },
+    {
+      "index": 2,
+      "original": "热锅倒油，倒入鸡蛋液翻炒至凝固，盛出备用。",
+      "refined": "热锅倒油，在180°C下倒入鸡蛋液翻炒至凝固，盛出备用。",
+      "task_category": [
+        "temperature",
+        "other"
+      ],
+      "applied_task": "temperature"
+    },
+    {
+      "index": 3,
+      "original": "锅中留底油，倒入西红柿块翻炒出汁。",
+      "refined": "锅中留底油，加热至170°C，倒入西红柿块翻炒出汁。",
+      "task_category": [
+        "temperature"
+      ],
+      "applied_task": "temperature"
+    },
+    {
+      "index": 4,
+      "original": "加入炒好的鸡蛋一起翻炒均匀。",
+      "refined": "加入炒好的鸡蛋一起翻炒均匀。",
+      "task_category": [
+        "other"
+      ],
+      "applied_task": null
+    },
+    {
+      "index": 5,
+      "original": "加入盐和糖调味，翻炒均匀。",
+      "refined": "加入盐3克和糖5克调味，翻炒均匀。",
+      "task_category": [
+        "ingredient_amount"
+      ],
+      "applied_task": "ingredient_amount"
+    },
+    {
+      "index": 6,
+      "original": "出锅前撒上葱花。",
+      "refined": "出锅前撒上葱花。",
+      "task_category": [
+        "other"
+      ],
+      "applied_task": null
+    },
+    {
+      "index": 7,
+      "original": "装盘。",
+      "refined": "装盘。",
+      "task_category": [
+        "other"
+      ],
+      "applied_task": null
+    }
+  ]
+}

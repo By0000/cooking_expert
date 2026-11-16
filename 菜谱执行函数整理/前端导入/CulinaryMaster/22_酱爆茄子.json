@@ -1,0 +1,49 @@
+{
+  "name": "酱爆茄子",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "长茄子",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "黄豆酱",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "大葱",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 500,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "steps": [
+    "茄子切滚刀块，加盐拌匀，静置600s，沥出黑水；用厨房纸巾擦干水分。",
+    "油温180℃，放入茄子炸90s，捞出沥油。",
+    "平底锅加15ml油，油温120℃，放入葱丝煸炒30s，加入黄豆酱翻炒10s，倒入炸好的茄子，大火翻炒30s后出锅。",
+    "装盘。"
+  ],
+  "dishId": "dish_酱爆茄子"
+}

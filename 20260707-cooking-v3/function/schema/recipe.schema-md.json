@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/btbu/midea/recipe.schema.json",
+  "title": "BTBU微蒸烤菜谱集合",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "device_metadata",
+    "recipes"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "device_metadata": {
+      "type": "object"
+    },
+    "recipes": {
+      "type": "array",
+      "minItems": 17,
+      "items": {
+        "$ref": "#/$defs/recipe"
+      }
+    }
+  },
+  "$defs": {
+    "recipe": {
+      "type": "object",
+      "required": [
+        "recipe_id",
+        "recipe_name",
+        "source",
+        "ingredients_metadata",
+        "original_steps",
+        "cooking_workflow"
+      ],
+      "properties": {
+        "recipe_id": {
+          "type": "string",
+          "pattern": "^R[0-9]{3}$"
+        },
+        "recipe_name": {
+          "type": "string"
+        },
+        "scene": {
+          "type": "string"
+        },
+        "source": {
+          "type": "object",
+          "required": [
+            "filename",
+            "page",
+            "original_ingredients_text",
+            "original_steps_text"
+          ],
+          "properties": {
+            "filename": {
+              "type": "string"
+            },
+            "page": {
+              "type": "integer"
+            },
+            "row_number": {
+              "type": "integer"
+            },
+            "original_cooking_mode": {
+              "type": "string"
+            },
+            "original_ingredients_text": {
+              "type": "string"
+            },
+            "original_steps_text": {
+              "type": "string"
+            }
+          }
+        },
+        "ingredients_metadata": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "raw",
+              "parse_status"
+            ],
+            "properties": {
+              "name": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "quantity": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "unit": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "raw": {
+                "type": "string"
+              },
+              "parse_status": {
+                "enum": [
+                  "parsed",
+                  "approximate",
+                  "unparsed"
+                ]
+              }
+            }
+          }
+        },
+        "original_steps": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "source_step_number",
+              "original_text"
+            ],
+            "properties": {
+              "source_step_number": {
+                "type": "integer"
+              },
+              "original_text": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "cooking_workflow": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/step"
+          }
+        },
+        "primary_mode": {
+          "type": "string"
+        },
+        "device_models": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "review_status": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "step": {
+      "type": "object",
+      "required": [
+        "step_id",
+        "action",
+        "executor",
+        "parameters",
+        "requires_confirmation"
+      ],
+      "properties": {
+        "step_id": {
+          "type": "string"
+        },
+        "action": {
+          "enum": [
+            "PREHEAT",
+            "COOK",
+            "OPERATOR_CONFIRM"
+          ]
+        },
+        "executor": {
+          "enum": [
+            "DEVICE",
+            "HUMAN",
+            "SYSTEM"
+          ]
+        },
+        "instruction": {
+          "type": "string"
+        },
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "mode": {
+              "type": "string"
+            },
+            "temperature_c": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "duration_seconds": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        },
+        "requires_confirmation": {
+          "type": "boolean"
+        },
+        "preconditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "completion_condition": {
+          "type": "string"
+        },
+        "source_step_numbers": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  }
+}

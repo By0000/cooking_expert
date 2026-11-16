@@ -1,0 +1,57 @@
+{
+  "name": "黑木耳炒山药",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "山药",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "泡发的木耳",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "青椒",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "蒜",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "steps": [
+    "胡萝卜切片，青椒切片；山药去皮切薄片，放入水中浸泡300s。",
+    "热锅，加入15ml食用油，加热至180℃；放入蒜片爆香30s。",
+    "放入胡萝卜，翻炒120s。",
+    "放入黑木耳、青椒、山药，翻炒180s。",
+    "加入盐，翻炒30s。",
+    "装盘。"
+  ],
+  "dishId": "dish_黑木耳炒山药"
+}

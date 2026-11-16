@@ -1,0 +1,76 @@
+{
+  "name": "清炒西兰花",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "西兰花",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "木耳",
+      "amount": 80,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "生抽",
+      "amount": 37.5,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "蚝油",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "黑胡椒",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "大蒜",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "马铃薯淀粉",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 30,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "steps": [
+    "西兰花洗净，沸水焯水60s后捞出；大蒜拍碎，胡萝卜切片，木耳洗净；鸡蛋打散。",
+    "锅中加15ml食用油，烧至160℃，倒入蛋液，炒熟后盛出。",
+    "锅中加15ml食用油，烧至180℃，放入胡萝卜，大火炒60s。",
+    "加入木耳，大火炒30s；加入西兰花，大火炒30s。",
+    "转小火，加入生抽、蚝油，转大火炒20s；加入黑胡椒。",
+    "加入炒好的鸡蛋和大蒜，翻炒10s；将淀粉与10ml水调匀倒入，大火翻炒15s后出锅。",
+    "装盘。"
+  ],
+  "dishId": "dish_清炒西兰花"
+}

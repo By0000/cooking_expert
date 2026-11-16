@@ -1,0 +1,67 @@
+{
+  "name": "港式菠萝包",
+  "category": "智能餐厅",
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": 60,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "高筋面粉",
+      "amount": 230,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "纯牛奶",
+      "amount": 140,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "全蛋液",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "细砂糖",
+      "amount": 45,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 3.5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "干酵母",
+      "amount": 3.5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "黄油",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "粗砂糖",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "主面团材料（除黄油）打至光滑，加黄油搅打至扩展阶段；滚圆发酵1小时至2.5倍大；做菠萝皮冷藏松弛；分份包制，表面沾粗砂糖压纹。",
+    "蒸烤箱启动【港式菠萝包】菜单，180℃开始预热（此前35℃发酵45分钟）。",
+    "面包胚放中层，关炉门，烘烤模式180℃烤22分钟。",
+    "烹饪结束后取出，晾3分钟左右即可享用。"
+  ],
+  "dishId": "dish_港式菠萝包"
+}

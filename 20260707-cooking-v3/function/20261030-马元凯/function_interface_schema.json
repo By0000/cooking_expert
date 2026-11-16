@@ -1,0 +1,187 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RecipeFunctionInterface",
+  "description": "标准菜谱函数接口。此文件只定义完整菜谱结构中的 recipe_name 和 functions 部分；函数引用的对象与工艺超边由完整菜谱的 objects 和 hyperedges 部分定义。",
+  "type": "object",
+  "required": ["recipe_name", "functions"],
+  "properties": {
+    "recipe_name": {
+      "type": "string",
+      "description": "菜谱名称"
+    },
+    "functions": {
+      "type": "array",
+      "description": "按菜谱逻辑顺序排列的具体操作函数实例。实际执行顺序也应与完整菜谱中的依赖关系一致。",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/FunctionInstance"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "Action": {
+      "type": "object",
+      "description": "primitive 表示原子动作；composite 表示由 sub_actions 按顺序组成的复合动作。",
+      "required": ["name", "kind"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "规范化动作名称，如 Cut、Heat、StirFry、Marinate、Plate。"
+        },
+        "kind": {
+          "type": "string",
+          "enum": ["primitive", "composite"]
+        },
+        "sub_actions": {
+          "type": "array",
+          "description": "复合动作的原子子动作名称，按执行顺序排列。",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "DeviceCapability": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {
+          "type": "string",
+          "description": "设备能力标签，如 CuttingCapability、HeatingCapability、MixingCapability。"
+        }
+      },
+      "additionalProperties": false
+    },
+    "DeviceInstance": {
+      "type": "object",
+      "required": ["device_id", "name", "capabilities"],
+      "properties": {
+        "device_id": {
+          "type": "string",
+          "description": "完整菜谱中设备实例的唯一标识。"
+        },
+        "name": {
+          "type": "string",
+          "description": "设备名称，如 Wok01、Knife01、MixingBowl01。"
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DeviceCapability"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "ProcessParameters": {
+      "type": "object",
+      "description": "本次函数执行的控制参数。未提供的已知数值参数使用 null；其他有依据的参数放入 custom。",
+      "properties": {
+        "temperature_c": {
+          "type": ["number", "null"],
+          "description": "摄氏温度。"
+        },
+        "duration_s": {
+          "type": ["number", "null"],
+          "description": "持续时间，单位为秒。"
+        },
+        "speed": {
+          "type": ["number", "null"]
+        },
+        "amount": {
+          "type": ["number", "null"]
+        },
+        "custom": {
+          "type": "object",
+          "description": "其他有明确依据的执行参数。",
+          "additionalProperties": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "StateTransition": {
+      "type": "object",
+      "description": "函数执行引起的对象状态变化。source 和 target 应使用对应维度的枚举值。",
+      "required": ["dimension", "source", "target"],
+      "properties": {
+        "dimension": {
+          "type": "string",
+          "enum": ["physical", "thermal", "chemical", "process"]
+        },
+        "source": {
+          "type": "string"
+        },
+        "target": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "FunctionInstance": {
+      "type": "object",
+      "description": "函数实例表示某菜谱中的一次具体操作。hyperedge_id、inputs 和 output_ids 是对完整菜谱 hyperedges / objects 部分的引用。",
+      "required": [
+        "instance_id",
+        "hyperedge_id",
+        "action",
+        "inputs",
+        "devices",
+        "parameters",
+        "output_ids"
+      ],
+      "properties": {
+        "instance_id": {
+          "type": "string",
+          "description": "本菜谱范围内唯一的函数实例 ID，如 f1、f2。"
+        },
+        "hyperedge_id": {
+          "type": "string",
+          "description": "引用完整菜谱 hyperedges 中的 edge_id。"
+        },
+        "action": {
+          "$ref": "#/$defs/Action"
+        },
+        "inputs": {
+          "type": "array",
+          "description": "输入对象 ID，引用完整菜谱 objects 中的 object_id。",
+          "items": {
+            "type": "string"
+          }
+        },
+        "devices": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/DeviceInstance"
+          }
+        },
+        "parameters": {
+          "$ref": "#/$defs/ProcessParameters"
+        },
+        "expected_state_transitions": {
+          "type": "array",
+          "description": "该操作预期导致的状态变化。",
+          "items": {
+            "$ref": "#/$defs/StateTransition"
+          }
+        },
+        "output_ids": {
+          "type": "array",
+          "description": "输出对象 ID，引用完整菜谱 objects 中的 object_id。无对象产出时为空数组。",
+          "items": {
+            "type": "string"
+          }
+        },
+        "constraints": {
+          "type": "array",
+          "description": "自然语言描述的操作条件或限制。",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

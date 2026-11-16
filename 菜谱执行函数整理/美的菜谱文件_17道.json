@@ -1,0 +1,644 @@
+[
+  {
+    "dish": {"dish_id": "dish_焗口蘑配鱼子酱", "name": "焗口蘑配鱼子酱"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "口蘑", "amount": 160, "unit": "g", "category": "ingredient"},
+      {"name": "三明治奶酪", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "鱼子酱", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "罗勒叶", "amount": 2, "unit": "g", "category": "ingredient"},
+      {"name": "油", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "黑胡椒粉", "amount": 0.5, "unit": "g", "category": "seasoning"},
+      {"name": "盐", "amount": 0.5, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "智能餐厅"}, {"dimension": "技法", "value": "烤"}, {"dimension": "口味", "value": "咸鲜"}, {"dimension": "难度", "value": "简单"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "食材预处理"},
+      {"name": "烹饪", "ord": 2, "description": "预热与烘烤"},
+      {"name": "出品", "ord": 3, "description": "装饰装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "预热"}, {"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_焗口蘑配鱼子酱_ph1_ab0": [
+        {"step_id": "s0", "name": "口蘑去柄，洗净沥干水分，三明治奶酪片切成小块备用。", "actions": ["切小块"], "times": [], "depends_on": [], "input_state": {"name": "口蘑", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "处理好的口蘑", "category": "intermediate", "source": "", "produced_in": "dish_焗口蘑配鱼子酱_ph1_ab0"}}
+      ],
+      "dish_焗口蘑配鱼子酱_ph2_ab0": [
+        {"step_id": "s0", "name": "蒸烤箱启动【焗口蘑配鱼子酱】菜单，210℃开始预热。", "actions": ["预热"], "times": ["至210℃"], "depends_on": [], "input_state": {"name": "设备", "category": "device", "source": "", "produced_in": ""}, "output_state": {"name": "预热完成", "category": "intermediate", "source": "", "produced_in": "dish_焗口蘑配鱼子酱_ph2_ab0"}}
+      ],
+      "dish_焗口蘑配鱼子酱_ph2_ab1": [
+        {"step_id": "s0", "name": "口蘑撒上盐和黑胡椒粉，刷上一层油，塞入奶酪块，放在垫烘焙纸的烤盘上；预热结束后放入腔体中层，关上炉门，烘烤模式210℃烹饪11分钟至芝士全融。", "actions": ["烤", "烹饪"], "times": ["11分钟"], "depends_on": [], "input_state": {"name": "处理好的口蘑", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "焗好的口蘑", "category": "intermediate", "source": "", "produced_in": "dish_焗口蘑配鱼子酱_ph2_ab1"}}
+      ],
+      "dish_焗口蘑配鱼子酱_ph3_ab0": [
+        {"step_id": "s0", "name": "烹饪完成后取出，放上鱼子酱，加一片罗勒叶装饰即可享用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "焗好的口蘑", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "焗口蘑配鱼子酱成品", "category": "dish", "source": "", "produced_in": "dish_焗口蘑配鱼子酱_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_和风柚子酱烧鲷鱼", "name": "和风柚子酱烧鲷鱼"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "鲷鱼片", "amount": 800, "unit": "g", "category": "ingredient"},
+      {"name": "味啉", "amount": 15, "unit": "g", "category": "seasoning"},
+      {"name": "清酒", "amount": 15, "unit": "g", "category": "seasoning"},
+      {"name": "麻油", "amount": 15, "unit": "g", "category": "seasoning"},
+      {"name": "日式酱油", "amount": 22, "unit": "g", "category": "seasoning"},
+      {"name": "柚子胡椒", "amount": 2, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "智能餐厅"}, {"dimension": "技法", "value": "烤"}, {"dimension": "口味", "value": "日式"}, {"dimension": "难度", "value": "简单"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "调酱、腌鱼"},
+      {"name": "烹饪", "ord": 2, "description": "预热与烘烤"},
+      {"name": "出品", "ord": 3, "description": "装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "预热"}, {"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_和风柚子酱烧鲷鱼_ph1_ab0": [
+        {"step_id": "s0", "name": "鲷鱼片边边红色肌红组织切掉，把所有辅料放入碗里拌匀成和风酱汁。", "actions": ["拌匀"], "times": [], "depends_on": [], "input_state": {"name": "鲷鱼片", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "腌好的鲷鱼", "category": "intermediate", "source": "", "produced_in": "dish_和风柚子酱烧鲷鱼_ph1_ab0"}}
+      ],
+      "dish_和风柚子酱烧鲷鱼_ph2_ab0": [
+        {"step_id": "s0", "name": "蒸烤箱启动【和风柚子酱烧鲷鱼】菜单，230℃开始预热。", "actions": ["预热"], "times": ["至230℃"], "depends_on": [], "input_state": {"name": "设备", "category": "device", "source": "", "produced_in": ""}, "output_state": {"name": "预热完成", "category": "intermediate", "source": "", "produced_in": "dish_和风柚子酱烧鲷鱼_ph2_ab0"}}
+      ],
+      "dish_和风柚子酱烧鲷鱼_ph2_ab1": [
+        {"step_id": "s0", "name": "鲷鱼放垫烘焙纸烤盘，淋和风酱汁，预热结束后放入腔体中层，关炉门，烘烤模式230℃烹饪14分钟至鱼肉变白。", "actions": ["烤", "烹饪"], "times": ["14分钟"], "depends_on": [], "input_state": {"name": "腌好的鲷鱼", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "烤好的鲷鱼", "category": "intermediate", "source": "", "produced_in": "dish_和风柚子酱烧鲷鱼_ph2_ab1"}}
+      ],
+      "dish_和风柚子酱烧鲷鱼_ph3_ab0": [
+        {"step_id": "s0", "name": "烹饪完成后取出装盘即可享用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "烤好的鲷鱼", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "和风柚子酱烧鲷鱼成品", "category": "dish", "source": "", "produced_in": "dish_和风柚子酱烧鲷鱼_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_川味烤鱼", "name": "川味烤鱼"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "土豆", "amount": 150, "unit": "g", "category": "ingredient"},
+      {"name": "莲藕", "amount": 150, "unit": "g", "category": "ingredient"},
+      {"name": "海鲈鱼", "amount": 1000, "unit": "g", "category": "ingredient"},
+      {"name": "辣椒干段", "amount": 10, "unit": "g", "category": "seasoning"},
+      {"name": "蒜头", "amount": 50, "unit": "g", "category": "ingredient"},
+      {"name": "葱花", "amount": 20, "unit": "g", "category": "ingredient"},
+      {"name": "姜末", "amount": 30, "unit": "g", "category": "ingredient"},
+      {"name": "香菜段", "amount": 20, "unit": "g", "category": "ingredient"},
+      {"name": "熟白芝麻", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "洋葱丝", "amount": 50, "unit": "g", "category": "ingredient"},
+      {"name": "食用油", "amount": 50, "unit": "g", "category": "ingredient"},
+      {"name": "蚝油", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "豆瓣酱", "amount": 40, "unit": "g", "category": "seasoning"},
+      {"name": "辣妹子酱", "amount": 20, "unit": "g", "category": "seasoning"},
+      {"name": "料酒", "amount": 20, "unit": "g", "category": "seasoning"},
+      {"name": "姜汁酒", "amount": 25, "unit": "g", "category": "seasoning"},
+      {"name": "干花椒", "amount": 10, "unit": "g", "category": "seasoning"},
+      {"name": "白糖", "amount": 10, "unit": "g", "category": "seasoning"},
+      {"name": "盐", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "火锅底料", "amount": 50, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "智能餐厅"}, {"dimension": "技法", "value": "烤"}, {"dimension": "口味", "value": "麻辣"}, {"dimension": "难度", "value": "中等"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "处理鱼与配菜"},
+      {"name": "烹饪", "ord": 2, "description": "烤鱼与炒料（含外部炒锅工序）"},
+      {"name": "出品", "ord": 3, "description": "组装装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "预热"}, {"name": "主烹饪"}, {"name": "外部炒锅工序"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_川味烤鱼_ph1_ab0": [
+        {"step_id": "s0", "name": "鱼去鳃和内脏洗净，背部切花刀；用姜汁酒、盐抹匀全身，腌制15分钟；烤盘铺油纸刷油放鱼。", "actions": ["腌制"], "times": ["15分钟"], "depends_on": [], "input_state": {"name": "海鲈鱼", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "腌好的鱼", "category": "intermediate", "source": "", "produced_in": "dish_川味烤鱼_ph1_ab0"}}
+      ],
+      "dish_川味烤鱼_ph2_ab0": [
+        {"step_id": "s0", "name": "蒸烤箱启动【川味烤鱼】菜单，上下火模式230℃开始预热。", "actions": ["预热"], "times": ["至230℃"], "depends_on": [], "input_state": {"name": "设备", "category": "device", "source": "", "produced_in": ""}, "output_state": {"name": "预热完成", "category": "intermediate", "source": "", "produced_in": "dish_川味烤鱼_ph2_ab0"}}
+      ],
+      "dish_川味烤鱼_ph2_ab1": [
+        {"step_id": "s0", "name": "装有鱼的烤盘放入中上层，上下火模式230℃烤18分钟，取出备用。", "actions": ["烤", "烹饪"], "times": ["18分钟"], "depends_on": [], "input_state": {"name": "腌好的鱼", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "烤好的鱼", "category": "intermediate", "source": "", "produced_in": "dish_川味烤鱼_ph2_ab1"}}
+      ],
+      "dish_川味烤鱼_ph2_ab2": [
+        {"step_id": "s0", "name": "（外部炒锅工序，超出腔体）莲藕、土豆去皮切0.5cm片，焯熟；炒锅放油、姜蒜、干花椒、干辣椒段、豆瓣酱、火锅底料、辣妹子酱、盐、白糖、料酒、蚝油、洋葱爆香，加热水煮沸成汤汁。", "actions": ["炒", "煮"], "times": [], "depends_on": [], "input_state": {"name": "莲藕", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "烤鱼汤汁", "category": "intermediate", "source": "", "produced_in": "dish_川味烤鱼_ph2_ab2"}}
+      ],
+      "dish_川味烤鱼_ph3_ab0": [
+        {"step_id": "s0", "name": "容器中放土豆片、莲藕片垫底，铺烤好的鱼，淋汤汁，撒葱花、香菜段和芝麻。", "actions": ["装盘"], "times": [], "depends_on": [], "input_state": {"name": "烤好的鱼", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "川味烤鱼成品", "category": "dish", "source": "", "produced_in": "dish_川味烤鱼_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_烤秋刀鱼", "name": "烤秋刀鱼"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "秋刀鱼", "amount": 180, "unit": "g", "category": "ingredient"},
+      {"name": "柠檬", "amount": 100, "unit": "g", "category": "ingredient"},
+      {"name": "油", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "料酒", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "孜然粉", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "黑胡椒碎", "amount": 2, "unit": "g", "category": "seasoning"},
+      {"name": "白砂糖", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "海盐", "amount": 3, "unit": "g", "category": "seasoning"},
+      {"name": "烧烤汁", "amount": 15, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "智能餐厅"}, {"dimension": "技法", "value": "烤"}, {"dimension": "口味", "value": "咸香"}, {"dimension": "难度", "value": "简单"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "腌鱼、调汁"},
+      {"name": "烹饪", "ord": 2, "description": "预热与烘烤"},
+      {"name": "出品", "ord": 3, "description": "装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "预热"}, {"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_烤秋刀鱼_ph1_ab0": [
+        {"step_id": "s0", "name": "秋刀鱼洗净去内脏沥干，盐涂满鱼身内外，半个柠檬挤汁腌15分钟；烧烤汁、白砂糖、料酒、黑胡椒碎调成酱汁。", "actions": ["腌制"], "times": ["15分钟"], "depends_on": [], "input_state": {"name": "秋刀鱼", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "腌好的秋刀鱼", "category": "intermediate", "source": "", "produced_in": "dish_烤秋刀鱼_ph1_ab0"}}
+      ],
+      "dish_烤秋刀鱼_ph2_ab0": [
+        {"step_id": "s0", "name": "蒸烤箱启动【烤秋刀鱼】菜单，210℃开始预热。", "actions": ["预热"], "times": ["至210℃"], "depends_on": [], "input_state": {"name": "设备", "category": "device", "source": "", "produced_in": ""}, "output_state": {"name": "预热完成", "category": "intermediate", "source": "", "produced_in": "dish_烤秋刀鱼_ph2_ab0"}}
+      ],
+      "dish_烤秋刀鱼_ph2_ab1": [
+        {"step_id": "s0", "name": "秋刀鱼放垫油纸烤盘，刷酱汁撒孜然粉、柠檬皮屑；预热结束后放入腔体中层，关炉门，烘烤模式210℃烤14分钟至鱼皮上色金黄。", "actions": ["烤", "烹饪"], "times": ["14分钟"], "depends_on": [], "input_state": {"name": "腌好的秋刀鱼", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "烤好的秋刀鱼", "category": "intermediate", "source": "", "produced_in": "dish_烤秋刀鱼_ph2_ab1"}}
+      ],
+      "dish_烤秋刀鱼_ph3_ab0": [
+        {"step_id": "s0", "name": "烤好后取出装盘食用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "烤好的秋刀鱼", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "烤秋刀鱼成品", "category": "dish", "source": "", "produced_in": "dish_烤秋刀鱼_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_脆皮乳鸽", "name": "脆皮乳鸽"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "鸽子", "amount": 600, "unit": "g", "category": "ingredient"},
+      {"name": "葱", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "姜", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "八角", "amount": 1, "unit": "g", "category": "seasoning"},
+      {"name": "陈皮", "amount": 2, "unit": "g", "category": "seasoning"},
+      {"name": "香叶", "amount": 1, "unit": "g", "category": "seasoning"},
+      {"name": "豆蔻", "amount": 1, "unit": "g", "category": "seasoning"},
+      {"name": "丁香", "amount": 0.5, "unit": "g", "category": "seasoning"},
+      {"name": "草果", "amount": 3, "unit": "g", "category": "seasoning"},
+      {"name": "桂皮", "amount": 3, "unit": "g", "category": "seasoning"},
+      {"name": "米酒", "amount": 20, "unit": "g", "category": "seasoning"},
+      {"name": "盐", "amount": 10, "unit": "g", "category": "seasoning"},
+      {"name": "大红浙醋", "amount": 20, "unit": "g", "category": "seasoning"},
+      {"name": "麦芽糖", "amount": 10, "unit": "g", "category": "seasoning"},
+      {"name": "五香粉", "amount": 1, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "智能餐厅"}, {"dimension": "技法", "value": "烤"}, {"dimension": "口味", "value": "咸香"}, {"dimension": "难度", "value": "困难"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "白卤水与预处理"},
+      {"name": "烹饪", "ord": 2, "description": "蒸卤、挂皮、热风烤（含暂停继续）"},
+      {"name": "出品", "ord": 3, "description": "装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "预热"}, {"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_脆皮乳鸽_ph1_ab0": [
+        {"step_id": "s0", "name": "鸽子宰好洗净，脚塞入肚膛，翅尖搭翅根；辅料包（姜葱八角陈皮香叶豆蔻丁香草果桂皮）加热开水、米酒、盐成白卤水，蒸盘放腔体下层100℃蒸30分钟。", "actions": ["蒸"], "times": ["30分钟", "至100℃"], "depends_on": [], "input_state": {"name": "鸽子", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "白卤水与初卤鸽", "category": "intermediate", "source": "", "produced_in": "dish_脆皮乳鸽_ph1_ab0"}}
+      ],
+      "dish_脆皮乳鸽_ph2_ab0": [
+        {"step_id": "s0", "name": "蒸烤箱启动【脆皮乳鸽】菜单，180℃开始预热。", "actions": ["预热"], "times": ["至180℃"], "depends_on": [], "input_state": {"name": "设备", "category": "device", "source": "", "produced_in": ""}, "output_state": {"name": "预热完成", "category": "intermediate", "source": "", "produced_in": "dish_脆皮乳鸽_ph2_ab0"}}
+      ],
+      "dish_脆皮乳鸽_ph2_ab1": [
+        {"step_id": "s0", "name": "鸽身刷麦芽糖醋汁，晾至表皮干爽；预热结束后放入腔体中层，关炉门，热风烘烤模式180℃烤20分钟后暂停，打开炉门调换烤盘位置，关门继续热风180℃烤10分钟至整体上色。", "actions": ["烤", "烹饪", "暂停", "继续"], "times": ["20分钟", "10分钟"], "depends_on": [], "input_state": {"name": "白卤水与初卤鸽", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "脆皮乳鸽", "category": "intermediate", "source": "", "produced_in": "dish_脆皮乳鸽_ph2_ab1"}}
+      ],
+      "dish_脆皮乳鸽_ph3_ab0": [
+        {"step_id": "s0", "name": "烤好后取出装盘食用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "脆皮乳鸽", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "脆皮乳鸽成品", "category": "dish", "source": "", "produced_in": "dish_脆皮乳鸽_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_港式菠萝包", "name": "港式菠萝包"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "低筋面粉", "amount": 60, "unit": "g", "category": "ingredient"},
+      {"name": "高筋面粉", "amount": 230, "unit": "g", "category": "ingredient"},
+      {"name": "纯牛奶", "amount": 140, "unit": "g", "category": "ingredient"},
+      {"name": "全蛋液", "amount": 30, "unit": "g", "category": "ingredient"},
+      {"name": "细砂糖", "amount": 45, "unit": "g", "category": "seasoning"},
+      {"name": "盐", "amount": 3.5, "unit": "g", "category": "seasoning"},
+      {"name": "干酵母", "amount": 3.5, "unit": "g", "category": "seasoning"},
+      {"name": "黄油", "amount": 30, "unit": "g", "category": "ingredient"},
+      {"name": "粗砂糖", "amount": 5, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "智能餐厅"}, {"dimension": "技法", "value": "烤"}, {"dimension": "口味", "value": "甜"}, {"dimension": "难度", "value": "困难"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "揉面、发酵、包制"},
+      {"name": "烹饪", "ord": 2, "description": "发酵与烘烤"},
+      {"name": "出品", "ord": 3, "description": "晾凉装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "预热"}, {"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_港式菠萝包_ph1_ab0": [
+        {"step_id": "s0", "name": "主面团材料（除黄油）打至光滑，加黄油搅打至扩展阶段；滚圆发酵1小时至2.5倍大；做菠萝皮冷藏松弛；分份包制，表面沾粗砂糖压纹。", "actions": ["揉面", "发酵", "包制"], "times": ["60分钟"], "depends_on": [], "input_state": {"name": "高筋面粉", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "菠萝包胚", "category": "intermediate", "source": "", "produced_in": "dish_港式菠萝包_ph1_ab0"}}
+      ],
+      "dish_港式菠萝包_ph2_ab0": [
+        {"step_id": "s0", "name": "蒸烤箱启动【港式菠萝包】菜单，180℃开始预热（此前35℃发酵45分钟）。", "actions": ["预热"], "times": ["至180℃"], "depends_on": [], "input_state": {"name": "设备", "category": "device", "source": "", "produced_in": ""}, "output_state": {"name": "预热完成", "category": "intermediate", "source": "", "produced_in": "dish_港式菠萝包_ph2_ab0"}}
+      ],
+      "dish_港式菠萝包_ph2_ab1": [
+        {"step_id": "s0", "name": "面包胚放中层，关炉门，烘烤模式180℃烤22分钟。", "actions": ["烤", "烹饪"], "times": ["22分钟"], "depends_on": [], "input_state": {"name": "菠萝包胚", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "烤好的菠萝包", "category": "intermediate", "source": "", "produced_in": "dish_港式菠萝包_ph2_ab1"}}
+      ],
+      "dish_港式菠萝包_ph3_ab0": [
+        {"step_id": "s0", "name": "烹饪结束后取出，晾3分钟左右即可享用。", "actions": ["取出", "装盘"], "times": ["3分钟"], "depends_on": [], "input_state": {"name": "烤好的菠萝包", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "港式菠萝包成品", "category": "dish", "source": "", "produced_in": "dish_港式菠萝包_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_意大利水果派", "name": "意大利水果派"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "低筋面粉", "amount": 300, "unit": "g", "category": "ingredient"},
+      {"name": "黄油", "amount": 125, "unit": "g", "category": "ingredient"},
+      {"name": "鸡蛋", "amount": 100, "unit": "g", "category": "ingredient"},
+      {"name": "草莓酱", "amount": 120, "unit": "g", "category": "seasoning"},
+      {"name": "白砂糖", "amount": 75, "unit": "g", "category": "seasoning"},
+      {"name": "泡打粉", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "香草精", "amount": 1, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "智能餐厅"}, {"dimension": "技法", "value": "烤"}, {"dimension": "口味", "value": "甜"}, {"dimension": "难度", "value": "中等"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "打发黄油、和面、整形"},
+      {"name": "烹饪", "ord": 2, "description": "预热与烘烤"},
+      {"name": "出品", "ord": 3, "description": "切块装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "预热"}, {"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_意大利水果派_ph1_ab0": [
+        {"step_id": "s0", "name": "黄油软化加糖打发，分次加鸡蛋打发；加低筋面粉、泡打粉、香草精拌匀成团，冷藏松弛20分钟；分两份擀开，一份做派底一份切细条编网。", "actions": ["打发", "拌匀", "松弛"], "times": ["20分钟"], "depends_on": [], "input_state": {"name": "低筋面粉", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "派坯", "category": "intermediate", "source": "", "produced_in": "dish_意大利水果派_ph1_ab0"}}
+      ],
+      "dish_意大利水果派_ph2_ab0": [
+        {"step_id": "s0", "name": "蒸烤箱启动【意大利水果派】菜单，190℃开始预热。", "actions": ["预热"], "times": ["至190℃"], "depends_on": [], "input_state": {"name": "设备", "category": "device", "source": "", "produced_in": ""}, "output_state": {"name": "预热完成", "category": "intermediate", "source": "", "produced_in": "dish_意大利水果派_ph2_ab0"}}
+      ],
+      "dish_意大利水果派_ph2_ab1": [
+        {"step_id": "s0", "name": "派模放圆形面皮，倒草莓酱刷匀底，铺细条面片编网，预热结束后模具放烤架置腔体中层，关炉门，烘烤模式190℃烤22分钟至上色金黄。", "actions": ["烤", "烹饪"], "times": ["22分钟"], "depends_on": [], "input_state": {"name": "派坯", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "烤好的水果派", "category": "intermediate", "source": "", "produced_in": "dish_意大利水果派_ph2_ab1"}}
+      ],
+      "dish_意大利水果派_ph3_ab0": [
+        {"step_id": "s0", "name": "烤好之后取出切块食用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "烤好的水果派", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "意大利水果派成品", "category": "dish", "source": "", "produced_in": "dish_意大利水果派_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_芝士虾仁披萨", "name": "芝士虾仁披萨"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "高筋面粉", "amount": 200, "unit": "g", "category": "ingredient"},
+      {"name": "甜椒", "amount": 100, "unit": "g", "category": "ingredient"},
+      {"name": "培根", "amount": 60, "unit": "g", "category": "ingredient"},
+      {"name": "芝士条", "amount": 120, "unit": "g", "category": "ingredient"},
+      {"name": "虾仁", "amount": 180, "unit": "g", "category": "ingredient"},
+      {"name": "洋葱", "amount": 100, "unit": "g", "category": "ingredient"},
+      {"name": "帕玛森干酪番茄酱", "amount": 150, "unit": "g", "category": "seasoning"},
+      {"name": "大蒜粉", "amount": 1, "unit": "g", "category": "seasoning"},
+      {"name": "马苏里拉奶酪丝", "amount": 30, "unit": "g", "category": "ingredient"},
+      {"name": "帕玛森芝士粉", "amount": 10, "unit": "g", "category": "seasoning"},
+      {"name": "水", "amount": 110, "unit": "g", "category": "ingredient"},
+      {"name": "橄榄油", "amount": 15, "unit": "g", "category": "ingredient"},
+      {"name": "胡椒粉", "amount": 3, "unit": "g", "category": "seasoning"},
+      {"name": "糖", "amount": 15, "unit": "g", "category": "seasoning"},
+      {"name": "盐", "amount": 3, "unit": "g", "category": "seasoning"},
+      {"name": "干酵母粉", "amount": 5, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "智能餐厅"}, {"dimension": "技法", "value": "烤"}, {"dimension": "口味", "value": "咸香"}, {"dimension": "难度", "value": "中等"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "揉面发酵、备料"},
+      {"name": "烹饪", "ord": 2, "description": "预热与烘烤"},
+      {"name": "出品", "ord": 3, "description": "切块装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "预热"}, {"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_芝士虾仁披萨_ph1_ab0": [
+        {"step_id": "s0", "name": "高筋面粉、干酵母、盐、糖、水、橄榄油揉成面团，38℃发酵45分钟至2倍大；虾仁加胡椒粉腌10分钟，洋葱甜椒切小块，培根切片，番茄酱加大蒜粉调成蒜味酱。", "actions": ["揉面", "发酵", "腌制"], "times": ["45分钟", "至38℃"], "depends_on": [], "input_state": {"name": "高筋面粉", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "披萨饼坯与配料", "category": "intermediate", "source": "", "produced_in": "dish_芝士虾仁披萨_ph1_ab0"}}
+      ],
+      "dish_芝士虾仁披萨_ph2_ab0": [
+        {"step_id": "s0", "name": "蒸烤箱启动【芝士虾仁披萨】菜单，190℃开始预热。", "actions": ["预热"], "times": ["至190℃"], "depends_on": [], "input_state": {"name": "设备", "category": "device", "source": "", "produced_in": ""}, "output_state": {"name": "预热完成", "category": "intermediate", "source": "", "produced_in": "dish_芝士虾仁披萨_ph2_ab0"}}
+      ],
+      "dish_芝士虾仁披萨_ph2_ab1": [
+        {"step_id": "s0", "name": "擀开面团压平卷芝士条边，涂蒜味番茄酱，撒洋葱培根虾仁甜椒马苏里拉；预热结束后烤盘放腔体中层，关炉门，烘烤模式190℃烤21分钟至芝士融化饼皮上色。", "actions": ["烤", "烹饪"], "times": ["21分钟"], "depends_on": [], "input_state": {"name": "披萨饼坯与配料", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "烤好的披萨", "category": "intermediate", "source": "", "produced_in": "dish_芝士虾仁披萨_ph2_ab1"}}
+      ],
+      "dish_芝士虾仁披萨_ph3_ab0": [
+        {"step_id": "s0", "name": "烤好之后取出切块食用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "烤好的披萨", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "芝士虾仁披萨成品", "category": "dish", "source": "", "produced_in": "dish_芝士虾仁披萨_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_发酵酸奶", "name": "发酵酸奶"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "原味发酵乳", "amount": 200, "unit": "g", "category": "ingredient"},
+      {"name": "纯牛奶", "amount": 800, "unit": "g", "category": "ingredient"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "家庭厨房"}, {"dimension": "技法", "value": "蒸"}, {"dimension": "口味", "value": "酸甜"}, {"dimension": "难度", "value": "简单"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "消毒容器、混合"},
+      {"name": "烹饪", "ord": 2, "description": "蒸汽发酵"},
+      {"name": "出品", "ord": 3, "description": "冷藏"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "主烹饪"}], "3": [{"name": "冷藏"}]},
+    "steps": {
+      "dish_发酵酸奶_ph1_ab0": [
+        {"step_id": "s0", "name": "容器勺子开水消毒晾干；酸奶和纯牛奶放入消毒碗混合均匀，盖保鲜膜。", "actions": ["混合"], "times": [], "depends_on": [], "input_state": {"name": "纯牛奶", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "奶液", "category": "intermediate", "source": "", "produced_in": "dish_发酵酸奶_ph1_ab0"}}
+      ],
+      "dish_发酵酸奶_ph2_ab0": [
+        {"step_id": "s0", "name": "深碗放蒸盘，放入腔体下层，关炉门，水盒加满水，蒸烤箱启动【发酵酸奶】菜单，蒸汽40℃发酵6小时。", "actions": ["蒸", "发酵", "烹饪"], "times": ["6小时", "至40℃"], "depends_on": [], "input_state": {"name": "奶液", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "发酵酸奶", "category": "intermediate", "source": "", "produced_in": "dish_发酵酸奶_ph2_ab0"}}
+      ],
+      "dish_发酵酸奶_ph3_ab0": [
+        {"step_id": "s0", "name": "发酵结束后取出，放冰箱冷藏4小时左右，搭配水果或果酱食用。", "actions": ["取出", "冷藏"], "times": ["4小时"], "depends_on": [], "input_state": {"name": "发酵酸奶", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "发酵酸奶成品", "category": "dish", "source": "", "produced_in": "dish_发酵酸奶_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_糟卤鸭", "name": "糟卤鸭"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "鸭腿", "amount": 600, "unit": "g", "category": "ingredient"},
+      {"name": "糟卤汁", "amount": 500, "unit": "g", "category": "seasoning"},
+      {"name": "香葱段", "amount": 20, "unit": "g", "category": "ingredient"},
+      {"name": "姜片", "amount": 20, "unit": "g", "category": "ingredient"},
+      {"name": "鸡汁", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "热水", "amount": 600, "unit": "g", "category": "ingredient"},
+      {"name": "八角", "amount": 3, "unit": "g", "category": "seasoning"},
+      {"name": "花椒", "amount": 2, "unit": "g", "category": "seasoning"},
+      {"name": "盐", "amount": 5, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "家庭厨房"}, {"dimension": "技法", "value": "蒸"}, {"dimension": "口味", "value": "糟香"}, {"dimension": "难度", "value": "简单"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "焯水、装碗"},
+      {"name": "烹饪", "ord": 2, "description": "营养纯蒸"},
+      {"name": "出品", "ord": 3, "description": "冷藏切块"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_糟卤鸭_ph1_ab0": [
+        {"step_id": "s0", "name": "鸭子去杂质洗净焯水备用；耐高温汤碗放鸭腿、八角、花椒、姜片、葱段、糟卤汁、盐、鸡汁、热水，封保鲜膜。", "actions": ["焯水"], "times": [], "depends_on": [], "input_state": {"name": "鸭腿", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "装碗鸭腿", "category": "intermediate", "source": "", "produced_in": "dish_糟卤鸭_ph1_ab0"}}
+      ],
+      "dish_糟卤鸭_ph2_ab0": [
+        {"step_id": "s0", "name": "汤碗放蒸盘，放入腔体下层，关炉门，水盒加满水，蒸烤箱启动【糟卤鸭】菜单，营养纯蒸模式100℃烹饪50分钟。", "actions": ["蒸", "烹饪"], "times": ["50分钟", "至100℃"], "depends_on": [], "input_state": {"name": "装碗鸭腿", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "蒸好的糟卤鸭", "category": "intermediate", "source": "", "produced_in": "dish_糟卤鸭_ph2_ab0"}}
+      ],
+      "dish_糟卤鸭_ph3_ab0": [
+        {"step_id": "s0", "name": "鸭腿继续泡汤汁晾凉封膜放冰箱冷藏4小时以上；取出砍块摆盘，淋糟卤汁。", "actions": ["冷藏", "装盘"], "times": ["4小时"], "depends_on": [], "input_state": {"name": "蒸好的糟卤鸭", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "糟卤鸭成品", "category": "dish", "source": "", "produced_in": "dish_糟卤鸭_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_南瓜粉蒸排骨", "name": "南瓜粉蒸排骨"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "排骨", "amount": 500, "unit": "g", "category": "ingredient"},
+      {"name": "南瓜", "amount": 400, "unit": "g", "category": "ingredient"},
+      {"name": "蒸肉粉", "amount": 50, "unit": "g", "category": "seasoning"},
+      {"name": "豆豉", "amount": 20, "unit": "g", "category": "seasoning"},
+      {"name": "姜", "amount": 5, "unit": "g", "category": "ingredient"},
+      {"name": "蒜", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "玉米淀粉", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "料酒", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "生抽", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "盐", "amount": 2, "unit": "g", "category": "seasoning"},
+      {"name": "香油", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "水", "amount": 15, "unit": "g", "category": "ingredient"},
+      {"name": "香葱", "amount": 5, "unit": "g", "category": "ingredient"},
+      {"name": "白糖", "amount": 3, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "家庭厨房"}, {"dimension": "技法", "value": "蒸"}, {"dimension": "口味", "value": "咸鲜"}, {"dimension": "难度", "value": "简单"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "腌排骨、备南瓜"},
+      {"name": "烹饪", "ord": 2, "description": "营养纯蒸"},
+      {"name": "出品", "ord": 3, "description": "撒葱装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_南瓜粉蒸排骨_ph1_ab0": [
+        {"step_id": "s0", "name": "排骨砍2-3cm小段冲净沥干，加姜蒜末、豆豉碎、香油、生抽、料酒、淀粉、盐、白糖拌匀腌20分钟；南瓜去皮切1.5cm块，加蒸肉粉、水拌匀。", "actions": ["腌制"], "times": ["20分钟"], "depends_on": [], "input_state": {"name": "排骨", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "腌好的排骨", "category": "intermediate", "source": "", "produced_in": "dish_南瓜粉蒸排骨_ph1_ab0"}}
+      ],
+      "dish_南瓜粉蒸排骨_ph2_ab0": [
+        {"step_id": "s0", "name": "南瓜整齐摆碟底，放腌好排骨，放蒸盘置腔体中层，关炉门，水盒加水，蒸烤箱启动【南瓜粉蒸排骨】菜单，营养纯蒸模式100℃烹饪30分钟。", "actions": ["蒸", "烹饪"], "times": ["30分钟", "至100℃"], "depends_on": [], "input_state": {"name": "腌好的排骨", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "蒸好的粉蒸排骨", "category": "intermediate", "source": "", "produced_in": "dish_南瓜粉蒸排骨_ph2_ab0"}}
+      ],
+      "dish_南瓜粉蒸排骨_ph3_ab0": [
+        {"step_id": "s0", "name": "香葱切葱花，烹饪结束后取出撒上葱花即可享用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "蒸好的粉蒸排骨", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "南瓜粉蒸排骨成品", "category": "dish", "source": "", "produced_in": "dish_南瓜粉蒸排骨_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_枸杞百合蒸鸡", "name": "枸杞百合蒸鸡"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "鸡肉", "amount": 450, "unit": "g", "category": "ingredient"},
+      {"name": "鲜百合", "amount": 20, "unit": "g", "category": "ingredient"},
+      {"name": "枸杞", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "红枣", "amount": 20, "unit": "g", "category": "ingredient"},
+      {"name": "葱花", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "鸡粉", "amount": 2, "unit": "g", "category": "seasoning"},
+      {"name": "姜", "amount": 15, "unit": "g", "category": "ingredient"},
+      {"name": "料酒", "amount": 6, "unit": "g", "category": "seasoning"},
+      {"name": "生抽", "amount": 10, "unit": "g", "category": "seasoning"},
+      {"name": "生粉", "amount": 5, "unit": "g", "category": "seasoning"},
+      {"name": "食用油", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "盐", "amount": 3, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "家庭厨房"}, {"dimension": "技法", "value": "蒸"}, {"dimension": "口味", "value": "咸鲜"}, {"dimension": "难度", "value": "简单"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "切配、腌制"},
+      {"name": "烹饪", "ord": 2, "description": "营养纯蒸"},
+      {"name": "出品", "ord": 3, "description": "撒葱装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_枸杞百合蒸鸡_ph1_ab0": [
+        {"step_id": "s0", "name": "红枣切开去核切条，鸡肉斩小块，姜切片，葱切葱花；鸡块加枣肉、百合、枸杞、姜片、盐、鸡粉、生粉、料酒、生抽、油拌匀腌15分钟。", "actions": ["腌制"], "times": ["15分钟"], "depends_on": [], "input_state": {"name": "鸡肉", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "腌好的鸡块", "category": "intermediate", "source": "", "produced_in": "dish_枸杞百合蒸鸡_ph1_ab0"}}
+      ],
+      "dish_枸杞百合蒸鸡_ph2_ab0": [
+        {"step_id": "s0", "name": "碟子放蒸盘置腔体中层，关炉门，水盒加水，蒸烤箱启动【枸杞百合蒸鸡】菜单，营养纯蒸模式100℃烹饪16分钟。", "actions": ["蒸", "烹饪"], "times": ["16分钟", "至100℃"], "depends_on": [], "input_state": {"name": "腌好的鸡块", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "蒸好的鸡", "category": "intermediate", "source": "", "produced_in": "dish_枸杞百合蒸鸡_ph2_ab0"}}
+      ],
+      "dish_枸杞百合蒸鸡_ph3_ab0": [
+        {"step_id": "s0", "name": "烹饪结束后取出，趁热撒上葱花即可享用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "蒸好的鸡", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "枸杞百合蒸鸡成品", "category": "dish", "source": "", "produced_in": "dish_枸杞百合蒸鸡_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_吉祥如意八宝饭", "name": "吉祥如意八宝饭"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "黑糯米", "amount": 200, "unit": "g", "category": "ingredient"},
+      {"name": "白糯米", "amount": 200, "unit": "g", "category": "ingredient"},
+      {"name": "红豆沙馅", "amount": 100, "unit": "g", "category": "seasoning"},
+      {"name": "去核小红枣干", "amount": 65, "unit": "g", "category": "ingredient"},
+      {"name": "蜜枣", "amount": 100, "unit": "g", "category": "ingredient"},
+      {"name": "干莲子", "amount": 30, "unit": "g", "category": "ingredient"},
+      {"name": "腰果", "amount": 30, "unit": "g", "category": "ingredient"},
+      {"name": "葡萄干", "amount": 20, "unit": "g", "category": "ingredient"},
+      {"name": "猪油", "amount": 25, "unit": "g", "category": "ingredient"},
+      {"name": "白砂糖", "amount": 15, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "家庭厨房"}, {"dimension": "技法", "value": "蒸"}, {"dimension": "口味", "value": "甜"}, {"dimension": "难度", "value": "中等"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "泡米、铺料"},
+      {"name": "烹饪", "ord": 2, "description": "营养纯蒸（含暂停继续）"},
+      {"name": "出品", "ord": 3, "description": "倒扣装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_吉祥如意八宝饭_ph1_ab0": [
+        {"step_id": "s0", "name": "莲子红枣泡发，蜜枣浸泡30分钟；黑白糯米洗净泡软，深碗加水上锅，放蒸盘置腔体下层，关炉门，水盒加水，营养纯蒸模式100℃烹饪40分钟至熟后暂停。", "actions": ["蒸", "烹饪"], "times": ["40分钟", "至100℃"], "depends_on": [], "input_state": {"name": "黑糯米", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "蒸好的米饭", "category": "intermediate", "source": "", "produced_in": "dish_吉祥如意八宝饭_ph1_ab0"}}
+      ],
+      "dish_吉祥如意八宝饭_ph2_ab0": [
+        {"step_id": "s0", "name": "取出米饭趁热加白砂糖和猪油拌匀；圆底碗铺蜜枣莲子腰果葡萄干小红枣，压入米饭形成四周高中间低，放豆沙馅，盖剩余米饭压实；装碗放蒸盘置腔体下层，关炉门，水盒加水，点击继续，营养纯蒸模式100℃继续烹饪50分钟。", "actions": ["蒸", "继续", "烹饪"], "times": ["50分钟", "至100℃"], "depends_on": [], "input_state": {"name": "蒸好的米饭", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "蒸好的八宝饭", "category": "intermediate", "source": "", "produced_in": "dish_吉祥如意八宝饭_ph2_ab0"}}
+      ],
+      "dish_吉祥如意八宝饭_ph3_ab0": [
+        {"step_id": "s0", "name": "烹饪结束后取出，倒扣在盘子上即可享用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "蒸好的八宝饭", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "吉祥如意八宝饭成品", "category": "dish", "source": "", "produced_in": "dish_吉祥如意八宝饭_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_花旗参炖鸡汤", "name": "花旗参炖鸡汤"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "乌鸡", "amount": 650, "unit": "g", "category": "ingredient"},
+      {"name": "水", "amount": 1350, "unit": "g", "category": "ingredient"},
+      {"name": "红枣", "amount": 40, "unit": "g", "category": "ingredient"},
+      {"name": "花旗参", "amount": 8, "unit": "g", "category": "ingredient"},
+      {"name": "枸杞", "amount": 8, "unit": "g", "category": "ingredient"},
+      {"name": "姜片", "amount": 15, "unit": "g", "category": "ingredient"},
+      {"name": "盐", "amount": 3, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "家庭厨房"}, {"dimension": "技法", "value": "蒸"}, {"dimension": "口味", "value": "滋补"}, {"dimension": "难度", "value": "简单"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "汆水、装煲"},
+      {"name": "烹饪", "ord": 2, "description": "营养纯蒸"},
+      {"name": "出品", "ord": 3, "description": "调味装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_花旗参炖鸡汤_ph1_ab0": [
+        {"step_id": "s0", "name": "乌鸡去内脏和头部切4大块，开水汆水洗净沥干；红枣枸杞洗净。", "actions": ["汆水"], "times": [], "depends_on": [], "input_state": {"name": "乌鸡", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "处理好的鸡块", "category": "intermediate", "source": "", "produced_in": "dish_花旗参炖鸡汤_ph1_ab0"}}
+      ],
+      "dish_花旗参炖鸡汤_ph2_ab0": [
+        {"step_id": "s0", "name": "除盐外所有材料放入汤煲，放蒸盘置腔体下层，关炉门，水盒加水，蒸烤箱启动【花旗参炖鸡汤】菜单，营养纯蒸模式100℃烹饪2小时（约1小时水盒加水一次）。", "actions": ["蒸", "烹饪"], "times": ["2小时", "至100℃"], "depends_on": [], "input_state": {"name": "处理好的鸡块", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "炖好的鸡汤", "category": "intermediate", "source": "", "produced_in": "dish_花旗参炖鸡汤_ph2_ab0"}}
+      ],
+      "dish_花旗参炖鸡汤_ph3_ab0": [
+        {"step_id": "s0", "name": "烹饪结束后取出，调入盐拌匀，稍凉即可食用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "炖好的鸡汤", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "花旗参炖鸡汤成品", "category": "dish", "source": "", "produced_in": "dish_花旗参炖鸡汤_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_鸡头米浓汤烩羊肚菌", "name": "鸡头米浓汤烩羊肚菌"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "红彩椒", "amount": 15, "unit": "g", "category": "ingredient"},
+      {"name": "黄彩椒", "amount": 15, "unit": "g", "category": "ingredient"},
+      {"name": "新鲜百合", "amount": 30, "unit": "g", "category": "ingredient"},
+      {"name": "芦笋", "amount": 30, "unit": "g", "category": "ingredient"},
+      {"name": "干羊肚菌", "amount": 80, "unit": "g", "category": "ingredient"},
+      {"name": "干鸡头米", "amount": 60, "unit": "g", "category": "ingredient"},
+      {"name": "清水", "amount": 600, "unit": "g", "category": "ingredient"},
+      {"name": "旧庄蚝油", "amount": 15, "unit": "g", "category": "seasoning"},
+      {"name": "白糖", "amount": 3, "unit": "g", "category": "seasoning"},
+      {"name": "盐", "amount": 3, "unit": "g", "category": "seasoning"},
+      {"name": "鸡汁", "amount": 50, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "家庭厨房"}, {"dimension": "技法", "value": "蒸"}, {"dimension": "口味", "value": "咸鲜"}, {"dimension": "难度", "value": "中等"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "泡发、切配"},
+      {"name": "烹饪", "ord": 2, "description": "营养纯蒸（含中途加料）"},
+      {"name": "出品", "ord": 3, "description": "盛碗装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_鸡头米浓汤烩羊肚菌_ph1_ab0": [
+        {"step_id": "s0", "name": "鸡头米泡发，干羊肚菌清水浸泡半小时洗净；红黄彩椒切菱形片，芦笋去皮切4cm段，百合去根洗净。", "actions": ["泡发", "切菱形片"], "times": ["30分钟"], "depends_on": [], "input_state": {"name": "干羊肚菌", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "处理好的菌菇配料", "category": "intermediate", "source": "", "produced_in": "dish_鸡头米浓汤烩羊肚菌_ph1_ab0"}}
+      ],
+      "dish_鸡头米浓汤烩羊肚菌_ph2_ab0": [
+        {"step_id": "s0", "name": "汤煲加鸡汁和水搅成浓汤，加盐、白糖、蚝油、泡发鸡头米和羊肚菌封保鲜膜；放蒸盘置腔体下层，关炉门，水盒加水，蒸烤箱启动【鸡头米浓汤烩羊肚菌】菜单，营养纯蒸模式100℃合计烹饪1小时。", "actions": ["蒸", "烹饪"], "times": ["1小时", "至100℃"], "depends_on": [], "input_state": {"name": "处理好的菌菇配料", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "炖煮的浓汤", "category": "intermediate", "source": "", "produced_in": "dish_鸡头米浓汤烩羊肚菌_ph2_ab0"}}
+      ],
+      "dish_鸡头米浓汤烩羊肚菌_ph3_ab0": [
+        {"step_id": "s0", "name": "倒计时剩余10分钟提示音响起后开炉门撕保鲜膜，加红黄彩椒片、芦笋段、新鲜百合拌匀封膜放回，关炉门点击继续烹饪完剩余时间；结束后取出盛碗。", "actions": ["打开", "加入", "继续", "装盘"], "times": ["10分钟"], "depends_on": [], "input_state": {"name": "炖煮的浓汤", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "鸡头米浓汤烩羊肚菌成品", "category": "dish", "source": "", "produced_in": "dish_鸡头米浓汤烩羊肚菌_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_桃胶雪燕糖水", "name": "桃胶雪燕糖水"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "干桃胶", "amount": 8, "unit": "g", "category": "ingredient"},
+      {"name": "干雪燕", "amount": 7, "unit": "g", "category": "ingredient"},
+      {"name": "冰糖", "amount": 15, "unit": "g", "category": "seasoning"},
+      {"name": "水", "amount": 300, "unit": "g", "category": "ingredient"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "家庭厨房"}, {"dimension": "技法", "value": "蒸"}, {"dimension": "口味", "value": "甜"}, {"dimension": "难度", "value": "简单"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "泡发"},
+      {"name": "烹饪", "ord": 2, "description": "营养纯蒸"},
+      {"name": "出品", "ord": 3, "description": "加枸杞装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "主烹饪"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_桃胶雪燕糖水_ph1_ab0": [
+        {"step_id": "s0", "name": "桃胶和雪燕分别碗里加纯净水泡发12小时以上；挑去桃胶黑色杂质，沥去水分。", "actions": ["泡发"], "times": ["12小时"], "depends_on": [], "input_state": {"name": "干桃胶", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "泡发的桃胶雪燕", "category": "intermediate", "source": "", "produced_in": "dish_桃胶雪燕糖水_ph1_ab0"}}
+      ],
+      "dish_桃胶雪燕糖水_ph2_ab0": [
+        {"step_id": "s0", "name": "桃胶、雪燕、冰糖和水放进汤煲或炖盅盖好，放蒸盘置腔体下层，关炉门，水盒加水，蒸烤箱启动【桃胶雪燕糖水】菜单，营养纯蒸模式100℃烹饪1小时。", "actions": ["蒸", "烹饪"], "times": ["1小时", "至100℃"], "depends_on": [], "input_state": {"name": "泡发的桃胶雪燕", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "炖好的糖水", "category": "intermediate", "source": "", "produced_in": "dish_桃胶雪燕糖水_ph2_ab0"}}
+      ],
+      "dish_桃胶雪燕糖水_ph3_ab0": [
+        {"step_id": "s0", "name": "烹饪结束后取出，加少许枸杞配色，稍凉即可食用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "炖好的糖水", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "桃胶雪燕糖水成品", "category": "dish", "source": "", "produced_in": "dish_桃胶雪燕糖水_ph3_ab0"}}
+      ]
+    }
+  },
+  {
+    "dish": {"dish_id": "dish_苹果烤猪排", "name": "苹果烤猪排"},
+    "device_type": "steam_roast",
+    "ingredients": [
+      {"name": "红薯", "amount": 120, "unit": "g", "category": "ingredient"},
+      {"name": "苹果", "amount": 240, "unit": "g", "category": "ingredient"},
+      {"name": "猪排", "amount": 300, "unit": "g", "category": "ingredient"},
+      {"name": "蒜瓣", "amount": 15, "unit": "g", "category": "ingredient"},
+      {"name": "柠檬", "amount": 15, "unit": "g", "category": "ingredient"},
+      {"name": "植物油", "amount": 10, "unit": "g", "category": "ingredient"},
+      {"name": "烧烤酱", "amount": 50, "unit": "g", "category": "seasoning"},
+      {"name": "黑胡椒碎", "amount": 1, "unit": "g", "category": "seasoning"},
+      {"name": "红糖", "amount": 10, "unit": "g", "category": "seasoning"}
+    ],
+    "tags": [
+      {"dimension": "场景", "value": "家庭厨房"}, {"dimension": "技法", "value": "烤"}, {"dimension": "口味", "value": "甜咸"}, {"dimension": "难度", "value": "中等"}, {"dimension": "设备", "value": "微蒸烤一体机"}
+    ],
+    "phases": [
+      {"name": "备料", "ord": 1, "description": "腌猪排、炒配菜"},
+      {"name": "烹饪", "ord": 2, "description": "预热与烘烤（含外部炒锅工序）"},
+      {"name": "出品", "ord": 3, "description": "装盘"}
+    ],
+    "abstracts": {"1": [{"name": "食材预处理"}], "2": [{"name": "预热"}, {"name": "主烹饪"}, {"name": "外部炒锅工序"}], "3": [{"name": "装盘"}]},
+    "steps": {
+      "dish_苹果烤猪排_ph1_ab0": [
+        {"step_id": "s0", "name": "猪排放碗加烧烤酱、黑胡椒碎、拍碎蒜瓣拌匀腌2小时以上；红薯苹果去皮切滚刀小块。", "actions": ["腌制"], "times": ["2小时"], "depends_on": [], "input_state": {"name": "猪排", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "腌好的猪排", "category": "intermediate", "source": "", "produced_in": "dish_苹果烤猪排_ph1_ab0"}}
+      ],
+      "dish_苹果烤猪排_ph2_ab0": [
+        {"step_id": "s0", "name": "蒸烤箱启动【苹果烤猪排】菜单，烘烤模式200℃开始预热。", "actions": ["预热"], "times": ["至200℃"], "depends_on": [], "input_state": {"name": "设备", "category": "device", "source": "", "produced_in": ""}, "output_state": {"name": "预热完成", "category": "intermediate", "source": "", "produced_in": "dish_苹果烤猪排_ph2_ab0"}}
+      ],
+      "dish_苹果烤猪排_ph2_ab1": [
+        {"step_id": "s0", "name": "烤盘垫烘焙纸，先放炒好的红薯块苹果块，铺腌好猪排（蒜瓣同放），放3片柠檬；预热结束后放腔体中层，关炉门，烘烤模式200℃烤40分钟至表面轻微上色。", "actions": ["烤", "烹饪"], "times": ["40分钟"], "depends_on": [], "input_state": {"name": "腌好的猪排", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "烤好的猪排", "category": "intermediate", "source": "", "produced_in": "dish_苹果烤猪排_ph2_ab1"}}
+      ],
+      "dish_苹果烤猪排_ph2_ab2": [
+        {"step_id": "s0", "name": "（外部炒锅工序，超出腔体）油锅加热倒植物油，放红薯块炒至微软，加苹果块炒软，加红糖翻炒均匀熄火盛起备用。", "actions": ["炒"], "times": [], "depends_on": [], "input_state": {"name": "红薯", "category": "ingredient", "source": "", "produced_in": ""}, "output_state": {"name": "炒好的红薯苹果", "category": "intermediate", "source": "", "produced_in": "dish_苹果烤猪排_ph2_ab2"}}
+      ],
+      "dish_苹果烤猪排_ph3_ab0": [
+        {"step_id": "s0", "name": "烹饪结束后取出装盘即可食用。", "actions": ["取出", "装盘"], "times": [], "depends_on": [], "input_state": {"name": "烤好的猪排", "category": "intermediate", "source": "", "produced_in": ""}, "output_state": {"name": "苹果烤猪排成品", "category": "dish", "source": "", "produced_in": "dish_苹果烤猪排_ph3_ab0"}}
+      ]
+    }
+  }
+]

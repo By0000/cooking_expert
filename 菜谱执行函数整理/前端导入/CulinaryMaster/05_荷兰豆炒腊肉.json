@@ -1,0 +1,33 @@
+{
+  "name": "荷兰豆炒腊肉",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "荷兰豆",
+      "amount": 250,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "腊肉",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干辣椒",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "荷兰豆洗净，腊肉切片。",
+    "锅加热至160℃，倒入腊肉干煸120s，盛出备用。",
+    "利用锅中底油，放入干辣椒翻炒10s。",
+    "放入荷兰豆翻炒60s。",
+    "加入腊肉，倒入10ml水，翻炒30s出锅。",
+    "装盘。"
+  ],
+  "dishId": "dish_荷兰豆炒腊肉"
+}

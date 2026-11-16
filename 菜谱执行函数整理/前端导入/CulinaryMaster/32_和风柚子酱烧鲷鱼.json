@@ -1,0 +1,49 @@
+{
+  "name": "和风柚子酱烧鲷鱼",
+  "category": "智能餐厅",
+  "ingredients": [
+    {
+      "name": "鲷鱼片",
+      "amount": 800,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "味啉",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "清酒",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "麻油",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "日式酱油",
+      "amount": 22,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "柚子胡椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "鲷鱼片边边红色肌红组织切掉，把所有辅料放入碗里拌匀成和风酱汁。",
+    "蒸烤箱启动【和风柚子酱烧鲷鱼】菜单，230℃开始预热。",
+    "鲷鱼放垫烘焙纸烤盘，淋和风酱汁，预热结束后放入腔体中层，关炉门，烘烤模式230℃烹饪14分钟至鱼肉变白。",
+    "烹饪完成后取出装盘即可享用。"
+  ],
+  "dishId": "dish_和风柚子酱烧鲷鱼"
+}

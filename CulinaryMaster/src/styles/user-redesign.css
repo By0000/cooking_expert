@@ -1,0 +1,85 @@
+/* 用户端统一风格 · 首页设计语言
+   作用域：.user-area-page（仅用户端壳层根节点带此 class 时生效，不污染管理端/首页）
+   配色与 home-redesign.css 同源：奶油底 #faf8f4 / 暖橙主色 #d85a30 */
+
+.user-area-page {
+  --ua-bg: #faf8f4;
+  --ua-primary: #d85a30;
+  --ua-primary-dark: #bf4723;
+  --ua-ink: #292524;
+  --ua-muted: #78716c;
+  --ua-border: #e7e2da;
+  --ua-surface: #ffffff;
+  --ua-peach: #faece7;
+  --ua-radius: 18px;
+  --ua-shadow: 0 14px 38px rgba(76, 61, 43, .08);
+  background: var(--ua-bg);
+  color: var(--ua-ink);
+  font-family: system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+/* Shell surfaces and navigation: preserve layout dimensions and positioning. */
+.user-area-page .topbar { border-bottom: 1px solid var(--ua-border); background: rgba(255, 255, 255, .72); backdrop-filter: blur(12px); box-shadow: none; }
+.user-area-page .brand-mark { background: var(--ua-primary); }
+.user-area-page .brand-name { color: var(--ua-ink); }
+.user-area-page .brand-sub { color: var(--ua-muted); font-size: 11px; }
+.user-area-page .header-context { color: var(--ua-muted); }
+.user-area-page .header-divider { background: var(--ua-border); }
+.user-area-page .user-pill { background: var(--ua-peach); color: var(--ua-primary); border-radius: 20px; }
+.user-area-page .avatar { background: var(--ua-primary); }
+.user-area-page .sidebar { background: linear-gradient(180deg, #ffffff 0%, #fbf7f2 100%); border-right: 1px solid var(--ua-border); }
+.user-area-page .back-to-home-btn { border: 1px solid var(--ua-border); border-radius: 10px; color: var(--ua-muted); transition: background .2s, color .2s; }
+.user-area-page .back-to-home-btn:hover { background: var(--ua-peach); color: var(--ua-primary); }
+.user-area-page .side-caption { color: var(--ua-muted); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+.user-area-page .nav-item { border-radius: 11px; color: var(--ua-ink); font-weight: 600; transition: background .2s, color .2s, box-shadow .2s; }
+.user-area-page .nav-item:hover { background: #f6efe7; }
+.user-area-page .nav-item.active { background: var(--ua-peach); color: var(--ua-primary); box-shadow: 0 6px 16px rgba(216, 90, 48, .14); }
+.user-area-page .nav-active-line { background: var(--ua-primary); border-radius: 4px; }
+.user-area-page .sidebar-bottom { border-top: 1px solid var(--ua-border); }
+.user-area-page .service-row { color: var(--ua-muted); }
+.user-area-page .status-dot.success { background: #3b9a69; }
+.user-area-page .version { color: var(--ua-muted); }
+
+/* Content surface and page heading. */
+.user-area-page .main-content { background: var(--ua-bg); }
+.user-area-page .page-header { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px; margin: 0 0 26px; padding-bottom: 18px; border-bottom: 1px solid var(--ua-border); }
+.user-area-page .page-header .eyebrow { color: var(--ua-primary); font-size: 11px; font-weight: 700; letter-spacing: .14em; }
+.user-area-page .page-header h1 { margin: 8px 0 6px; color: var(--ua-ink); font-size: clamp(26px, 3vw, 34px); font-weight: 760; letter-spacing: -.045em; line-height: 1.15; }
+.user-area-page .page-header p { color: var(--ua-muted); font-size: 13px; line-height: 1.8; max-width: 720px; }
+.user-area-page .header-actions { margin-left: auto; align-self: center; }
+
+/* Cards, section headings, buttons, progress, and badges. */
+.user-area-page .card { border: 1px solid var(--ua-border); border-radius: var(--ua-radius); background: var(--ua-surface); box-shadow: var(--ua-shadow); }
+.user-area-page .section-title h2 { color: var(--ua-ink); font-size: 16px; letter-spacing: -.02em; }
+.user-area-page .section-title span { color: var(--ua-muted); }
+.user-area-page .btn { min-height: 40px; padding: 0 16px; border-radius: 9px; font-size: 12px; font-weight: 650; transition: transform .15s, background .2s, border-color .2s, color .2s; }
+.user-area-page .btn.primary { background: var(--ua-primary); color: #fff; box-shadow: 0 8px 19px rgba(181, 76, 39, .2); }
+.user-area-page .btn.primary:hover:not(:disabled) { background: var(--ua-primary-dark); transform: translateY(-1px); }
+.user-area-page .btn.secondary { background: #fff; border: 1px solid var(--ua-border); color: var(--ua-ink); }
+.user-area-page .btn.secondary:hover:not(:disabled) { border-color: var(--ua-primary); color: var(--ua-primary); }
+.user-area-page .progress-fill { background: var(--ua-primary); }
+.user-area-page .badge { border-radius: 6px; }
+.user-area-page .workspace-note { color: var(--ua-muted); }
+
+/* Align page-specific accents without changing their grids. */
+.user-area-page .replica-panel-head h2 { color: var(--ua-ink); font-size: 16px; letter-spacing: -.02em; }
+.user-area-page .replica-strip-label strong { color: var(--ua-ink); }
+.user-area-page .replica-dish-card { border: 1px solid var(--ua-border); border-radius: 14px; transition: border-color .2s, box-shadow .2s, transform .2s; }
+.user-area-page .replica-dish-card:hover { border-color: #d5c8b8; box-shadow: 0 10px 22px rgba(76, 61, 43, .1); transform: translateY(-2px); }
+.user-area-page .replica-dish-card.active { border-color: var(--ua-primary); background: var(--ua-peach); }
+.user-area-page .replica-tools button, .user-area-page .upload-btn { border: 1px solid var(--ua-border); border-radius: 8px; color: var(--ua-ink); background: #fff; transition: border-color .2s, color .2s; }
+.user-area-page .replica-tools button:hover, .user-area-page .upload-btn:hover { border-color: var(--ua-primary); color: var(--ua-primary); }
+.user-area-page .result-tabs button.active { color: var(--ua-primary); background: var(--ua-peach); }
+.user-area-page .cooking-chat-head h2 { color: var(--ua-ink); }
+.user-area-page .qa-assistant-mark { background: var(--ua-peach); color: var(--ua-primary); }
+.user-area-page .execution-task-selectors select { border: 1px solid var(--ua-border); border-radius: 8px; color: var(--ua-ink); }
+.user-area-page .execution-task-selectors select:focus { outline: 2px solid var(--ua-primary); outline-offset: 1px; }
+
+@media (max-width: 760px) {
+  .user-area-page .sidebar { border-right: 0; border-bottom: 1px solid var(--ua-border); }
+  .user-area-page .page-header h1 { font-size: 25px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .user-area-page * { animation: none !important; transition: none !important; }
+}

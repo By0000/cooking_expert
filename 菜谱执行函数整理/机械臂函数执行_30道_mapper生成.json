@@ -1,0 +1,2860 @@
+{
+  "meta": {
+    "title": "机械臂（BTBU）函数执行文件（由 robot_function_mapper 生成）",
+    "device_type": "robot",
+    "source": "机械臂菜谱文件_30道.json (final_json)",
+    "dish_count": 30,
+    "generated_by": "robot_function_mapper.build_robot_plan",
+    "note": "此文件为项目 mapper 生成的 device.*() 词表版本；早期手写版见 机械臂函数执行_30道.json（cut/add/process 词表）。"
+  },
+  "dishes": [
+    {
+      "dish_id": "dish_青椒炒肉丝",
+      "name": "青椒炒肉丝",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "青椒",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "红椒",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "猪肉",
+          "amount": 500,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 3,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "料酒",
+          "amount": 10,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "淀粉",
+          "amount": 10,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "生姜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "酱油",
+          "amount": 10,
+          "unit": "ml",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 生姜切丝，蒜切片。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 生姜切丝，蒜切片。",
+        "# 步骤 s1: 青椒切丝，红椒切丝。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 青椒切丝，红椒切丝。",
+        "# 步骤 s2: 猪肉切丝，加入盐、淀粉、料酒，拌匀。",
+        "# 警告: dish_青椒炒肉丝_ph1_ab0/s2: “猪肉”不在机械臂白名单，未生成投料调用",
+        "device.deliver_seasoning(\"盐\")",
+        "# 警告: dish_青椒炒肉丝_ph1_ab0/s2: “淀粉”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_青椒炒肉丝_ph1_ab0/s2: “料酒”不在机械臂白名单，未生成投料调用",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 加热至160℃，倒入10ml食用油，放入姜蒜爆香。",
+        "# 警告: dish_青椒炒肉丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "device.cooking(set_power=1500, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 倒入肉丝，加入酱油，翻炒60s。",
+        "device.deliver_seasoning(\"酱油\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s2: 放入青椒丝、红椒丝，翻炒30s，出锅。",
+        "# 名称映射: 青椒丝 -> 青椒片",
+        "device.deliver_ingredient(\"青椒片\")",
+        "# 警告: dish_青椒炒肉丝_ph2_ab0/s2: “红椒”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 出锅装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0、s1、s2），只能在每个抽象步骤内部处理 depends_on",
+        "dish_青椒炒肉丝_ph1_ab0/s2: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab0/s2: “淀粉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab0/s2: “料酒”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph2_ab0/s0: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_青椒炒肉丝_ph2_ab0/s2: “红椒”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_洋葱炒肉片",
+      "name": "洋葱炒肉片",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "洋葱",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "青椒",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "猪肉",
+          "amount": 200,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "姜",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "酱油",
+          "amount": 20,
+          "unit": "ml",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 猪肉洗净切片。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 猪肉洗净切片。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅内加入10ml食用油，加热至180℃。",
+        "# 警告: dish_洋葱炒肉片_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 放入猪肉片，煎180s至两面金黄。",
+        "# 警告: dish_洋葱炒肉片_ph2_ab0/s1: “猪肉”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_洋葱炒肉片_ph2_ab0/s1: “肉片”不在机械臂白名单，未生成投料调用",
+        "# 步骤 s2: 加入姜、蒜爆香。",
+        "# 名称映射: 姜 -> 姜片",
+        "device.deliver_ingredient(\"姜片\")",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s3: 加入洋葱、青椒翻炒。",
+        "device.deliver_ingredient(\"洋葱\")",
+        "# 名称映射: 青椒 -> 青椒片",
+        "device.deliver_ingredient(\"青椒片\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s4: 加入20ml酱油、2g盐，翻炒120s至熟。",
+        "device.deliver_seasoning(\"酱油\")",
+        "device.deliver_seasoning(\"盐\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=120000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 出锅装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_洋葱炒肉片_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_洋葱炒肉片_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_洋葱炒肉片_ph2_ab0/s1: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_洋葱炒肉片_ph2_ab0/s1: “肉片”不在机械臂白名单，未生成投料调用",
+        "dish_洋葱炒肉片_ph2_ab0/s2: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_洋葱炒肉片_ph2_ab0/s3: 未解析到翻炒时间，使用默认 60000ms"
+      ]
+    },
+    {
+      "dish_id": "dish_笋尖炒肉",
+      "name": "笋尖炒肉",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "笋",
+          "amount": 500,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "猪肉",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 10,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "生抽",
+          "amount": 20,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "泡椒",
+          "amount": 30,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "朝天椒",
+          "amount": 20,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "大蒜",
+          "amount": 15,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "生姜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 笋切段，猪肉切片，朝天椒切段，泡椒切段，大蒜拍碎，生姜切片。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 笋切段，猪肉切片，朝天椒切段，泡椒切段，大蒜拍碎，生姜切片。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 热油至180℃，放入朝天椒、生姜、大蒜炒香。",
+        "# 警告: dish_笋尖炒肉_ph2_ab0/s0: “朝天椒”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_笋尖炒肉_ph2_ab0/s0: “生姜”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_笋尖炒肉_ph2_ab0/s0: “大蒜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 加入肉片，炒至熟透。",
+        "# 警告: dish_笋尖炒肉_ph2_ab0/s1: “肉片”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s2: 倒入笋尖翻炒至变软。",
+        "# 警告: dish_笋尖炒肉_ph2_ab0/s2: “笋”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s3: 加入10g盐、20ml生抽调味。",
+        "device.deliver_seasoning(\"盐\")",
+        "# 警告: dish_笋尖炒肉_ph2_ab0/s3: “生抽”不在机械臂白名单，未生成投料调用",
+        "# 步骤 s4: 用15g生粉调制成生粉水，倒入锅中。",
+        "# 警告: dish_笋尖炒肉_ph2_ab0/s4: “生粉水”不在机械臂白名单，未生成投料调用",
+        "# 步骤 s5: 焖至汤汁收干即可出锅。",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 出锅装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_笋尖炒肉_ph2_ab0/s0: “朝天椒”不在机械臂白名单，未生成投料调用",
+        "dish_笋尖炒肉_ph2_ab0/s0: “生姜”不在机械臂白名单，未生成投料调用",
+        "dish_笋尖炒肉_ph2_ab0/s0: “大蒜”不在机械臂白名单，未生成投料调用",
+        "dish_笋尖炒肉_ph2_ab0/s0: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_笋尖炒肉_ph2_ab0/s1: “肉片”不在机械臂白名单，未生成投料调用",
+        "dish_笋尖炒肉_ph2_ab0/s1: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_笋尖炒肉_ph2_ab0/s2: “笋”不在机械臂白名单，未生成投料调用",
+        "dish_笋尖炒肉_ph2_ab0/s2: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_笋尖炒肉_ph2_ab0/s3: “生抽”不在机械臂白名单，未生成投料调用",
+        "dish_笋尖炒肉_ph2_ab0/s4: “生粉水”不在机械臂白名单，未生成投料调用",
+        "dish_笋尖炒肉_ph2_ab0/s5: 未解析到加热时间，使用默认 60000ms"
+      ]
+    },
+    {
+      "dish_id": "dish_芹菜炒肉丝",
+      "name": "芹菜炒肉丝",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "芹菜",
+          "amount": 300,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "猪肉",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "青椒",
+          "amount": 50,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "姜蒜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 芹菜切段，青椒切丝，姜蒜切末。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 芹菜切段，青椒切丝，姜蒜切末。",
+        "# 步骤 s1: 猪肉切丝，加入姜、料酒、淀粉、生抽腌制。",
+        "# 警告: dish_芹菜炒肉丝_ph1_ab0/s1: “猪肉”不在机械臂白名单，未生成投料调用",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 加热锅至160℃，倒入15ml食用油。",
+        "# 警告: dish_芹菜炒肉丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 放入姜蒜爆香，加入肉丝和5ml醋翻炒。",
+        "# 警告: dish_芹菜炒肉丝_ph2_ab0/s1: “姜蒜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s2: 肉炒熟后加入芹菜和青椒，翻炒180s起锅。",
+        "# 警告: dish_芹菜炒肉丝_ph2_ab0/s2: “芹菜”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 青椒 -> 青椒片",
+        "device.deliver_ingredient(\"青椒片\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=180000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0、s1），只能在每个抽象步骤内部处理 depends_on",
+        "dish_芹菜炒肉丝_ph1_ab0/s1: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_芹菜炒肉丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_芹菜炒肉丝_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_芹菜炒肉丝_ph2_ab0/s1: “姜蒜”不在机械臂白名单，未生成投料调用",
+        "dish_芹菜炒肉丝_ph2_ab0/s1: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_芹菜炒肉丝_ph2_ab0/s2: “芹菜”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_荷兰豆炒腊肉",
+      "name": "荷兰豆炒腊肉",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "荷兰豆",
+          "amount": 250,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "腊肉",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "干辣椒",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 荷兰豆洗净，腊肉切片。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 荷兰豆洗净，腊肉切片。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅加热至160℃，倒入腊肉干煸120s，盛出备用。",
+        "# 警告: dish_荷兰豆炒腊肉_ph2_ab0/s0: “腊肉”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=120000)",
+        "device.plating()",
+        "# 步骤 s1: 利用锅中底油，放入干辣椒翻炒10s。",
+        "# 名称映射: 干辣椒 -> 辣椒段",
+        "device.deliver_ingredient(\"辣椒段\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=10000)",
+        "# 步骤 s2: 放入荷兰豆翻炒60s。",
+        "# 警告: dish_荷兰豆炒腊肉_ph2_ab0/s2: “荷兰豆”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s3: 加入腊肉，倒入10ml水，翻炒30s出锅。",
+        "# 警告: dish_荷兰豆炒腊肉_ph2_ab0/s3: “腊肉”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_荷兰豆炒腊肉_ph2_ab0/s0: “腊肉”不在机械臂白名单，未生成投料调用",
+        "dish_荷兰豆炒腊肉_ph2_ab0/s2: “荷兰豆”不在机械臂白名单，未生成投料调用",
+        "dish_荷兰豆炒腊肉_ph2_ab0/s3: “腊肉”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_蒜苗炒腊肉",
+      "name": "蒜苗炒腊肉",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "蒜苗",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "腊肉",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "辣椒",
+          "amount": 50,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "盐",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 腊肉切片，肥瘦肉分开；辣椒切块；蒜苗切段，梗叶分开。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 腊肉切片，肥瘦肉分开；辣椒切块；蒜苗切段，梗叶分开。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅加热至180℃，加入10ml食用油。",
+        "# 警告: dish_蒜苗炒腊肉_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 放入肥腊肉，煸炒120s至金黄出油。",
+        "# 警告: dish_蒜苗炒腊肉_ph2_ab0/s1: “肥腊肉”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_蒜苗炒腊肉_ph2_ab0/s1: “腊肉”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=120000)",
+        "# 步骤 s2: 加入瘦肉，翻炒60s至炒熟。",
+        "# 警告: dish_蒜苗炒腊肉_ph2_ab0/s2: “瘦肉”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s3: 加入辣椒、蒜白梗、1g盐，翻炒60s。",
+        "# 名称映射: 辣椒 -> 辣椒段",
+        "device.deliver_ingredient(\"辣椒段\")",
+        "device.deliver_seasoning(\"盐\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s4: 加入蒜苗叶、1g盐，翻炒30s至断生，装盘。",
+        "# 警告: dish_蒜苗炒腊肉_ph2_ab0/s4: “蒜苗叶”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_蒜苗炒腊肉_ph2_ab0/s4: “蒜苗”不在机械臂白名单，未生成投料调用",
+        "device.deliver_seasoning(\"盐\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘完成。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_蒜苗炒腊肉_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_蒜苗炒腊肉_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_蒜苗炒腊肉_ph2_ab0/s1: “肥腊肉”不在机械臂白名单，未生成投料调用",
+        "dish_蒜苗炒腊肉_ph2_ab0/s1: “腊肉”不在机械臂白名单，未生成投料调用",
+        "dish_蒜苗炒腊肉_ph2_ab0/s2: “瘦肉”不在机械臂白名单，未生成投料调用",
+        "dish_蒜苗炒腊肉_ph2_ab0/s4: “蒜苗叶”不在机械臂白名单，未生成投料调用",
+        "dish_蒜苗炒腊肉_ph2_ab0/s4: “蒜苗”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_干豆角炒腊肉",
+      "name": "干豆角炒腊肉",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "豇豆",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "腊肉",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "姜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "葱",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "辣椒",
+          "amount": 30,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "麻椒",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "花椒",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 葱、姜、蒜洗净切片；辣椒洗净切片；腊肉煮熟，切片；干豆角泡发。",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅内加热至160℃，加入10ml食用油。",
+        "# 警告: dish_干豆角炒腊肉_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 放入葱、姜、蒜炒香。",
+        "# 警告: dish_干豆角炒腊肉_ph2_ab0/s1: “葱”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 姜 -> 姜片",
+        "device.deliver_ingredient(\"姜片\")",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s2: 放入腊肉，加水，煮沸。",
+        "# 警告: dish_干豆角炒腊肉_ph2_ab0/s2: “腊肉”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s3: 放入干豆角，加入麻椒、花椒，翻炒均匀。",
+        "# 警告: dish_干豆角炒腊肉_ph2_ab0/s3: “干豆角”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_干豆角炒腊肉_ph2_ab0/s3: “麻椒”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_干豆角炒腊肉_ph2_ab0/s3: “花椒”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s4: 加入辣椒翻炒60s出锅。",
+        "# 名称映射: 辣椒 -> 辣椒段",
+        "device.deliver_ingredient(\"辣椒段\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_干豆角炒腊肉_ph1_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_干豆角炒腊肉_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_干豆角炒腊肉_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_干豆角炒腊肉_ph2_ab0/s1: “葱”不在机械臂白名单，未生成投料调用",
+        "dish_干豆角炒腊肉_ph2_ab0/s1: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_干豆角炒腊肉_ph2_ab0/s2: “腊肉”不在机械臂白名单，未生成投料调用",
+        "dish_干豆角炒腊肉_ph2_ab0/s2: 未解析到加热时间，使用默认 60000ms",
+        "dish_干豆角炒腊肉_ph2_ab0/s3: “干豆角”不在机械臂白名单，未生成投料调用",
+        "dish_干豆角炒腊肉_ph2_ab0/s3: “麻椒”不在机械臂白名单，未生成投料调用",
+        "dish_干豆角炒腊肉_ph2_ab0/s3: “花椒”不在机械臂白名单，未生成投料调用",
+        "dish_干豆角炒腊肉_ph2_ab0/s3: 未解析到翻炒时间，使用默认 60000ms"
+      ]
+    },
+    {
+      "dish_id": "dish_茭白丝炒肉丝",
+      "name": "茭白丝炒肉丝",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "猪肉",
+          "amount": 300,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "茭白",
+          "amount": 300,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "胡萝卜",
+          "amount": 50,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "食用油",
+          "amount": 15,
+          "unit": "ml",
+          "category": "ingredient"
+        },
+        {
+          "name": "生抽",
+          "amount": 5,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "蚝油",
+          "amount": 5,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "盐",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "糖",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "鸡精",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "葱",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 猪肉切丝，加入蚝油、生抽拌匀，腌制300s。",
+        "# 警告: dish_茭白丝炒肉丝_ph1_ab0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_茭白丝炒肉丝_ph1_ab0/s0: “蚝油”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_茭白丝炒肉丝_ph1_ab0/s0: “生抽”不在机械臂白名单，未生成投料调用",
+        "# 步骤 s1: 茭白去皮切丝，焯水至变色，投入凉水中冷却，沥干水。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 茭白去皮切丝，焯水至变色，投入凉水中冷却，沥干水。",
+        "# 步骤 s2: 胡萝卜切丝，葱切花，蒜切末。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 胡萝卜切丝，葱切花，蒜切末。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 热锅，加入10ml食用油，加热至180℃，放入肉丝炒熟，盛出备用。",
+        "# 警告: dish_茭白丝炒肉丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "device.plating()",
+        "# 步骤 s1: 锅内加入5ml食用油，加热至160℃，放入葱花、蒜末爆香。",
+        "# 警告: dish_茭白丝炒肉丝_ph2_ab0/s1: “食用油”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_茭白丝炒肉丝_ph2_ab0/s1: “葱”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "device.cooking(set_power=1500, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s2: 放入胡萝卜丝，加入10ml水，炒至软塌。",
+        "device.deliver_ingredient(\"胡萝卜丝\")",
+        "# 警告: dish_茭白丝炒肉丝_ph2_ab0/s2: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s3: 放入茭白丝，炒匀，加入盐、糖、鸡精、生抽。",
+        "# 警告: dish_茭白丝炒肉丝_ph2_ab0/s3: “茭白丝”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_茭白丝炒肉丝_ph2_ab0/s3: “茭白”不在机械臂白名单，未生成投料调用",
+        "device.deliver_seasoning(\"盐\")",
+        "# 名称映射: 糖 -> 白沙糖",
+        "device.deliver_seasoning(\"白沙糖\")",
+        "device.deliver_seasoning(\"鸡精\")",
+        "# 警告: dish_茭白丝炒肉丝_ph2_ab0/s3: “生抽”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s4: 放入肉丝，翻炒均匀，盛出。",
+        "# 警告: dish_茭白丝炒肉丝_ph2_ab0/s4: “炒好的肉丝”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0、s1、s2），只能在每个抽象步骤内部处理 depends_on",
+        "dish_茭白丝炒肉丝_ph1_ab0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_茭白丝炒肉丝_ph1_ab0/s0: “蚝油”不在机械臂白名单，未生成投料调用",
+        "dish_茭白丝炒肉丝_ph1_ab0/s0: “生抽”不在机械臂白名单，未生成投料调用",
+        "dish_茭白丝炒肉丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_茭白丝炒肉丝_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_茭白丝炒肉丝_ph2_ab0/s1: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_茭白丝炒肉丝_ph2_ab0/s1: “葱”不在机械臂白名单，未生成投料调用",
+        "dish_茭白丝炒肉丝_ph2_ab0/s1: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_茭白丝炒肉丝_ph2_ab0/s2: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "dish_茭白丝炒肉丝_ph2_ab0/s2: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_茭白丝炒肉丝_ph2_ab0/s3: “茭白丝”不在机械臂白名单，未生成投料调用",
+        "dish_茭白丝炒肉丝_ph2_ab0/s3: “茭白”不在机械臂白名单，未生成投料调用",
+        "dish_茭白丝炒肉丝_ph2_ab0/s3: “生抽”不在机械臂白名单，未生成投料调用",
+        "dish_茭白丝炒肉丝_ph2_ab0/s3: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_茭白丝炒肉丝_ph2_ab0/s4: “炒好的肉丝”不在机械臂白名单，未生成投料调用",
+        "dish_茭白丝炒肉丝_ph2_ab0/s4: 未解析到翻炒时间，使用默认 60000ms"
+      ]
+    },
+    {
+      "dish_id": "dish_冬笋炒肉丝",
+      "name": "冬笋炒肉丝",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "冬笋",
+          "amount": 200,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "猪肉",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "米酒",
+          "amount": 10,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "蒜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "姜",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "葱",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 猪肉切丝，加入盐、糖、淀粉，腌制600s。",
+        "# 警告: dish_冬笋炒肉丝_ph1_ab0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+        "# 步骤 s1: 冬笋切丝，焯水300s，过冷水。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 冬笋切丝，焯水300s，过冷水。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 加热至160℃，放入肉丝，炒60s盛出。",
+        "# 警告: dish_冬笋炒肉丝_ph2_ab0/s0: “腌好的肉丝”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "device.plating()",
+        "# 步骤 s1: 加热至160℃，放入葱丝、姜丝、蒜爆香，倒入冬笋丝，翻炒60s。",
+        "# 警告: dish_冬笋炒肉丝_ph2_ab0/s1: “葱”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 姜 -> 姜片",
+        "device.deliver_ingredient(\"姜片\")",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "# 警告: dish_冬笋炒肉丝_ph2_ab0/s1: “冬笋丝”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_冬笋炒肉丝_ph2_ab0/s1: “冬笋”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s2: 加入30ml水，焖煮120s。",
+        "# 警告: dish_冬笋炒肉丝_ph2_ab0/s2: “水”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=120000)",
+        "# 步骤 s3: 水收干时加入盐。",
+        "device.deliver_seasoning(\"盐\")",
+        "# 步骤 s4: 倒入肉丝、米酒，翻炒30s。",
+        "# 警告: dish_冬笋炒肉丝_ph2_ab0/s4: “米酒”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0、s1），只能在每个抽象步骤内部处理 depends_on",
+        "dish_冬笋炒肉丝_ph1_ab0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_冬笋炒肉丝_ph2_ab0/s0: “腌好的肉丝”不在机械臂白名单，未生成投料调用",
+        "dish_冬笋炒肉丝_ph2_ab0/s1: “葱”不在机械臂白名单，未生成投料调用",
+        "dish_冬笋炒肉丝_ph2_ab0/s1: “冬笋丝”不在机械臂白名单，未生成投料调用",
+        "dish_冬笋炒肉丝_ph2_ab0/s1: “冬笋”不在机械臂白名单，未生成投料调用",
+        "dish_冬笋炒肉丝_ph2_ab0/s2: “水”不在机械臂白名单，未生成投料调用",
+        "dish_冬笋炒肉丝_ph2_ab0/s4: “米酒”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_泡椒猪皮",
+      "name": "泡椒猪皮",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "泡椒",
+          "amount": 80,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "泡姜",
+          "amount": 20,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "猪皮",
+          "amount": 300,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "料酒",
+          "amount": 10,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "味精",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "老姜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "老抽",
+          "amount": 5,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "白糖",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 猪皮去毛、切条；老姜切片；锅中加水，水开后放入猪皮条、老姜片、料酒，煮900s。",
+        "# 警告: dish_泡椒猪皮_ph1_ab0/s0: “猪皮”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_泡椒猪皮_ph1_ab0/s0: “老姜”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_泡椒猪皮_ph1_ab0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=900000)",
+        "# 步骤 s1: 泡椒切丝，泡姜切丝。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 泡椒切丝，泡姜切丝。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅中倒油，加热至160℃。",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 放入泡椒丝、泡姜丝爆香。",
+        "# 警告: dish_泡椒猪皮_ph2_ab0/s1: “泡椒丝”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_泡椒猪皮_ph2_ab0/s1: “泡椒”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_泡椒猪皮_ph2_ab0/s1: “泡姜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s2: 倒入煮熟的猪皮条，放入盐翻炒。",
+        "# 警告: dish_泡椒猪皮_ph2_ab0/s2: “煮熟的猪皮条”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_泡椒猪皮_ph2_ab0/s2: “猪皮”不在机械臂白名单，未生成投料调用",
+        "device.deliver_seasoning(\"盐\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s3: 放入料酒、老抽翻炒120s。",
+        "# 警告: dish_泡椒猪皮_ph2_ab0/s3: “料酒”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_泡椒猪皮_ph2_ab0/s3: “老抽”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=120000)",
+        "# 步骤 s4: 撒入白糖、味精，关火装盘。",
+        "# 名称映射: 白糖 -> 白沙糖",
+        "device.deliver_seasoning(\"白沙糖\")",
+        "device.deliver_seasoning(\"味精\")",
+        "device.cooking(set_power=0, is_rotate=False)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘完成。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0、s1），只能在每个抽象步骤内部处理 depends_on",
+        "dish_泡椒猪皮_ph1_ab0/s0: “猪皮”不在机械臂白名单，未生成投料调用",
+        "dish_泡椒猪皮_ph1_ab0/s0: “老姜”不在机械臂白名单，未生成投料调用",
+        "dish_泡椒猪皮_ph1_ab0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+        "dish_泡椒猪皮_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_泡椒猪皮_ph2_ab0/s1: “泡椒丝”不在机械臂白名单，未生成投料调用",
+        "dish_泡椒猪皮_ph2_ab0/s1: “泡椒”不在机械臂白名单，未生成投料调用",
+        "dish_泡椒猪皮_ph2_ab0/s1: “泡姜”不在机械臂白名单，未生成投料调用",
+        "dish_泡椒猪皮_ph2_ab0/s1: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_泡椒猪皮_ph2_ab0/s2: “煮熟的猪皮条”不在机械臂白名单，未生成投料调用",
+        "dish_泡椒猪皮_ph2_ab0/s2: “猪皮”不在机械臂白名单，未生成投料调用",
+        "dish_泡椒猪皮_ph2_ab0/s2: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_泡椒猪皮_ph2_ab0/s3: “料酒”不在机械臂白名单，未生成投料调用",
+        "dish_泡椒猪皮_ph2_ab0/s3: “老抽”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_清炒时蔬",
+      "name": "清炒时蔬",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "胡萝卜",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "玉米粒",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "豌豆",
+          "amount": 200,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "山药",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "姜丝",
+          "amount": 3,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "水淀粉",
+          "amount": 30,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "芝麻油",
+          "amount": 5,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "食用油",
+          "amount": 10,
+          "unit": "ml",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 豌豆去壳，玉米剥粒，胡萝卜切丁，山药切丁后放入冷水浸泡。",
+        "# 警告: dish_清炒时蔬_ph1_ab0/s0: “豌豆”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_清炒时蔬_ph1_ab0/s0: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_清炒时蔬_ph1_ab0/s0: “山药”不在机械臂白名单，未生成投料调用",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅中加10ml食用油，加热至160℃，放入姜丝爆香30s。",
+        "# 警告: dish_清炒时蔬_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_清炒时蔬_ph2_ab0/s0: “姜丝”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s1: 捞出山药丁沥干，加入全部食材，以180℃翻炒150s，加5g盐。",
+        "# 警告: dish_清炒时蔬_ph2_ab0/s1: “山药丁”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_清炒时蔬_ph2_ab0/s1: “山药”不在机械臂白名单，未生成投料调用",
+        "device.deliver_seasoning(\"盐\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=150000)",
+        "# 步骤 s2: 加入30ml水淀粉，翻炒30s，再加入5ml芝麻油，翻炒10s。",
+        "# 警告: dish_清炒时蔬_ph2_ab0/s2: “水淀粉”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_清炒时蔬_ph2_ab0/s2: “芝麻油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_清炒时蔬_ph1_ab0/s0: “豌豆”不在机械臂白名单，未生成投料调用",
+        "dish_清炒时蔬_ph1_ab0/s0: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "dish_清炒时蔬_ph1_ab0/s0: “山药”不在机械臂白名单，未生成投料调用",
+        "dish_清炒时蔬_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_清炒时蔬_ph2_ab0/s0: “姜丝”不在机械臂白名单，未生成投料调用",
+        "dish_清炒时蔬_ph2_ab0/s1: “山药丁”不在机械臂白名单，未生成投料调用",
+        "dish_清炒时蔬_ph2_ab0/s1: “山药”不在机械臂白名单，未生成投料调用",
+        "dish_清炒时蔬_ph2_ab0/s2: “水淀粉”不在机械臂白名单，未生成投料调用",
+        "dish_清炒时蔬_ph2_ab0/s2: “芝麻油”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_醋溜图土豆丝",
+      "name": "醋溜图土豆丝",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "土豆",
+          "amount": 400,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "醋",
+          "amount": 30,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "干辣椒",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "盐",
+          "amount": 10,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "糖",
+          "amount": 10,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "食用油",
+          "amount": 15,
+          "unit": "ml",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 土豆切丝，浸泡凉水900s，捞出沥干。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 土豆切丝，浸泡凉水900s，捞出沥干。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅加热倒入15ml食用油，加热至180℃，放入干辣椒和蒜，爆香30s。",
+        "# 警告: dish_醋溜图土豆丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 干辣椒 -> 辣椒段",
+        "device.deliver_ingredient(\"辣椒段\")",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s1: 放入土豆丝，中火（170℃）翻炒300s。",
+        "device.deliver_ingredient(\"土豆丝\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=300000)",
+        "# 步骤 s2: 加入盐和糖，翻炒均匀。",
+        "device.deliver_seasoning(\"盐\")",
+        "# 名称映射: 糖 -> 白沙糖",
+        "device.deliver_seasoning(\"白沙糖\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s3: 加入醋，继续翻炒30s。",
+        "device.deliver_seasoning(\"醋\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_醋溜图土豆丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_醋溜图土豆丝_ph2_ab0/s2: 未解析到翻炒时间，使用默认 60000ms"
+      ]
+    },
+    {
+      "dish_id": "dish_酸辣土豆肉丝",
+      "name": "酸辣土豆肉丝",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "青椒",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "醋",
+          "amount": 30,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "盐",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "味精",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "白砂糖",
+          "amount": 30,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "土豆",
+          "amount": 200,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "干辣椒",
+          "amount": 4,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "姜",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "猪肉",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "洋葱",
+          "amount": 50,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "食用油",
+          "amount": 30,
+          "unit": "ml",
+          "category": "ingredient"
+        },
+        {
+          "name": "生抽",
+          "amount": 10,
+          "unit": "ml",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 土豆切丝，泡水5分钟；猪肉切丝，青椒切丝，洋葱切丝，蒜切末，姜切片，干辣椒切段。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 土豆切丝，泡水5分钟；猪肉切丝，青椒切丝，洋葱切丝，蒜切末，姜切片，干辣椒切段。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 热锅，加入30ml食用油，加热至180℃。",
+        "# 警告: dish_酸辣土豆肉丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 放入蒜末、姜片、干辣椒段，爆香30s。",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "# 名称映射: 姜 -> 姜片",
+        "device.deliver_ingredient(\"姜片\")",
+        "# 名称映射: 干辣椒 -> 辣椒段",
+        "device.deliver_ingredient(\"辣椒段\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s2: 放入猪肉丝，翻炒60s。",
+        "device.deliver_ingredient(\"猪肉丝\")",
+        "# 警告: dish_酸辣土豆肉丝_ph2_ab0/s2: “猪肉”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s3: 放入青椒丝、洋葱丝，翻炒60s。",
+        "# 名称映射: 青椒丝 -> 青椒片",
+        "device.deliver_ingredient(\"青椒片\")",
+        "device.deliver_ingredient(\"洋葱\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s4: 放入土豆丝，翻炒30s。",
+        "device.deliver_ingredient(\"土豆丝\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s5: 加入盐、味精、白砂糖、白醋、生抽、水，翻炒均匀30s。",
+        "device.deliver_seasoning(\"盐\")",
+        "device.deliver_seasoning(\"味精\")",
+        "# 警告: dish_酸辣土豆肉丝_ph2_ab0/s5: “白砂糖”不在机械臂白名单，未生成投料调用",
+        "device.deliver_seasoning(\"醋\")",
+        "# 警告: dish_酸辣土豆肉丝_ph2_ab0/s5: “生抽”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s6: 继续翻炒至土豆丝熟透，约120s。",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=120000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 盛出装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_酸辣土豆肉丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆肉丝_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_酸辣土豆肉丝_ph2_ab0/s2: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆肉丝_ph2_ab0/s5: “白砂糖”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆肉丝_ph2_ab0/s5: “生抽”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_手撕包菜",
+      "name": "手撕包菜",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "包菜",
+          "amount": 500,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "陈醋",
+          "amount": 20,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "白糖",
+          "amount": 15,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "盐",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "生抽",
+          "amount": 10,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "油",
+          "amount": 10,
+          "unit": "ml",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜蓉",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "水淀粉",
+          "amount": 20,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "干辣椒",
+          "amount": 10,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 将包菜手撕成小片，洗净，沥干。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 将包菜手撕成小片，洗净，沥干。",
+        "# 步骤 s1: 将干辣椒切段，与陈醋、白糖、盐、生抽、水淀粉、蒜蓉混合成酱汁。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 将干辣椒切段，与陈醋、白糖、盐、生抽、水淀粉、蒜蓉混合成酱汁。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅加热至240℃，倒入10ml油。",
+        "device.deliver_seasoning(\"油\")",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 放入包菜，大火翻炒90s。",
+        "# 警告: dish_手撕包菜_ph2_ab0/s1: “包菜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=90000)",
+        "# 步骤 s2: 倒入酱汁，继续翻炒60s，出锅。",
+        "# 警告: dish_手撕包菜_ph2_ab0/s2: “酱汁”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0、s1），只能在每个抽象步骤内部处理 depends_on",
+        "dish_手撕包菜_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_手撕包菜_ph2_ab0/s1: “包菜”不在机械臂白名单，未生成投料调用",
+        "dish_手撕包菜_ph2_ab0/s2: “酱汁”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_干煸豆角",
+      "name": "干煸豆角",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "食用油",
+          "amount": 30,
+          "unit": "ml",
+          "category": "ingredient"
+        },
+        {
+          "name": "花椒",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "麻椒",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "干辣椒",
+          "amount": 10,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "四季豆",
+          "amount": 500,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜",
+          "amount": 15,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "葱",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "姜",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "猪肉馅",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "生抽",
+          "amount": 30,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "蚝油",
+          "amount": 15,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "盐",
+          "amount": 4,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "糖",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 清洗四季豆，折成段；葱切段，姜切片，蒜切片，干辣椒切段。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 清洗四季豆，折成段；葱切段，姜切片，蒜切片，干辣椒切段。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅中加入30ml食用油，加热至150℃。",
+        "# 警告: dish_干煸豆角_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 放入四季豆，保持160℃翻炒至表面微皱，约240s，盛出备用。",
+        "# 警告: dish_干煸豆角_ph2_ab0/s1: “四季豆”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=True)",
+        "device.sleep(duration_ms=240000)",
+        "device.plating()",
+        "# 步骤 s2: 锅中留底油，放入葱段、姜片、蒜片、干辣椒段、花椒、麻椒，煸炒出香约30s。",
+        "# 警告: dish_干煸豆角_ph2_ab0/s2: “葱”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 姜 -> 姜片",
+        "device.deliver_ingredient(\"姜片\")",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "# 名称映射: 干辣椒 -> 辣椒段",
+        "device.deliver_ingredient(\"辣椒段\")",
+        "# 警告: dish_干煸豆角_ph2_ab0/s2: “花椒”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_干煸豆角_ph2_ab0/s2: “麻椒”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s3: 加入猪肉馅，翻炒至变色约60s。",
+        "# 警告: dish_干煸豆角_ph2_ab0/s3: “猪肉馅”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s4: 加入煸好的四季豆，翻炒均匀约30s。",
+        "# 警告: dish_干煸豆角_ph2_ab0/s4: “煸好的四季豆”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_干煸豆角_ph2_ab0/s4: “四季豆”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s5: 加入盐、生抽、蚝油、糖，翻炒均匀，出锅。",
+        "device.deliver_seasoning(\"盐\")",
+        "# 警告: dish_干煸豆角_ph2_ab0/s5: “生抽”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_干煸豆角_ph2_ab0/s5: “蚝油”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 糖 -> 白沙糖",
+        "device.deliver_seasoning(\"白沙糖\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_干煸豆角_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_干煸豆角_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_干煸豆角_ph2_ab0/s1: “四季豆”不在机械臂白名单，未生成投料调用",
+        "dish_干煸豆角_ph2_ab0/s2: “葱”不在机械臂白名单，未生成投料调用",
+        "dish_干煸豆角_ph2_ab0/s2: “花椒”不在机械臂白名单，未生成投料调用",
+        "dish_干煸豆角_ph2_ab0/s2: “麻椒”不在机械臂白名单，未生成投料调用",
+        "dish_干煸豆角_ph2_ab0/s3: “猪肉馅”不在机械臂白名单，未生成投料调用",
+        "dish_干煸豆角_ph2_ab0/s4: “煸好的四季豆”不在机械臂白名单，未生成投料调用",
+        "dish_干煸豆角_ph2_ab0/s4: “四季豆”不在机械臂白名单，未生成投料调用",
+        "dish_干煸豆角_ph2_ab0/s5: “生抽”不在机械臂白名单，未生成投料调用",
+        "dish_干煸豆角_ph2_ab0/s5: “蚝油”不在机械臂白名单，未生成投料调用",
+        "dish_干煸豆角_ph2_ab0/s5: 未解析到翻炒时间，使用默认 60000ms"
+      ]
+    },
+    {
+      "dish_id": "dish_蒜蓉西兰花",
+      "name": "蒜蓉西兰花",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "西兰花",
+          "amount": 300,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜",
+          "amount": 40,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "小米辣",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "蚝油",
+          "amount": 15,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "糖",
+          "amount": 3,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "食用油",
+          "amount": 30,
+          "unit": "ml",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 西兰花剪小朵，泡盐水600s；烧开水至100℃，加盐和油，放入西兰花焯水60s，捞出沥干。",
+        "device.deliver_ingredient(\"西兰花\")",
+        "device.deliver_seasoning(\"盐\")",
+        "device.cooking(set_power=1200, is_rotate=False)",
+        "device.sleep(duration_ms=600000)",
+        "# 步骤 s1: 蒜切末，小米辣切圈。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 蒜切末，小米辣切圈。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅内加25ml食用油，加热至160℃，放入蒜末和小米辣爆香30s。",
+        "# 警告: dish_蒜蓉西兰花_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "# 警告: dish_蒜蓉西兰花_ph2_ab0/s0: “小米辣”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s1: 加入西兰花，180℃翻炒60s，加入蚝油和糖，继续翻炒30s。",
+        "device.deliver_ingredient(\"西兰花\")",
+        "# 警告: dish_蒜蓉西兰花_ph2_ab0/s1: “蚝油”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 糖 -> 白沙糖",
+        "device.deliver_seasoning(\"白沙糖\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0、s1），只能在每个抽象步骤内部处理 depends_on",
+        "dish_蒜蓉西兰花_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_蒜蓉西兰花_ph2_ab0/s0: “小米辣”不在机械臂白名单，未生成投料调用",
+        "dish_蒜蓉西兰花_ph2_ab0/s1: “蚝油”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_清炒油麦菜",
+      "name": "清炒油麦菜",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "油麦菜",
+          "amount": 400,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 蒜切末，油麦菜洗净。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 蒜切末，油麦菜洗净。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 热油至180℃，加入蒜末爆香10s。",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=10000)",
+        "# 步骤 s1: 加入油麦菜，大火翻炒120s。",
+        "# 警告: dish_清炒油麦菜_ph2_ab0/s1: “油麦菜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=120000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_清炒油麦菜_ph2_ab0/s1: “油麦菜”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_蒜蓉空心菜",
+      "name": "蒜蓉空心菜",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "空心菜",
+          "amount": 300,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜末",
+          "amount": 15,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "食用油",
+          "amount": 20,
+          "unit": "ml",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 空心菜洗净，切3cm段，蒜切末。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 空心菜洗净，切3cm段，蒜切末。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅加热，倒入20ml食用油，加热至180℃，加入一半蒜末（7g），爆香15s。",
+        "# 警告: dish_蒜蓉空心菜_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 蒜末 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=15000)",
+        "# 步骤 s1: 下空心菜，大火（200℃）翻炒30s至菜叶变软。",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s2: 加入盐和剩余蒜末（8g），快速翻炒10s。",
+        "device.deliver_seasoning(\"盐\")",
+        "# 名称映射: 蒜末 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=10000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 盛出装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_蒜蓉空心菜_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_清炒小菜",
+      "name": "清炒小菜",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "长豆角",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "胡萝卜",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "香菇",
+          "amount": 80,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "葱",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "姜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "料酒",
+          "amount": 10,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "食用油",
+          "amount": 15,
+          "unit": "ml",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 胡萝卜切条，香菇切片，长豆角切段，葱切片，姜切片。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 胡萝卜切条，香菇切片，长豆角切段，葱切片，姜切片。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅加热至180℃，倒入15ml食用油，加热至油温120℃。",
+        "# 警告: dish_清炒小菜_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 加入葱、姜，在180℃下翻炒30s。",
+        "# 警告: dish_清炒小菜_ph2_ab0/s1: “葱”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 姜 -> 姜片",
+        "device.deliver_ingredient(\"姜片\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s2: 加入胡萝卜条，在180℃下翻炒30s。",
+        "# 警告: dish_清炒小菜_ph2_ab0/s2: “胡萝卜条”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_清炒小菜_ph2_ab0/s2: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s3: 加入长豆角段，在180℃下翻炒60s。",
+        "# 警告: dish_清炒小菜_ph2_ab0/s3: “长豆角段”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_清炒小菜_ph2_ab0/s3: “长豆角”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s4: 加入香菇片，在180℃下翻炒60s。",
+        "# 警告: dish_清炒小菜_ph2_ab0/s4: “香菇片”不在机械臂白名单，未生成投料调用",
+        "device.deliver_ingredient(\"香菇\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s5: 加入料酒，在180℃下翻炒30s；加入盐，在180℃下翻炒30s即可出锅。",
+        "# 警告: dish_清炒小菜_ph2_ab0/s5: “料酒”不在机械臂白名单，未生成投料调用",
+        "device.deliver_seasoning(\"盐\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_清炒小菜_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_清炒小菜_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_清炒小菜_ph2_ab0/s1: “葱”不在机械臂白名单，未生成投料调用",
+        "dish_清炒小菜_ph2_ab0/s2: “胡萝卜条”不在机械臂白名单，未生成投料调用",
+        "dish_清炒小菜_ph2_ab0/s2: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "dish_清炒小菜_ph2_ab0/s3: “长豆角段”不在机械臂白名单，未生成投料调用",
+        "dish_清炒小菜_ph2_ab0/s3: “长豆角”不在机械臂白名单，未生成投料调用",
+        "dish_清炒小菜_ph2_ab0/s4: “香菇片”不在机械臂白名单，未生成投料调用",
+        "dish_清炒小菜_ph2_ab0/s5: “料酒”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_蒜蓉上海青",
+      "name": "蒜蓉上海青",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "上海青",
+          "amount": 200,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "大蒜",
+          "amount": 30,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒸鱼豉油",
+          "amount": 15,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "芝麻油",
+          "amount": 5,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "盐",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "植物油",
+          "amount": 15,
+          "unit": "ml",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 上海青根部切十字花刀；水烧开至100℃，加盐、植物油，放入上海青茎部焯45s，捞出摆盘。",
+        "# 警告: dish_蒜蓉上海青_ph1_ab0/s0: “上海青”不在机械臂白名单，未生成投料调用",
+        "device.deliver_seasoning(\"盐\")",
+        "# 警告: dish_蒜蓉上海青_ph1_ab0/s0: “植物油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1200, is_rotate=False)",
+        "device.sleep(duration_ms=45000)",
+        "device.plating()",
+        "# 步骤 s1: 大蒜切末。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 大蒜切末。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 调汁",
+        "# 步骤 s0: 锅中加10ml植物油，加热至160℃，放入蒜末翻炒30s；加入盐、水，烧开至沸腾，加入蒸鱼豉油、芝麻油，搅匀成酱汁。",
+        "# 警告: dish_蒜蓉上海青_ph2_ab0/s0: “植物油”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 蒜末 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "device.deliver_seasoning(\"盐\")",
+        "# 警告: dish_蒜蓉上海青_ph2_ab0/s0: “蒸鱼豉油”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_蒜蓉上海青_ph2_ab0/s0: “芝麻油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 将酱汁淋在上海青上。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_蒜蓉上海青_ph1_ab0/s0: “上海青”不在机械臂白名单，未生成投料调用",
+        "dish_蒜蓉上海青_ph1_ab0/s0: “植物油”不在机械臂白名单，未生成投料调用",
+        "dish_蒜蓉上海青_ph2_ab0/s0: “植物油”不在机械臂白名单，未生成投料调用",
+        "dish_蒜蓉上海青_ph2_ab0/s0: “蒸鱼豉油”不在机械臂白名单，未生成投料调用",
+        "dish_蒜蓉上海青_ph2_ab0/s0: “芝麻油”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_鱼香茄子",
+      "name": "鱼香茄子",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "茄子",
+          "amount": 500,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "葱",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "姜",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "猪肉末",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "郫县豆瓣酱",
+          "amount": 30,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "白糖",
+          "amount": 20,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "醋",
+          "amount": 30,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "生抽",
+          "amount": 15,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "食用油",
+          "amount": 200,
+          "unit": "ml",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 茄子洗净，切成长条；葱切葱花（部分留作爆香，部分最后撒），姜切末，蒜切末。",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 调鱼香汁：将生抽、醋、白糖、盐混合均匀。",
+        "# 忽略（未识别动作）: 调鱼香汁：将生抽、醋、白糖、盐混合均匀。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅中倒入200ml食用油，加热至180℃，放入茄条炸至变软约120s，捞出沥油300s。",
+        "# 警告: dish_鱼香茄子_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_鱼香茄子_ph2_ab0/s0: “茄条”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=120000)",
+        "# 步骤 s1: 倒出大部分油，留15ml底油，加热至150℃，加入葱末、姜末、蒜末和郫县豆瓣酱，炒30s。",
+        "# 警告: dish_鱼香茄子_ph2_ab0/s1: “葱”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 姜 -> 姜片",
+        "device.deliver_ingredient(\"姜片\")",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "# 警告: dish_鱼香茄子_ph2_ab0/s1: “郫县豆瓣酱”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s2: 加入沥干的茄条和猪肉末，大火翻炒至200℃，约120s。",
+        "# 警告: dish_鱼香茄子_ph2_ab0/s2: “猪肉末”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=120000)",
+        "# 步骤 s3: 倒入鱼香汁，撒上剩余葱花，快速翻炒30s。",
+        "# 警告: dish_鱼香茄子_ph2_ab0/s3: “鱼香汁”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_鱼香茄子_ph2_ab0/s3: “葱”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0、s1），只能在每个抽象步骤内部处理 depends_on",
+        "dish_鱼香茄子_ph1_ab0/s0: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_鱼香茄子_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_鱼香茄子_ph2_ab0/s0: “茄条”不在机械臂白名单，未生成投料调用",
+        "dish_鱼香茄子_ph2_ab0/s1: “葱”不在机械臂白名单，未生成投料调用",
+        "dish_鱼香茄子_ph2_ab0/s1: “郫县豆瓣酱”不在机械臂白名单，未生成投料调用",
+        "dish_鱼香茄子_ph2_ab0/s2: “猪肉末”不在机械臂白名单，未生成投料调用",
+        "dish_鱼香茄子_ph2_ab0/s3: “鱼香汁”不在机械臂白名单，未生成投料调用",
+        "dish_鱼香茄子_ph2_ab0/s3: “葱”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_酱爆茄子",
+      "name": "酱爆茄子",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "长茄子",
+          "amount": 300,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "黄豆酱",
+          "amount": 15,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "大葱",
+          "amount": 50,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "食用油",
+          "amount": 500,
+          "unit": "ml",
+          "category": "ingredient"
+        },
+        {
+          "name": "食用油",
+          "amount": 15,
+          "unit": "ml",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 茄子切滚刀块，加盐拌匀，静置600s，沥出黑水；用厨房纸巾擦干水分。",
+        "device.sleep(duration_ms=600000)",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 油温180℃，放入茄子炸90s，捞出沥油。",
+        "# 警告: dish_酱爆茄子_ph2_ab0/s0: “腌好的茄块”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=90000)",
+        "# 步骤 s1: 平底锅加15ml油，油温120℃，放入葱丝煸炒30s，加入黄豆酱翻炒10s，倒入炸好的茄子，大火翻炒30s后出锅。",
+        "# 警告: dish_酱爆茄子_ph2_ab0/s1: “黄豆酱”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1200, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_酱爆茄子_ph2_ab0/s0: “腌好的茄块”不在机械臂白名单，未生成投料调用",
+        "dish_酱爆茄子_ph2_ab0/s1: “黄豆酱”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_地三鲜",
+      "name": "地三鲜",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "土豆",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "茄子",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "青椒",
+          "amount": 80,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "水淀粉",
+          "amount": 50,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "盐",
+          "amount": 3,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "鸡精",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 茄子切滚刀块，青椒切块，土豆切厚片。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 茄子切滚刀块，青椒切块，土豆切厚片。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅中加热15ml油至180℃，放入茄子、土豆、青椒煎120s，捞出备用。",
+        "# 警告: dish_地三鲜_ph2_ab0/s0: “茄子”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 土豆 -> 土豆丝",
+        "device.deliver_ingredient(\"土豆丝\")",
+        "# 名称映射: 青椒 -> 青椒片",
+        "device.deliver_ingredient(\"青椒片\")",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=120000)",
+        "# 步骤 s1: 锅中留10ml底油至200℃，倒入煎好的蔬菜快速翻炒30s。",
+        "# 警告: dish_地三鲜_ph2_ab0/s1: “煎好的蔬菜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s2: 加入30ml水，焖60s。",
+        "# 警告: dish_地三鲜_ph2_ab0/s2: “水”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s3: 加入盐、鸡精，翻炒均匀。",
+        "device.deliver_seasoning(\"盐\")",
+        "device.deliver_seasoning(\"鸡精\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s4: 倒入水淀粉，翻炒至汤汁浓稠，出锅。",
+        "# 警告: dish_地三鲜_ph2_ab0/s4: “水淀粉”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_地三鲜_ph2_ab0/s0: “茄子”不在机械臂白名单，未生成投料调用",
+        "dish_地三鲜_ph2_ab0/s1: “煎好的蔬菜”不在机械臂白名单，未生成投料调用",
+        "dish_地三鲜_ph2_ab0/s2: “水”不在机械臂白名单，未生成投料调用",
+        "dish_地三鲜_ph2_ab0/s3: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_地三鲜_ph2_ab0/s4: “水淀粉”不在机械臂白名单，未生成投料调用",
+        "dish_地三鲜_ph2_ab0/s4: 未解析到翻炒时间，使用默认 60000ms"
+      ]
+    },
+    {
+      "dish_id": "dish_青椒炒土豆片",
+      "name": "青椒炒土豆片",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "青椒",
+          "amount": 200,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "土豆",
+          "amount": 400,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "食用油",
+          "amount": 20,
+          "unit": "ml",
+          "category": "ingredient"
+        },
+        {
+          "name": "胡椒粉",
+          "amount": 1,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "五香粉",
+          "amount": 1,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "生抽",
+          "amount": 15,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "蒜末",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "姜末",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "葱花",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "鸡精",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "盐",
+          "amount": 3,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 青椒洗净撕成片；土豆洗净去皮切成片。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 青椒洗净撕成片；土豆洗净去皮切成片。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 加热炒锅中的食用油至180℃。",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 加入蒜末、姜末，爆香10s。",
+        "# 名称映射: 蒜末 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "# 名称映射: 姜末 -> 姜片",
+        "device.deliver_ingredient(\"姜片\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=10000)",
+        "# 步骤 s2: 加入土豆片，调至160℃，翻炒120s。",
+        "# 警告: dish_青椒炒土豆片_ph2_ab0/s2: “土豆片”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 土豆 -> 土豆丝",
+        "device.deliver_ingredient(\"土豆丝\")",
+        "device.cooking(set_power=1500, is_rotate=True)",
+        "device.sleep(duration_ms=120000)",
+        "# 步骤 s3: 加入五香粉、胡椒粉、生抽，炒匀30s。",
+        "# 警告: dish_青椒炒土豆片_ph2_ab0/s3: “五香粉”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_青椒炒土豆片_ph2_ab0/s3: “胡椒粉”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_青椒炒土豆片_ph2_ab0/s3: “生抽”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s4: 加入青椒片，调至160℃，翻炒90s；加入盐、葱花、鸡精，炒匀30s。",
+        "device.deliver_ingredient(\"青椒片\")",
+        "device.deliver_seasoning(\"盐\")",
+        "# 警告: dish_青椒炒土豆片_ph2_ab0/s4: “葱花”不在机械臂白名单，未生成投料调用",
+        "device.deliver_seasoning(\"鸡精\")",
+        "device.cooking(set_power=1500, is_rotate=True)",
+        "device.sleep(duration_ms=90000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 盛出装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_青椒炒土豆片_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_青椒炒土豆片_ph2_ab0/s2: “土豆片”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒土豆片_ph2_ab0/s3: “五香粉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒土豆片_ph2_ab0/s3: “胡椒粉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒土豆片_ph2_ab0/s3: “生抽”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒土豆片_ph2_ab0/s4: “葱花”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_西红柿炒土豆片",
+      "name": "西红柿炒土豆片",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "小土豆",
+          "amount": 240,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "西红柿",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "酱油",
+          "amount": 15,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "葱",
+          "amount": 10,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 3,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "番茄酱",
+          "amount": 30,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "食用油",
+          "amount": 15,
+          "unit": "ml",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 土豆削皮洗净切片；西红柿切块，葱切葱花。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 土豆削皮洗净切片；西红柿切块，葱切葱花。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅烧至180℃，加入15ml食用油；放入葱花，翻炒15s。",
+        "# 警告: dish_西红柿炒土豆片_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_西红柿炒土豆片_ph2_ab0/s0: “葱”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=15000)",
+        "# 步骤 s1: 放入土豆片，翻炒60s。",
+        "# 警告: dish_西红柿炒土豆片_ph2_ab0/s1: “土豆片”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s2: 放入西红柿，翻炒60s。",
+        "# 名称映射: 西红柿 -> 西红柿块",
+        "device.deliver_ingredient(\"西红柿块\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s3: 放入酱油、盐，翻炒均匀；放入番茄酱，炒60s；再翻炒60s，出锅。",
+        "device.deliver_seasoning(\"酱油\")",
+        "device.deliver_seasoning(\"盐\")",
+        "# 警告: dish_西红柿炒土豆片_ph2_ab0/s3: “番茄酱”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_西红柿炒土豆片_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_西红柿炒土豆片_ph2_ab0/s0: “葱”不在机械臂白名单，未生成投料调用",
+        "dish_西红柿炒土豆片_ph2_ab0/s1: “土豆片”不在机械臂白名单，未生成投料调用",
+        "dish_西红柿炒土豆片_ph2_ab0/s3: “番茄酱”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_清炒山药",
+      "name": "清炒山药",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "铁棍山药",
+          "amount": 300,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "黄瓜",
+          "amount": 200,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "胡萝卜",
+          "amount": 150,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "干木耳",
+          "amount": 15,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "鸡精",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "盐",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 山药去皮洗净切片，放入白醋水浸泡120s；胡萝卜去皮切菱形块，黄瓜去心切菱形块；干木耳泡发600s。",
+        "# 警告: dish_清炒山药_ph1_ab0/s0: “山药”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_清炒山药_ph1_ab0/s0: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 黄瓜 -> 黄瓜块",
+        "device.deliver_ingredient(\"黄瓜块\")",
+        "# 警告: dish_清炒山药_ph1_ab0/s0: “干木耳”不在机械臂白名单，未生成投料调用",
+        "# 步骤 s1: 黄瓜在100℃沸水焯水30s，捞出过凉；山药焯水60s，捞出过凉；木耳焯水30s，捞出过凉。",
+        "# 忽略（未识别动作）: 黄瓜在100℃沸水焯水30s，捞出过凉；山药焯水60s，捞出过凉；木耳焯水30s，捞出过凉。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅中倒15ml油，180℃煸炒胡萝卜60s。",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s1: 加入山药、黄瓜、木耳，加盐和鸡精，翻炒30s，出锅。",
+        "# 名称映射: 黄瓜 -> 黄瓜块",
+        "device.deliver_ingredient(\"黄瓜块\")",
+        "device.deliver_seasoning(\"盐\")",
+        "device.deliver_seasoning(\"鸡精\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0、s1），只能在每个抽象步骤内部处理 depends_on",
+        "dish_清炒山药_ph1_ab0/s0: “山药”不在机械臂白名单，未生成投料调用",
+        "dish_清炒山药_ph1_ab0/s0: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "dish_清炒山药_ph1_ab0/s0: “干木耳”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_黑木耳炒山药",
+      "name": "黑木耳炒山药",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "山药",
+          "amount": 200,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "泡发的木耳",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "青椒",
+          "amount": 50,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "胡萝卜",
+          "amount": 100,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 3,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "蒜",
+          "amount": 5,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "食用油",
+          "amount": 15,
+          "unit": "ml",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 胡萝卜切片，青椒切片；山药去皮切薄片，放入水中浸泡300s。",
+        "# 警告: dish_黑木耳炒山药_ph1_ab0/s0: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 青椒 -> 青椒片",
+        "device.deliver_ingredient(\"青椒片\")",
+        "# 警告: dish_黑木耳炒山药_ph1_ab0/s0: “山药”不在机械臂白名单，未生成投料调用",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 热锅，加入15ml食用油，加热至180℃；放入蒜片爆香30s。",
+        "# 警告: dish_黑木耳炒山药_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s1: 放入胡萝卜，翻炒120s。",
+        "# 警告: dish_黑木耳炒山药_ph2_ab0/s1: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=120000)",
+        "# 步骤 s2: 放入黑木耳、青椒、山药，翻炒180s。",
+        "# 名称映射: 青椒 -> 青椒片",
+        "device.deliver_ingredient(\"青椒片\")",
+        "# 警告: dish_黑木耳炒山药_ph2_ab0/s2: “山药”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=180000)",
+        "# 步骤 s3: 加入盐，翻炒30s。",
+        "device.deliver_seasoning(\"盐\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_黑木耳炒山药_ph1_ab0/s0: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "dish_黑木耳炒山药_ph1_ab0/s0: “山药”不在机械臂白名单，未生成投料调用",
+        "dish_黑木耳炒山药_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_黑木耳炒山药_ph2_ab0/s1: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "dish_黑木耳炒山药_ph2_ab0/s2: “山药”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_清炒西兰花",
+      "name": "清炒西兰花",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "西兰花",
+          "amount": 200,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "胡萝卜",
+          "amount": 50,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "木耳",
+          "amount": 80,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "鸡蛋",
+          "amount": 50,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "生抽",
+          "amount": 37.5,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "蚝油",
+          "amount": 30,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "黑胡椒",
+          "amount": 1,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "大蒜",
+          "amount": 15,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "马铃薯淀粉",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "食用油",
+          "amount": 30,
+          "unit": "ml",
+          "category": "ingredient"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 西兰花洗净，沸水焯水60s后捞出；大蒜拍碎，胡萝卜切片，木耳洗净；鸡蛋打散。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 西兰花洗净，沸水焯水60s后捞出；大蒜拍碎，胡萝卜切片，木耳洗净；鸡蛋打散。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅中加15ml食用油，烧至160℃，倒入蛋液，炒熟后盛出。",
+        "# 警告: dish_清炒西兰花_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "device.plating()",
+        "# 步骤 s1: 锅中加15ml食用油，烧至180℃，放入胡萝卜，大火炒60s。",
+        "# 警告: dish_清炒西兰花_ph2_ab0/s1: “食用油”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_清炒西兰花_ph2_ab0/s1: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "# 步骤 s2: 加入木耳，大火炒30s；加入西兰花，大火炒30s。",
+        "# 警告: dish_清炒西兰花_ph2_ab0/s2: “木耳”不在机械臂白名单，未生成投料调用",
+        "device.deliver_ingredient(\"西兰花\")",
+        "# 步骤 s3: 转小火，加入生抽、蚝油，转大火炒20s；加入黑胡椒。",
+        "# 警告: dish_清炒西兰花_ph2_ab0/s3: “生抽”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_清炒西兰花_ph2_ab0/s3: “蚝油”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_清炒西兰花_ph2_ab0/s3: “黑胡椒”不在机械臂白名单，未生成投料调用",
+        "# 步骤 s4: 加入炒好的鸡蛋和大蒜，翻炒10s；将淀粉与10ml水调匀倒入，大火翻炒15s后出锅。",
+        "# 警告: dish_清炒西兰花_ph2_ab0/s4: “炒好的鸡蛋”不在机械臂白名单，未生成投料调用",
+        "device.deliver_ingredient(\"鸡蛋\")",
+        "# 警告: dish_清炒西兰花_ph2_ab0/s4: “大蒜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=10000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_清炒西兰花_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_清炒西兰花_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_清炒西兰花_ph2_ab0/s1: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_清炒西兰花_ph2_ab0/s1: “胡萝卜”不在机械臂白名单，未生成投料调用",
+        "dish_清炒西兰花_ph2_ab0/s2: “木耳”不在机械臂白名单，未生成投料调用",
+        "dish_清炒西兰花_ph2_ab0/s3: “生抽”不在机械臂白名单，未生成投料调用",
+        "dish_清炒西兰花_ph2_ab0/s3: “蚝油”不在机械臂白名单，未生成投料调用",
+        "dish_清炒西兰花_ph2_ab0/s3: “黑胡椒”不在机械臂白名单，未生成投料调用",
+        "dish_清炒西兰花_ph2_ab0/s4: “炒好的鸡蛋”不在机械臂白名单，未生成投料调用",
+        "dish_清炒西兰花_ph2_ab0/s4: “大蒜”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_蚝油包生菜",
+      "name": "蚝油包生菜",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "包生菜",
+          "amount": 400,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒜",
+          "amount": 15,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "蚝油",
+          "amount": 15,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "生抽",
+          "amount": 15,
+          "unit": "ml",
+          "category": "seasoning"
+        },
+        {
+          "name": "鸡精",
+          "amount": 2,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "白糖",
+          "amount": 5,
+          "unit": "g",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 洗净包生菜，撕成片；蒜切末；碗中加蚝油、生抽、鸡精、白糖和水搅匀成料汁。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 洗净包生菜，撕成片；蒜切末；碗中加蚝油、生抽、鸡精、白糖和水搅匀成料汁。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 炒制与调味",
+        "# 步骤 s0: 锅中倒15ml油，加热至180℃，放入蒜末爆香30s，加入包生菜，大火翻炒2min。",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "# 警告: dish_蚝油包生菜_ph2_ab0/s0: “包生菜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 步骤 s1: 生菜炒至体积缩小，倒入料汁，翻炒30s，出锅。",
+        "# 警告: dish_蚝油包生菜_ph2_ab0/s1: “料汁”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 装盘。",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_蚝油包生菜_ph2_ab0/s0: “包生菜”不在机械臂白名单，未生成投料调用",
+        "dish_蚝油包生菜_ph2_ab0/s1: “料汁”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    {
+      "dish_id": "dish_白灼生菜",
+      "name": "白灼生菜",
+      "device_type": "robot",
+      "ingredients": [
+        {
+          "name": "生菜",
+          "amount": 250,
+          "unit": "g",
+          "category": "ingredient"
+        },
+        {
+          "name": "盐",
+          "amount": 2.5,
+          "unit": "g",
+          "category": "seasoning"
+        },
+        {
+          "name": "色拉油",
+          "amount": 5,
+          "unit": "ml",
+          "category": "ingredient"
+        },
+        {
+          "name": "蒸鱼豉油",
+          "amount": 15,
+          "unit": "ml",
+          "category": "seasoning"
+        }
+      ],
+      "calls": [
+        "# ---- 阶段: 备菜 ----",
+        "# 抽象步骤: 食材预处理",
+        "# 步骤 s0: 生菜清洗干净。",
+        "# 忽略（预处理步骤，机械臂不涉及）: 生菜清洗干净。",
+        "# ---- 阶段: 烹调 ----",
+        "# 抽象步骤: 汆烫",
+        "# 步骤 s0: 锅中加水500ml，大火加热至沸腾（100℃），加入盐和色拉油；放入生菜，汆烫15s至变软，捞出生菜沥干，摆盘。",
+        "device.deliver_seasoning(\"盐\")",
+        "# 警告: dish_白灼生菜_ph2_ab0/s0: “色拉油”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_白灼生菜_ph2_ab0/s0: “生菜”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1200, is_rotate=False)",
+        "device.sleep(duration_ms=15000)",
+        "device.plating()",
+        "# ---- 阶段: 美化 ----",
+        "# 抽象步骤: 装盘",
+        "# 步骤 s0: 淋上蒸鱼豉油。",
+        "device.cooking(set_power=1500, is_rotate=False)",
+        "device.sleep(duration_ms=60000)",
+        "device.plating()"
+      ],
+      "warnings": [
+        "step_id 在不同抽象步骤中重复（s0），只能在每个抽象步骤内部处理 depends_on",
+        "dish_白灼生菜_ph2_ab0/s0: “色拉油”不在机械臂白名单，未生成投料调用",
+        "dish_白灼生菜_ph2_ab0/s0: “生菜”不在机械臂白名单，未生成投料调用",
+        "dish_白灼生菜_ph3_ab0/s0: 未解析到加热时间，使用默认 60000ms"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+﻿# ---- 阶段: 备菜 ----
+# 抽象步骤: 食材切配
+# 步骤 s0: 土豆切丝，泡水5分钟。
+# 忽略（预处理步骤，机械臂不涉及）: 土豆切丝，泡水5分钟。
+# 步骤 s1: 猪肉切丝，青椒切丝，洋葱切丝，蒜切末，姜切片，干辣椒切段。
+# 忽略（预处理步骤，机械臂不涉及）: 猪肉切丝，青椒切丝，洋葱切丝，蒜切末，姜切片，干辣椒切段。
+# ---- 阶段: 烹调 ----
+# 抽象步骤: 热油爆香
+# 步骤 s0: 热锅，加入30ml食用油，加热至180℃。
+# 警告: dish_酸辣土豆肉丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用
+device.cooking(set_power=1800, is_rotate=False)
+device.sleep(duration_ms=60000)
+# 步骤 s1: 放入蒜末、姜片、干辣椒段，大火爆香30秒。
+# 名称映射: 蒜 -> 蒜瓣
+device.deliver_ingredient("蒜瓣")
+# 名称映射: 姜 -> 姜片
+device.deliver_ingredient("姜片")
+# 名称映射: 干辣椒 -> 辣椒段
+device.deliver_ingredient("辣椒段")
+device.cooking(set_power=1800, is_rotate=True)
+device.sleep(duration_ms=30000)
+# 抽象步骤: 炒制食材
+# 步骤 s0: 放入猪肉丝，翻炒60s。
+device.deliver_ingredient("猪肉丝")
+# 警告: dish_酸辣土豆肉丝_ph2_ab1/s0: “猪肉”不在机械臂白名单，未生成投料调用
+device.cooking(set_power=1800, is_rotate=True)
+device.sleep(duration_ms=60000)
+# 步骤 s1: 放入青椒丝、洋葱丝，翻炒60s。
+# 名称映射: 青椒 -> 青椒片
+device.deliver_ingredient("青椒片")
+device.deliver_ingredient("洋葱")
+device.cooking(set_power=1800, is_rotate=True)
+device.sleep(duration_ms=60000)
+# 步骤 s2: 放入土豆丝，大火翻炒至土豆丝边缘微微透明，约30秒。
+device.deliver_ingredient("土豆丝")
+device.cooking(set_power=1800, is_rotate=True)
+device.sleep(duration_ms=30000)
+# 抽象步骤: 调味收汁
+# 步骤 s0: 加入盐5g、味精5g、白砂糖30g、白醋30ml、生抽10ml、水30ml，以中高火（约180℃）翻炒均匀，确保调味料完全融合，持续30秒。
+device.deliver_seasoning("盐")
+device.deliver_seasoning("味精")
+# 警告: dish_酸辣土豆肉丝_ph2_ab2/s0: “白砂糖”不在机械臂白名单，未生成投料调用
+device.deliver_seasoning("醋")
+# 警告: dish_酸辣土豆肉丝_ph2_ab2/s0: “生抽”不在机械臂白名单，未生成投料调用
+device.cooking(set_power=1800, is_rotate=True)
+device.sleep(duration_ms=30000)
+# 步骤 s1: 继续翻炒至土豆丝熟透，约120s。
+device.cooking(set_power=1800, is_rotate=True)
+device.sleep(duration_ms=120000)
+# ---- 阶段: 美化 ----
+# 抽象步骤: 装盘出锅
+# 步骤 s0: 盛出装盘。
+device.plating()
+
+# ---- 人工核对警告 ----
+# - step_id 在不同抽象步骤中重复（s0、s1），只能在每个抽象步骤内部处理 depends_on
+# - dish_酸辣土豆肉丝_ph2_ab0/s0: “食用油”不在机械臂白名单，未生成投料调用
+# - dish_酸辣土豆肉丝_ph2_ab0/s0: 未解析到加热时间，使用默认 60000ms
+# - dish_酸辣土豆肉丝_ph2_ab1/s0: “猪肉”不在机械臂白名单，未生成投料调用
+# - dish_酸辣土豆肉丝_ph2_ab2/s0: “白砂糖”不在机械臂白名单，未生成投料调用
+# - dish_酸辣土豆肉丝_ph2_ab2/s0: “生抽”不在机械臂白名单，未生成投料调用
+# - dish_酸辣土豆肉丝_ph3_ab0/s0: depends_on 自引用，已忽略

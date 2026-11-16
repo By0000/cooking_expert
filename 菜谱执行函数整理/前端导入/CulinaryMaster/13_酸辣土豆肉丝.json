@@ -1,0 +1,96 @@
+{
+  "name": "酸辣土豆肉丝",
+  "category": "川菜",
+  "ingredients": [
+    {
+      "name": "青椒",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "醋",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "味精",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白砂糖",
+      "amount": 30,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "土豆",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干辣椒",
+      "amount": 4,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "姜",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪肉",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "洋葱",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 30,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "生抽",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "土豆切丝，泡水5分钟；猪肉切丝，青椒切丝，洋葱切丝，蒜切末，姜切片，干辣椒切段。",
+    "热锅，加入30ml食用油，加热至180℃。",
+    "放入蒜末、姜片、干辣椒段，爆香30s。",
+    "放入猪肉丝，翻炒60s。",
+    "放入青椒丝、洋葱丝，翻炒60s。",
+    "放入土豆丝，翻炒30s。",
+    "加入盐、味精、白砂糖、白醋、生抽、水，翻炒均匀30s。",
+    "继续翻炒至土豆丝熟透，约120s。",
+    "盛出装盘。"
+  ],
+  "dishId": "dish_酸辣土豆肉丝"
+}

@@ -1,0 +1,69 @@
+{
+  "name": "手撕包菜",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "包菜",
+      "amount": 500,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "陈醋",
+      "amount": 20,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "白糖",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "生抽",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "油",
+      "amount": 10,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜蓉",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "水淀粉",
+      "amount": 20,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "干辣椒",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "将包菜手撕成小片，洗净，沥干。",
+    "将干辣椒切段，与陈醋、白糖、盐、生抽、水淀粉、蒜蓉混合成酱汁。",
+    "锅加热至240℃，倒入10ml油。",
+    "放入包菜，大火翻炒90s。",
+    "倒入酱汁，继续翻炒60s，出锅。",
+    "装盘。"
+  ],
+  "dishId": "dish_手撕包菜"
+}

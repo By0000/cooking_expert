@@ -1,0 +1,38 @@
+{
+  "name": "蒜蓉空心菜",
+  "category": "家常菜",
+  "ingredients": [
+    {
+      "name": "空心菜",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜末",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 20,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "steps": [
+    "空心菜洗净，切3cm段，蒜切末。",
+    "锅加热，倒入20ml食用油，加热至180℃，加入一半蒜末（7g），爆香15s。",
+    "下空心菜，大火（200℃）翻炒30s至菜叶变软。",
+    "加入盐和剩余蒜末（8g），快速翻炒10s。",
+    "盛出装盘。"
+  ],
+  "dishId": "dish_蒜蓉空心菜"
+}

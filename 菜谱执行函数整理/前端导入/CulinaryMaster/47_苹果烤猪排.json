@@ -1,0 +1,68 @@
+{
+  "name": "苹果烤猪排",
+  "category": "家庭厨房",
+  "ingredients": [
+    {
+      "name": "红薯",
+      "amount": 120,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "苹果",
+      "amount": 240,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪排",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜瓣",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "柠檬",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "植物油",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "烧烤酱",
+      "amount": 50,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "黑胡椒碎",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "红糖",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "猪排放碗加烧烤酱、黑胡椒碎、拍碎蒜瓣拌匀腌2小时以上；红薯苹果去皮切滚刀小块。",
+    "蒸烤箱启动【苹果烤猪排】菜单，烘烤模式200℃开始预热。",
+    "烤盘垫烘焙纸，先放炒好的红薯块苹果块，铺腌好猪排（蒜瓣同放），放3片柠檬；预热结束后放腔体中层，关炉门，烘烤模式200℃烤40分钟至表面轻微上色。",
+    "（外部炒锅工序，超出腔体）油锅加热倒植物油，放红薯块炒至微软，加苹果块炒软，加红糖翻炒均匀熄火盛起备用。",
+    "烹饪结束后取出装盘即可食用。"
+  ],
+  "dishId": "dish_苹果烤猪排"
+}

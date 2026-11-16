@@ -1,0 +1,78 @@
+- generic [ref=e2]:
+  - complementary [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: 烹
+      - generic [ref=e6]:
+        - heading "烹饪超图" [level=1] [ref=e7]
+        - paragraph [ref=e8]: 菜谱构建智能体
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - text: 图数据库
+        - generic [ref=e11]: 未检查
+      - generic [ref=e13]: 图数据库状态由 AI 工具或刷新动作更新。
+    - generic [ref=e14]:
+      - text: 菜品列表
+      - generic [ref=e15]: "0"
+    - generic [ref=e17]: 图谱列表会在数据库切换或刷新后加载。
+  - main [ref=e18]:
+    - generic [ref=e19]:
+      - generic [ref=e22]: 已连接
+      - generic [ref=e23]:
+        - heading "智能体对话" [level=2] [ref=e24]
+        - paragraph [ref=e25]: 工具执行和正文会分开显示，数据库切换由 AI 在对话中发起。
+      - generic [ref=e26]:
+        - button "清空" [ref=e27] [cursor=pointer]
+        - button "面板" [ref=e28] [cursor=pointer]
+    - generic [ref=e30]:
+      - heading "直接告诉智能体你要做什么" [level=3] [ref=e31]
+      - paragraph [ref=e32]: 例如：把图数据库切换到我的云端 Neo4j；或者读取某个菜谱并构建四层超图。需要连接信息时，智能体会在这里推送交互式表单。
+    - generic [ref=e34]:
+      - textbox "输入任务，例如：把图数据库切换到云端 Neo4j" [ref=e35]
+      - button "发送" [ref=e36] [cursor=pointer]
+  - complementary [ref=e37]:
+    - generic [ref=e38]:
+      - heading "工作面板" [level=2] [ref=e39]
+      - paragraph [ref=e40]: 文件、查询和当前菜品详情
+    - generic [ref=e41]:
+      - generic [ref=e42]: 上传菜谱
+      - generic [ref=e43]: 点击或拖拽 JSON / MD / TXT 文件
+    - generic [ref=e44]:
+      - generic [ref=e45]:
+        - text: 工作区文件
+        - generic [ref=e46]: "10"
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - generic "0_青椒炒肉丝_cooking.json" [ref=e49]
+          - button "构建" [ref=e50] [cursor=pointer]
+        - generic [ref=e51]:
+          - generic "100_清炒时蔬_cooking.json" [ref=e52]
+          - button "构建" [ref=e53] [cursor=pointer]
+        - generic [ref=e54]:
+          - generic "101_醋溜图土豆丝_cooking.json" [ref=e55]
+          - button "构建" [ref=e56] [cursor=pointer]
+        - generic [ref=e57]:
+          - generic "102_酸辣土豆肉丝_cooking.json" [ref=e58]
+          - button "构建" [ref=e59] [cursor=pointer]
+        - generic [ref=e60]:
+          - generic "103_手撕包菜_cooking.json" [ref=e61]
+          - button "构建" [ref=e62] [cursor=pointer]
+        - generic [ref=e63]:
+          - generic "104_干煸豆角_cooking.json" [ref=e64]
+          - button "构建" [ref=e65] [cursor=pointer]
+        - generic [ref=e66]:
+          - generic "105_蒜蓉西兰花_cooking.json" [ref=e67]
+          - button "构建" [ref=e68] [cursor=pointer]
+        - generic [ref=e69]:
+          - generic "106_清炒油麦菜_cooking.json" [ref=e70]
+          - button "构建" [ref=e71] [cursor=pointer]
+        - generic [ref=e72]:
+          - generic "107_蒜蓉空心菜_cooking.json" [ref=e73]
+          - button "构建" [ref=e74] [cursor=pointer]
+        - generic [ref=e75]:
+          - generic "108_清炒小菜_cooking.json" [ref=e76]
+          - button "构建" [ref=e77] [cursor=pointer]
+    - generic [ref=e78]:
+      - generic [ref=e79]: Cypher 查询
+      - textbox "MATCH (d) RETURN d LIMIT 10" [ref=e80]
+      - button "执行查询" [ref=e81] [cursor=pointer]
+    - generic [ref=e83]: 选择左侧菜品后查看标签、阶段和步骤链。

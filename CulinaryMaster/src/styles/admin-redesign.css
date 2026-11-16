@@ -1,0 +1,102 @@
+/* 管理端统一风格 · 首页设计语言（蓝色调）
+   作用域：.admin-area-page（仅管理端壳层根节点带此 class 时生效，不污染用户端/首页）
+   主色 #2563eb，与 unified.css 的蓝/海军蓝主题同源但更统一、更“首页化” */
+
+.admin-area-page {
+  --ad-bg: #f5f8fc;
+  --ad-primary: #2563eb;
+  --ad-primary-dark: #1d4ed8;
+  --ad-ink: #1e2a3a;
+  --ad-muted: #64748b;
+  --ad-border: #e2e8f0;
+  --ad-surface: #ffffff;
+  --ad-tint: #e9f1fd;
+  --ad-radius: 18px;
+  --ad-shadow: 0 14px 38px rgba(30, 57, 85, .08);
+  background: var(--ad-bg);
+  color: var(--ad-ink);
+  font-family: system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+/* Shell surfaces and navigation: preserve layout dimensions and positioning. */
+.admin-area-page .topbar { border-bottom: 1px solid var(--ad-border); background: rgba(255, 255, 255, .72); backdrop-filter: blur(12px); box-shadow: none; }
+.admin-area-page .brand-mark { background: var(--ad-primary); }
+.admin-area-page .brand-name { color: var(--ad-ink); }
+.admin-area-page .brand-sub { color: var(--ad-muted); font-size: 11px; }
+.admin-area-page .header-context { color: var(--ad-muted); }
+.admin-area-page .user-pill { background: var(--ad-tint); color: var(--ad-primary); border-radius: 20px; }
+.admin-area-page .avatar { background: var(--ad-primary); }
+.admin-area-page .sidebar { background: linear-gradient(180deg, #ffffff 0%, #f4f8fd 100%); border-right: 1px solid var(--ad-border); }
+.admin-area-page .back-to-home-btn { border: 1px solid var(--ad-border); border-radius: 10px; color: var(--ad-muted); transition: background .2s, color .2s; }
+.admin-area-page .back-to-home-btn:hover { background: var(--ad-tint); color: var(--ad-primary); }
+.admin-area-page .side-caption { color: var(--ad-muted); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
+.admin-area-page .nav-item { border-radius: 11px; color: var(--ad-ink); font-weight: 600; transition: background .2s, color .2s, box-shadow .2s; }
+.admin-area-page .nav-item:hover { background: #eef3fa; }
+.admin-area-page .nav-item.active { background: var(--ad-tint); color: var(--ad-primary); box-shadow: 0 6px 16px rgba(37, 99, 235, .14); }
+.admin-area-page .nav-active-line { background: var(--ad-primary); border-radius: 4px; }
+.admin-area-page .sidebar-bottom { border-top: 1px solid var(--ad-border); }
+.admin-area-page .service-row { color: var(--ad-muted); }
+.admin-area-page .status-dot.success { background: #3b9a69; }
+.admin-area-page .version { color: var(--ad-muted); }
+
+/* Breadcrumb */
+.admin-area-page .breadcrumb { display: flex; align-items: center; gap: 4px; margin: 0 0 18px; color: var(--ad-muted); font-size: 12px; }
+.admin-area-page .breadcrumb-item { color: var(--ad-muted); transition: color .2s; }
+.admin-area-page .breadcrumb-item:hover { color: var(--ad-primary); }
+.admin-area-page .breadcrumb-current { color: var(--ad-ink); font-weight: 600; }
+.admin-area-page .breadcrumb-separator { color: #aab6c6; }
+.admin-area-page .breadcrumb-home { color: var(--ad-muted); display: inline-flex; align-items: center; }
+.admin-area-page .breadcrumb-home:hover { color: var(--ad-primary); }
+
+/* Content surface and page heading. */
+.admin-area-page .main-content { background: var(--ad-bg); }
+.admin-area-page .page-header { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 18px; margin: 0 0 26px; padding-bottom: 18px; border-bottom: 1px solid var(--ad-border); }
+.admin-area-page .page-header .eyebrow { color: var(--ad-primary); font-size: 11px; font-weight: 700; letter-spacing: .14em; }
+.admin-area-page .page-header h1 { margin: 8px 0 6px; color: var(--ad-ink); font-size: clamp(26px, 3vw, 34px); font-weight: 760; letter-spacing: -.045em; line-height: 1.15; }
+.admin-area-page .page-header p { color: var(--ad-muted); font-size: 13px; line-height: 1.8; max-width: 720px; }
+.admin-area-page .header-actions { margin-left: auto; align-self: center; }
+
+/* Cards, section headings, buttons, progress, and badges. */
+.admin-area-page .card { border: 1px solid var(--ad-border); border-radius: var(--ad-radius); background: var(--ad-surface); box-shadow: var(--ad-shadow); }
+.admin-area-page .section-title h2 { color: var(--ad-ink); font-size: 16px; letter-spacing: -.02em; }
+.admin-area-page .section-title span { color: var(--ad-muted); }
+.admin-area-page .btn { min-height: 40px; padding: 0 16px; border-radius: 9px; font-size: 12px; font-weight: 650; transition: transform .15s, background .2s, border-color .2s, color .2s; }
+.admin-area-page .btn.primary { background: var(--ad-primary); color: #fff; box-shadow: 0 8px 19px rgba(37, 99, 235, .2); }
+.admin-area-page .btn.primary:hover:not(:disabled) { background: var(--ad-primary-dark); transform: translateY(-1px); }
+.admin-area-page .btn.secondary { background: #fff; border: 1px solid var(--ad-border); color: var(--ad-ink); }
+.admin-area-page .btn.secondary:hover:not(:disabled) { border-color: var(--ad-primary); color: var(--ad-primary); }
+.admin-area-page .progress-fill { background: var(--ad-primary); }
+.admin-area-page .badge { border-radius: 6px; }
+.admin-area-page .workspace-note { color: var(--ad-muted); }
+
+/* Page-specific accents: align prominent admin cards without changing their grids. */
+.admin-area-page .home-section-kicker { color: var(--ad-primary); }
+.admin-area-page .admin-stats-panel { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 0 0 22px; }
+.admin-area-page .admin-stats-panel > div { padding: 16px 18px; border: 1px solid var(--ad-border); border-radius: 14px; background: var(--ad-surface); box-shadow: var(--ad-shadow); }
+.admin-area-page .admin-stats-panel strong { display: block; color: var(--ad-ink); font-size: 24px; letter-spacing: -.04em; }
+.admin-area-page .admin-stats-panel span { color: var(--ad-muted); font-size: 11px; }
+.admin-area-page .recipe-library-card,
+.admin-area-page .device-library-card,
+.admin-area-page .recipe-manage-card { transition: border-color .2s, box-shadow .2s, transform .2s; }
+.admin-area-page .recipe-library-card:hover,
+.admin-area-page .device-library-card:hover,
+.admin-area-page .recipe-manage-card:hover { border-color: #c9d8ef; box-shadow: 0 12px 26px rgba(30, 57, 85, .12); transform: translateY(-2px); }
+.admin-area-page .recipe-detail-card,
+.admin-area-page .process-content-card { border: 1px solid var(--ad-border); border-radius: var(--ad-radius); background: var(--ad-surface); box-shadow: var(--ad-shadow); }
+.admin-area-page .recipe-detail-card-title h3,
+.admin-area-page .process-card-heading h2 { color: var(--ad-ink); }
+.admin-area-page .device-library-heading h2 { color: var(--ad-ink); }
+.admin-area-page .device-library-icon { background: var(--ad-tint); color: var(--ad-primary); }
+.admin-area-page .device-monitor { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 12px; margin: 0 0 18px; }
+.admin-area-page .device-monitor > div { padding: 14px 16px; border: 1px solid var(--ad-border); border-radius: 14px; background: var(--ad-surface); box-shadow: var(--ad-shadow); }
+.admin-area-page .device-monitor strong { color: var(--ad-ink); font-size: 20px; }
+.admin-area-page .device-monitor span { color: var(--ad-muted); font-size: 11px; }
+
+@media (max-width: 760px) {
+  .admin-area-page .sidebar { border-right: 0; border-bottom: 1px solid var(--ad-border); }
+  .admin-area-page .page-header h1 { font-size: 25px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .admin-area-page * { animation: none !important; transition: none !important; }
+}

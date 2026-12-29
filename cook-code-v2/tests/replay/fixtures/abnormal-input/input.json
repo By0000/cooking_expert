@@ -1,0 +1,8 @@
+{
+  "dish": {"dish_id": "dish_sample_invalid", "name": "invalid"},
+  "ingredients": [],
+  "tags": [],
+  "phases": "not-a-list",
+  "abstracts": {},
+  "steps": {}
+}

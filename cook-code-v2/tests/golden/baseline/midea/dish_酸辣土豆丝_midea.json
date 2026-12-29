@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "device_type": "midea",
+    "source_standard_process": "dish_酸辣土豆丝_standard.json",
+    "dish_count": 1
+  },
+  "dishes": [
+    {
+      "recipe_name": "酸辣土豆丝",
+      "device_type": "midea",
+      "cooking_workflow": [
+        {
+          "step_id": "S1",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "土豆去皮切丝，泡水5分钟。 去皮 切 浸泡",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": 300,
+            "note": "来自备菜/食材预处理"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            1
+          ],
+          "source_function_id": "F_dish_酸辣土豆丝_P1_A0_Ss0"
+        },
+        {
+          "step_id": "S2",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "蒜切末，姜切丝，干辣椒切段。 切",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": null,
+            "note": "来自备菜/食材预处理"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            2
+          ],
+          "source_function_id": "F_dish_酸辣土豆丝_P1_A0_Ss1"
+        },
+        {
+          "step_id": "S3",
+          "action": "PREHEAT",
+          "executor": "DEVICE",
+          "instruction": "热锅，加入30ml食用油，加热至180℃。 热锅 加入 加热",
+          "parameters": {
+            "mode": null,
+            "temperature_c": 180,
+            "duration_seconds": null,
+            "note": "来自烹调/热锅下油"
+          },
+          "requires_confirmation": false,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            3
+          ],
+          "source_function_id": "F_dish_酸辣土豆丝_P2_A0_Ss0"
+        },
+        {
+          "step_id": "S4",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "放入蒜末、姜丝、干辣椒段，爆香30s。 爆香",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": 30,
+            "note": "来自烹调/爆香调料"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            4
+          ],
+          "source_function_id": "F_dish_酸辣土豆丝_P2_A1_Ss0"
+        },
+        {
+          "step_id": "S5",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "放入土豆丝，翻炒60s。 翻炒",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": 60,
+            "note": "来自烹调/翻炒主料"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            5
+          ],
+          "source_function_id": "F_dish_酸辣土豆丝_P2_A2_Ss0"
+        },
+        {
+          "step_id": "S6",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "加入白醋20ml、盐5g、白砂糖10g，翻炒均匀30s。 加入 翻炒",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": 30,
+            "note": "来自烹调/调味炒匀"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            6
+          ],
+          "source_function_id": "F_dish_酸辣土豆丝_P2_A3_Ss0"
+        },
+        {
+          "step_id": "S7",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "继续翻炒至土豆丝断生，约90s。 翻炒",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": 90,
+            "note": "来自烹调/炒至断生"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            7
+          ],
+          "source_function_id": "F_dish_酸辣土豆丝_P2_A4_Ss0"
+        },
+        {
+          "step_id": "S8",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "盛出装盘。 盛出",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": null,
+            "note": "来自美化/盛出装盘"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            8
+          ],
+          "source_function_id": "F_dish_酸辣土豆丝_P3_A0_Ss0"
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

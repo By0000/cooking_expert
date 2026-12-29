@@ -1,0 +1,303 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_花旗参炖鸡汤",
+  "recipe_name": "花旗参炖鸡汤",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "家庭厨房"
+    },
+    {
+      "dimension": "技法",
+      "value": "蒸"
+    },
+    {
+      "dimension": "口味",
+      "value": "滋补"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "乌鸡",
+      "amount": 650,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "水",
+      "amount": 1350,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "红枣",
+      "amount": 40,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "花旗参",
+      "amount": 8,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "枸杞",
+      "amount": 8,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜片",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_花旗参炖鸡汤",
+    "name": "花旗参炖鸡汤",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_花旗参炖鸡汤"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_花旗参炖鸡汤_P1",
+        "name": "备料",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "汆水、装煲"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_花旗参炖鸡汤_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_花旗参炖鸡汤_P1_A0_Ss0",
+                "name": "乌鸡去内脏和头部切4大块，开水汆水洗净沥干；红枣枸杞洗净。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_花旗参炖鸡汤_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "乌鸡去内脏和头部切4大块，开水汆水洗净沥干；红枣枸杞洗净。",
+                  "actions": [
+                    "汆水"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "乌鸡",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "处理好的鸡块",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_花旗参炖鸡汤_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_花旗参炖鸡汤_P2",
+        "name": "烹饪",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "营养纯蒸"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_花旗参炖鸡汤_P2_A0",
+            "name": "主烹饪",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_花旗参炖鸡汤_P2_A0_Ss0",
+                "name": "除盐外所有材料放入汤煲，放蒸盘置腔体下层，关炉门，水盒加水，蒸烤箱启动【花旗参炖鸡汤】菜单，营养纯蒸模式100℃烹饪2小时（约1小时水盒加水一次）。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_花旗参炖鸡汤_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "除盐外所有材料放入汤煲，放蒸盘置腔体下层，关炉门，水盒加水，蒸烤箱启动【花旗参炖鸡汤】菜单，营养纯蒸模式100℃烹饪2小时（约1小时水盒加水一次）。",
+                  "actions": [
+                    "蒸",
+                    "烹饪"
+                  ],
+                  "times": [
+                    "2小时",
+                    "至100℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "处理好的鸡块",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炖好的鸡汤",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_花旗参炖鸡汤_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_花旗参炖鸡汤_P3",
+        "name": "出品",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "调味装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_花旗参炖鸡汤_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_花旗参炖鸡汤_P3_A0_Ss0",
+                "name": "烹饪结束后取出，调入盐拌匀，稍凉即可食用。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_花旗参炖鸡汤_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "烹饪结束后取出，调入盐拌匀，稍凉即可食用。",
+                  "actions": [
+                    "取出",
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "炖好的鸡汤",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "花旗参炖鸡汤成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_花旗参炖鸡汤_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

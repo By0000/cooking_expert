@@ -1,0 +1,312 @@
+{
+  "dish": {
+    "dish_id": "dish_清炒西兰花",
+    "name": "清炒西兰花"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "西兰花",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "木耳",
+      "amount": 80,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "生抽",
+      "amount": 37.5,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "蚝油",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "黑胡椒",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "大蒜",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "马铃薯淀粉",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 30,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "切配、焯水、打蛋"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "炒制调味、勾芡"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_清炒西兰花_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "西兰花洗净，沸水焯水60s后捞出；大蒜拍碎，胡萝卜切片，木耳洗净；鸡蛋打散。",
+        "actions": [
+          "焯水",
+          "拍碎",
+          "切片",
+          "打散"
+        ],
+        "times": [
+          "60s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "西兰花",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "焯好的西兰花",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒西兰花_ph1_ab0"
+        }
+      }
+    ],
+    "dish_清炒西兰花_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅中加15ml食用油，烧至160℃，倒入蛋液，炒熟后盛出。",
+        "actions": [
+          "加热",
+          "炒熟",
+          "盛出"
+        ],
+        "times": [
+          "至160℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "鸡蛋",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒好的鸡蛋",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒西兰花_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "锅中加15ml食用油，烧至180℃，放入胡萝卜，大火炒60s。",
+        "actions": [
+          "加热",
+          "炒"
+        ],
+        "times": [
+          "60s",
+          "至180℃"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "胡萝卜片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的胡萝卜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒西兰花_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "加入木耳，大火炒30s；加入西兰花，大火炒30s。",
+        "actions": [
+          "炒"
+        ],
+        "times": [
+          "30s",
+          "30s"
+        ],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "木耳",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的西兰花木耳",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒西兰花_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s3",
+        "name": "转小火，加入生抽、蚝油，转大火炒20s；加入黑胡椒。",
+        "actions": [
+          "调味",
+          "炒"
+        ],
+        "times": [
+          "20s"
+        ],
+        "depends_on": [
+          "s2"
+        ],
+        "input_state": {
+          "name": "生抽",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "调味的西兰花",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒西兰花_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s4",
+        "name": "加入炒好的鸡蛋和大蒜，翻炒10s；将淀粉与10ml水调匀倒入，大火翻炒15s后出锅。",
+        "actions": [
+          "翻炒",
+          "勾芡",
+          "出锅"
+        ],
+        "times": [
+          "10s",
+          "15s"
+        ],
+        "depends_on": [
+          "s3"
+        ],
+        "input_state": {
+          "name": "炒好的鸡蛋",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "清炒西兰花",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒西兰花_ph2_ab0"
+        }
+      }
+    ],
+    "dish_清炒西兰花_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "清炒西兰花",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "清炒西兰花成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_清炒西兰花_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

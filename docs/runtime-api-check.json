@@ -1,0 +1,22 @@
+{
+  "health_8003": 200,
+  "health_8004": 200,
+  "recipe_cross_read": [
+    200,
+    200
+  ],
+  "graph_projection_hashes": [
+    [
+      "sha256:7271d4219d1b8f4381edf6b008c1eb08b6fd6bc82b3caadc6494da71d625f06d",
+      "sha256:efe2c87deeb005e32f1586d9590d0af51548efa9659de274b1e3d541b49ef041"
+    ],
+    [
+      "sha256:7271d4219d1b8f4381edf6b008c1eb08b6fd6bc82b3caadc6494da71d625f06d",
+      "sha256:efe2c87deeb005e32f1586d9590d0af51548efa9659de274b1e3d541b49ef041"
+    ]
+  ],
+  "graph_read_only": [
+    true,
+    true
+  ]
+}

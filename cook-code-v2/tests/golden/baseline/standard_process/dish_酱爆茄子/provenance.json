@@ -1,0 +1,36 @@
+{
+  "fixture_id": "gm-02/dish_酱爆茄子",
+  "source_graph": {
+    "path": "source_graph.json",
+    "sha256": "7ba2f100fc23625b145bf40e01918eac333b1a09b49719508d67044825d05c63",
+    "bytes": 4572
+  },
+  "expected": {
+    "path": "expected_standard_process.json",
+    "sha256": "c457d7d4fda450321ba3e3b8c80a0d11e7e453d0b7cf85788be8d93b4f2d3c3c"
+  },
+  "schema_version": "V1.2",
+  "generator": {
+    "module": "standard_process.builder",
+    "entry": "build_skeleton",
+    "code_commit": "1ab9820f3c4a076138c95c8bfb3c6e621d38ac5b",
+    "code_source": "stash@{0}^3",
+    "generator_file_sha256": "51e8d61cf57780ffc5fd363eac285399622addcfe41df7f4a141721ce49c60e4",
+    "dirty": false
+  },
+  "generation_mode": "no-llm",
+  "llm_enabled": false,
+  "determinism": {
+    "first_sha256": "c457d7d4fda450321ba3e3b8c80a0d11e7e453d0b7cf85788be8d93b4f2d3c3c",
+    "second_sha256": "c457d7d4fda450321ba3e3b8c80a0d11e7e453d0b7cf85788be8d93b4f2d3c3c",
+    "equal": true
+  },
+  "config": {
+    "config_file": "20260707-cooking-v3/Auto_Recipe/config/config.json",
+    "config_file_sha256": "72f1612ec099bbc05f0a9194e79c8b45c8df9ba645f11c7bf6e40c77e69deab1",
+    "pipeline_section_sha256": "b61f54e1c101e51e6552924457d7ace58be064bcf7db282e0fbd72ac1a195273"
+  },
+  "source_graph_ref_literal": "dish_酱爆茄子_graph.json",
+  "frozen_at": "2026-12-02T21:48:29+08:00",
+  "frozen_by": "codex/v2-0"
+}

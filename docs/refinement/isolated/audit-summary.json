@@ -1,0 +1,57 @@
+{
+  "data_root": "D:\\work\\cookingsystem\\var\\refinement-acceptance",
+  "source_sha256_before": "4aa3046a182b4dce0c0d09a866babfc92a7944c660a914d3c4ed73616ea0c2fe",
+  "asset_counts": {
+    "artifact": 1190,
+    "process": 49,
+    "recipe": 268,
+    "refined": 8
+  },
+  "total_revisions": 1547,
+  "primary_recipe_count": 267,
+  "primary_with_raw": 266,
+  "primary_embedded_refined": 11,
+  "snapshot_rows": 8,
+  "snapshot_recipe_ids": 5,
+  "unregistered_json_files": 0,
+  "catalog_id_count": 53,
+  "catalog_with_raw": 52,
+  "device_counts_all": {
+    "btbu_robot": 31,
+    "midea_steam_roast": 21,
+    "openfire_household": 4,
+    "device-arm-a": 1
+  },
+  "device_distinct_primary_recipes": 48,
+  "classification_counts": {
+    "核心候选": 208,
+    "历史遗留": 215,
+    "重复/来源归档": 1087,
+    "测试候选": 3,
+    "待确认": 2
+  },
+  "archived_json_categories": {
+    "raw": 644,
+    "draft": 9,
+    "standardized": 13,
+    "graph": 210,
+    "structured_graph": 114,
+    "frontend_recipe": 47,
+    "refined": 13,
+    "legacy_collection_member": 12,
+    "review": 3,
+    "execution": 1,
+    "intermediate": 12,
+    "unlinked_function_graph": 2,
+    "process": 2
+  },
+  "unconfirmed_candidates": [
+    "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡",
+    "dish_腐竹炒肉片",
+    "dish_运行验收专用20261217清炒西葫芦",
+    "recipe-青椒炒肉丝-1794665913035"
+  ],
+  "old_current_raw_count": 264,
+  "old_current_embedded_refined_count": 10,
+  "source_sha256_after": "4aa3046a182b4dce0c0d09a866babfc92a7944c660a914d3c4ed73616ea0c2fe"
+}

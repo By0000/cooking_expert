@@ -1,0 +1,228 @@
+{
+  "dish": {
+    "dish_id": "dish_港式菠萝包",
+    "name": "港式菠萝包"
+  },
+  "device_type": "steam_roast",
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": 60,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "高筋面粉",
+      "amount": 230,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "纯牛奶",
+      "amount": 140,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "全蛋液",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "细砂糖",
+      "amount": 45,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 3.5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "干酵母",
+      "amount": 3.5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "黄油",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "粗砂糖",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "智能餐厅"
+    },
+    {
+      "dimension": "技法",
+      "value": "烤"
+    },
+    {
+      "dimension": "口味",
+      "value": "甜"
+    },
+    {
+      "dimension": "难度",
+      "value": "困难"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备料",
+      "ord": 1,
+      "description": "揉面、发酵、包制"
+    },
+    {
+      "name": "烹饪",
+      "ord": 2,
+      "description": "发酵与烘烤"
+    },
+    {
+      "name": "出品",
+      "ord": 3,
+      "description": "晾凉装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "预热"
+      },
+      {
+        "name": "主烹饪"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_港式菠萝包_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "主面团材料（除黄油）打至光滑，加黄油搅打至扩展阶段；滚圆发酵1小时至2.5倍大；做菠萝皮冷藏松弛；分份包制，表面沾粗砂糖压纹。",
+        "actions": [
+          "揉面",
+          "发酵",
+          "包制"
+        ],
+        "times": [
+          "60分钟"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "高筋面粉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "菠萝包胚",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_港式菠萝包_ph1_ab0"
+        }
+      }
+    ],
+    "dish_港式菠萝包_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "蒸烤箱启动【港式菠萝包】菜单，180℃开始预热（此前35℃发酵45分钟）。",
+        "actions": [
+          "预热"
+        ],
+        "times": [
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "设备",
+          "category": "device",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "预热完成",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_港式菠萝包_ph2_ab0"
+        }
+      }
+    ],
+    "dish_港式菠萝包_ph2_ab1": [
+      {
+        "step_id": "s0",
+        "name": "面包胚放中层，关炉门，烘烤模式180℃烤22分钟。",
+        "actions": [
+          "烤",
+          "烹饪"
+        ],
+        "times": [
+          "22分钟"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "菠萝包胚",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "烤好的菠萝包",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_港式菠萝包_ph2_ab1"
+        }
+      }
+    ],
+    "dish_港式菠萝包_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "烹饪结束后取出，晾3分钟左右即可享用。",
+        "actions": [
+          "取出",
+          "装盘"
+        ],
+        "times": [
+          "3分钟"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "烤好的菠萝包",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "港式菠萝包成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_港式菠萝包_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

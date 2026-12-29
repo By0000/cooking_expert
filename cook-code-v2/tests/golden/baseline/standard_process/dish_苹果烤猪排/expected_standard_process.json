@@ -1,0 +1,420 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_苹果烤猪排",
+  "recipe_name": "苹果烤猪排",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "家庭厨房"
+    },
+    {
+      "dimension": "技法",
+      "value": "烤"
+    },
+    {
+      "dimension": "口味",
+      "value": "甜咸"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "红薯",
+      "amount": 120,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "苹果",
+      "amount": 240,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪排",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜瓣",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "柠檬",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "植物油",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "烧烤酱",
+      "amount": 50,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "黑胡椒碎",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "红糖",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_苹果烤猪排",
+    "name": "苹果烤猪排",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_苹果烤猪排"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_苹果烤猪排_P1",
+        "name": "备料",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "腌猪排、炒配菜"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_苹果烤猪排_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_苹果烤猪排_P1_A0_Ss0",
+                "name": "猪排放碗加烧烤酱、黑胡椒碎、拍碎蒜瓣拌匀腌2小时以上；红薯苹果去皮切滚刀小块。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_苹果烤猪排_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "猪排放碗加烧烤酱、黑胡椒碎、拍碎蒜瓣拌匀腌2小时以上；红薯苹果去皮切滚刀小块。",
+                  "actions": [
+                    "腌制"
+                  ],
+                  "times": [
+                    "2小时"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "猪排",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "腌好的猪排",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_苹果烤猪排_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_苹果烤猪排_P2",
+        "name": "烹饪",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "预热与烘烤（含外部炒锅工序）"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_苹果烤猪排_P2_A0",
+            "name": "预热",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_苹果烤猪排_P2_A0_Ss0",
+                "name": "蒸烤箱启动【苹果烤猪排】菜单，烘烤模式200℃开始预热。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_苹果烤猪排_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "蒸烤箱启动【苹果烤猪排】菜单，烘烤模式200℃开始预热。",
+                  "actions": [
+                    "预热"
+                  ],
+                  "times": [
+                    "至200℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "设备",
+                  "category": "device",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "预热完成",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_苹果烤猪排_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "function_id": "F_dish_苹果烤猪排_P2_A1",
+            "name": "主烹饪",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/1"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_苹果烤猪排_P2_A1_Ss0",
+                "name": "烤盘垫烘焙纸，先放炒好的红薯块苹果块，铺腌好猪排（蒜瓣同放），放3片柠檬；预热结束后放腔体中层，关炉门，烘烤模式200℃烤40分钟至表面轻微上色。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_苹果烤猪排_ph2_ab1/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "烤盘垫烘焙纸，先放炒好的红薯块苹果块，铺腌好猪排（蒜瓣同放），放3片柠檬；预热结束后放腔体中层，关炉门，烘烤模式200℃烤40分钟至表面轻微上色。",
+                  "actions": [
+                    "烤",
+                    "烹饪"
+                  ],
+                  "times": [
+                    "40分钟"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "腌好的猪排",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "烤好的猪排",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_苹果烤猪排_ph2_ab1"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "function_id": "F_dish_苹果烤猪排_P2_A2",
+            "name": "外部炒锅工序",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/2"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_苹果烤猪排_P2_A2_Ss0",
+                "name": "（外部炒锅工序，超出腔体）油锅加热倒植物油，放红薯块炒至微软，加苹果块炒软，加红糖翻炒均匀熄火盛起备用。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_苹果烤猪排_ph2_ab2/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "（外部炒锅工序，超出腔体）油锅加热倒植物油，放红薯块炒至微软，加苹果块炒软，加红糖翻炒均匀熄火盛起备用。",
+                  "actions": [
+                    "炒"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "红薯",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炒好的红薯苹果",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_苹果烤猪排_ph2_ab2"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_苹果烤猪排_P3",
+        "name": "出品",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_苹果烤猪排_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_苹果烤猪排_P3_A0_Ss0",
+                "name": "烹饪结束后取出装盘即可食用。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_苹果烤猪排_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "烹饪结束后取出装盘即可食用。",
+                  "actions": [
+                    "取出",
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "烤好的猪排",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "苹果烤猪排成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_苹果烤猪排_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

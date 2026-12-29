@@ -1,0 +1,42 @@
+{
+  "recipe_id": "dish_冬笋炒肉丝",
+  "device_id": "btbu_robot",
+  "schema_name": "btbu-execution",
+  "schema_version": "1.0",
+  "payload": {
+    "device_type": "btbu",
+    "calls": [
+      "device.deliver_ingredient(\"猪肉\")",
+      "device.cooking(set_power=1500, is_rotate=True)",
+      "device.sleep(duration_ms=60000)",
+      "device.plating()",
+      "device.deliver_ingredient(\"蒜瓣\")",
+      "device.deliver_ingredient(\"姜片\")",
+      "device.cooking(set_power=1800, is_rotate=True)",
+      "device.sleep(duration_ms=60000)",
+      "device.cooking(set_power=1500, is_rotate=False)",
+      "device.sleep(duration_ms=117000)",
+      "device.deliver_seasoning(\"米酒\")",
+      "device.cooking(set_power=1500, is_rotate=True)",
+      "device.sleep(duration_ms=30000)",
+      "device.plating()"
+    ],
+    "warnings": [
+      "s1: operation marked unsupported/no-op",
+      "s1: unsupported material 冬笋",
+      "s1: unsupported material 葱"
+    ],
+    "unsupported": [
+      "s1: unsupported material 冬笋",
+      "s1: unsupported material 葱"
+    ],
+    "lead_time_changes": [
+      {
+        "call": "device.deliver_seasoning(\"米酒\")",
+        "lead_ms": 3000,
+        "previous_sleep_ms": 120000,
+        "adjusted_sleep_ms": 117000
+      }
+    ]
+  }
+}

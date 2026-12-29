@@ -1,0 +1,104 @@
+{
+  "dish_id": "dish_联调验证鸡肉土豆炖菜20261028B",
+  "name": "联调验证鸡肉土豆炖菜20261028B",
+  "ingredients": [
+    {
+      "name": "鸡腿肉",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "土豆",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "小葱",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "生抽",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "鸡腿肉洗净切成块状，土豆和胡萝卜去皮切成块状，小葱切成葱花。",
+    "锅中加入食用油，加热至180°C，放入鸡腿肉翻炒至表面变色。",
+    "加入土豆、胡萝卜和生抽翻炒，加入适量清水烧开后转小火在100°C下炖煮至食材熟透。",
+    "鸡腿肉洗净切块，土豆和胡萝卜去皮切块，小葱切葱花。锅中加入10ml食用油预热，放入鸡腿肉翻炒至表面变色。加入土豆、胡萝卜和10ml生抽翻炒，加入适量清水烧开后转小火炖煮约20分钟至食材熟透。加入3g盐调味并收汁，确认鸡肉完全熟透。将炖好的鸡肉和蔬菜盛入盘中，撒上5g葱花点缀后上桌。",
+    "将炖好的鸡肉和蔬菜盛入盘中，撒上葱花点缀后上桌。"
+  ],
+  "_refine_report": [
+    {
+      "index": 0,
+      "original": "鸡腿肉洗净切块，土豆和胡萝卜去皮切块，小葱切葱花。",
+      "refined": "鸡腿肉洗净切成块状，土豆和胡萝卜去皮切成块状，小葱切成葱花。",
+      "task_category": [
+        "shape"
+      ],
+      "applied_task": "shape"
+    },
+    {
+      "index": 1,
+      "original": "锅中加入食用油预热，放入鸡腿肉翻炒至表面变色。",
+      "refined": "锅中加入食用油，加热至180°C，放入鸡腿肉翻炒至表面变色。",
+      "task_category": [
+        "temperature"
+      ],
+      "applied_task": "temperature"
+    },
+    {
+      "index": 2,
+      "original": "加入土豆、胡萝卜和生抽翻炒，加入适量清水烧开后转小火炖煮至食材熟透。",
+      "refined": "加入土豆、胡萝卜和生抽翻炒，加入适量清水烧开后转小火在100°C下炖煮至食材熟透。",
+      "task_category": [
+        "ingredient_amount",
+        "temperature"
+      ],
+      "applied_task": "temperature"
+    },
+    {
+      "index": 3,
+      "original": "加入盐调味并收汁，确认鸡肉完全熟透。",
+      "refined": "鸡腿肉洗净切块，土豆和胡萝卜去皮切块，小葱切葱花。锅中加入10ml食用油预热，放入鸡腿肉翻炒至表面变色。加入土豆、胡萝卜和10ml生抽翻炒，加入适量清水烧开后转小火炖煮约20分钟至食材熟透。加入3g盐调味并收汁，确认鸡肉完全熟透。将炖好的鸡肉和蔬菜盛入盘中，撒上5g葱花点缀后上桌。",
+      "task_category": [
+        "ingredient_amount",
+        "other"
+      ],
+      "applied_task": "ingredient_amount"
+    },
+    {
+      "index": 4,
+      "original": "将炖好的鸡肉和蔬菜盛入盘中，撒上葱花点缀后上桌。",
+      "refined": "将炖好的鸡肉和蔬菜盛入盘中，撒上葱花点缀后上桌。",
+      "task_category": [
+        "other"
+      ],
+      "applied_task": null
+    }
+  ]
+}

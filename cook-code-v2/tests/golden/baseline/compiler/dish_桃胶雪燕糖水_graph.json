@@ -1,0 +1,167 @@
+{
+  "dish": {
+    "dish_id": "dish_桃胶雪燕糖水",
+    "name": "桃胶雪燕糖水"
+  },
+  "device_type": "steam_roast",
+  "ingredients": [
+    {
+      "name": "干桃胶",
+      "amount": 8,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干雪燕",
+      "amount": 7,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "冰糖",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "水",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "家庭厨房"
+    },
+    {
+      "dimension": "技法",
+      "value": "蒸"
+    },
+    {
+      "dimension": "口味",
+      "value": "甜"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备料",
+      "ord": 1,
+      "description": "泡发"
+    },
+    {
+      "name": "烹饪",
+      "ord": 2,
+      "description": "营养纯蒸"
+    },
+    {
+      "name": "出品",
+      "ord": 3,
+      "description": "加枸杞装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "主烹饪"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_桃胶雪燕糖水_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "桃胶和雪燕分别碗里加纯净水泡发12小时以上；挑去桃胶黑色杂质，沥去水分。",
+        "actions": [
+          "泡发"
+        ],
+        "times": [
+          "12小时"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "干桃胶",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "泡发的桃胶雪燕",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_桃胶雪燕糖水_ph1_ab0"
+        }
+      }
+    ],
+    "dish_桃胶雪燕糖水_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "桃胶、雪燕、冰糖和水放进汤煲或炖盅盖好，放蒸盘置腔体下层，关炉门，水盒加水，蒸烤箱启动【桃胶雪燕糖水】菜单，营养纯蒸模式100℃烹饪1小时。",
+        "actions": [
+          "蒸",
+          "烹饪"
+        ],
+        "times": [
+          "1小时",
+          "至100℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "泡发的桃胶雪燕",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炖好的糖水",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_桃胶雪燕糖水_ph2_ab0"
+        }
+      }
+    ],
+    "dish_桃胶雪燕糖水_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "烹饪结束后取出，加少许枸杞配色，稍凉即可食用。",
+        "actions": [
+          "取出",
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "炖好的糖水",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "桃胶雪燕糖水成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_桃胶雪燕糖水_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+--- a/frontend/src/main.jsx
++++ b/frontend/src/main.jsx
+@@ -46 +46,5 @@
+-  const canonical = detail?.layers?.canonical;
++  const rawRecipe = detail?.layers?.raw;
++  const canonical = detail?.layers?.canonical || (rawRecipe && typeof rawRecipe === 'object' ? {
++    ingredients: rawRecipe.recipeIngredient || rawRecipe.ingredients || [],
++    steps: { raw: (rawRecipe.recipeInstructions || rawRecipe.steps || []).map(step => typeof step === 'string' ? { name: step } : step) },
++  } : null);
+@@ -204 +208 @@
+-        {page === 'files' && <><Card title="标准工艺文件" description="工艺文件与来源菜谱保持关联，下载内容来自真实资产。">{processContent}</Card>{selected && <Card className="section-space" title="资产版本记录" actions={<button className="button secondary small" onClick={loadVersions} disabled={Boolean(busy)}>{busy === 'versions' ? '正在读取…' : '查询版本'}</button>}>{versions.length ? <div className="table-scroll"><table><thead><tr><th>资产类型</th><th>版本</th></tr></thead><tbody>{versions.map((version, i) => <tr key={i}><td>{label(version.kind, '业务资产')}</td><td>第 {version.revision} 版</td></tr>)}</tbody></table></div> : <p className="muted">点击“查询版本”查看当前菜谱已保存的各类资产。</p>}</Card>}</>}
++        {page === 'files' && <><Card title="标准工艺文件" description="工艺文件与来源菜谱保持关联，下载内容来自真实资产。">{processContent}</Card>{selected && <Card className="section-space" title="资产版本记录" actions={<button className="button secondary small" onClick={loadVersions} disabled={Boolean(busy)}>{busy === 'versions' ? '正在读取…' : '查询版本'}</button>}>{versions.length ? <div className="table-scroll"><table><thead><tr><th>资产类型</th><th>状态</th><th>版本与文件</th></tr></thead><tbody>{versions.map((version, i) => <tr key={i}><td>{label(version.category, label(version.kind, '业务资产'))}</td><td><Badge value={version.status}/></td><td>第 {version.revision} 版 {version.url && <button className="button secondary small" onClick={() => download(version.url, '历史资产')}>下载资产</button>}</td></tr>)}</tbody></table></div> : <p className="muted">点击“查询版本”查看当前菜谱已保存的各类资产。</p>}</Card>}</>}
+--- a/frontend/src/presentation.js
++++ b/frontend/src/presentation.js
+@@ -6,0 +7 @@
++  legacy: '历史资产待核验', unverified: '尚未核验', graph: '历史图谱', structured_graph: '历史精细化菜谱', execution: '历史设备执行参考', draft: '历史草稿', intermediate: '历史阶段记录', review: '历史人工审核', standardized: '历史标准化记录', frontend_recipe: '历史菜谱文件', raw_text: '原始菜谱文本',

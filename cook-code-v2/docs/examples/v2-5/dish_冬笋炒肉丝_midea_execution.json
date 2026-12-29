@@ -1,0 +1,168 @@
+{
+  "recipe_id": "dish_冬笋炒肉丝",
+  "device_id": "midea_steam_roast",
+  "schema_name": "midea-execution",
+  "schema_version": "1.0",
+  "payload": {
+    "recipe_name": "冬笋炒肉丝",
+    "device_type": "steam_roast",
+    "cooking_workflow": [
+      {
+        "step_id": "S1",
+        "action": "OPERATOR_CONFIRM",
+        "executor": "HUMAN",
+        "instruction": "猪肉切丝，加入盐、糖、淀粉，腌制600s。 切丝 腌制",
+        "parameters": {
+          "mode": null,
+          "temperature_c": null,
+          "duration_seconds": 600,
+          "note": "来自备菜/食材预处理"
+        },
+        "requires_confirmation": true,
+        "preconditions": [],
+        "completion_condition": "",
+        "source_step_numbers": [
+          1
+        ],
+        "source_function_id": "F_dish_冬笋炒肉丝_P1_A0_Ss0"
+      },
+      {
+        "step_id": "S2",
+        "action": "OPERATOR_CONFIRM",
+        "executor": "HUMAN",
+        "instruction": "冬笋切丝，焯水300s，过冷水。 切丝 焯水",
+        "parameters": {
+          "mode": null,
+          "temperature_c": null,
+          "duration_seconds": 300,
+          "note": "来自备菜/食材预处理"
+        },
+        "requires_confirmation": true,
+        "preconditions": [],
+        "completion_condition": "",
+        "source_step_numbers": [
+          2
+        ],
+        "source_function_id": "F_dish_冬笋炒肉丝_P1_A0_Ss1"
+      },
+      {
+        "step_id": "S3",
+        "action": "OPERATOR_CONFIRM",
+        "executor": "HUMAN",
+        "instruction": "加热至160℃，放入肉丝，炒60s盛出。 加热 翻炒 盛出",
+        "parameters": {
+          "mode": null,
+          "temperature_c": 160,
+          "duration_seconds": 60,
+          "note": "来自烹调/炒制与调味"
+        },
+        "requires_confirmation": true,
+        "preconditions": [],
+        "completion_condition": "",
+        "source_step_numbers": [
+          3
+        ],
+        "source_function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss0"
+      },
+      {
+        "step_id": "S4",
+        "action": "OPERATOR_CONFIRM",
+        "executor": "HUMAN",
+        "instruction": "加热至160℃，放入葱丝、姜丝、蒜爆香，倒入冬笋丝，翻炒60s。 加热 爆香 翻炒",
+        "parameters": {
+          "mode": null,
+          "temperature_c": 160,
+          "duration_seconds": 60,
+          "note": "来自烹调/炒制与调味"
+        },
+        "requires_confirmation": true,
+        "preconditions": [],
+        "completion_condition": "",
+        "source_step_numbers": [
+          4
+        ],
+        "source_function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss1"
+      },
+      {
+        "step_id": "S5",
+        "action": "COOK",
+        "executor": "DEVICE",
+        "instruction": "加入30ml水，焖煮120s。 焖",
+        "parameters": {
+          "mode": null,
+          "temperature_c": null,
+          "duration_seconds": 120,
+          "note": "来自烹调/炒制与调味"
+        },
+        "requires_confirmation": true,
+        "preconditions": [],
+        "completion_condition": "",
+        "source_step_numbers": [
+          5
+        ],
+        "source_function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss2"
+      },
+      {
+        "step_id": "S6",
+        "action": "OPERATOR_CONFIRM",
+        "executor": "HUMAN",
+        "instruction": "水收干时加入盐。 调味",
+        "parameters": {
+          "mode": null,
+          "temperature_c": null,
+          "duration_seconds": null,
+          "note": "来自烹调/炒制与调味"
+        },
+        "requires_confirmation": true,
+        "preconditions": [],
+        "completion_condition": "",
+        "source_step_numbers": [
+          6
+        ],
+        "source_function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss3"
+      },
+      {
+        "step_id": "S7",
+        "action": "OPERATOR_CONFIRM",
+        "executor": "HUMAN",
+        "instruction": "倒入肉丝、米酒，翻炒30s。 翻炒",
+        "parameters": {
+          "mode": null,
+          "temperature_c": null,
+          "duration_seconds": 30,
+          "note": "来自烹调/炒制与调味"
+        },
+        "requires_confirmation": true,
+        "preconditions": [],
+        "completion_condition": "",
+        "source_step_numbers": [
+          7
+        ],
+        "source_function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss4"
+      },
+      {
+        "step_id": "S8",
+        "action": "OPERATOR_CONFIRM",
+        "executor": "HUMAN",
+        "instruction": "装盘。 装盘",
+        "parameters": {
+          "mode": null,
+          "temperature_c": null,
+          "duration_seconds": null,
+          "note": "来自美化/装盘"
+        },
+        "requires_confirmation": true,
+        "preconditions": [],
+        "completion_condition": "",
+        "source_step_numbers": [
+          8
+        ],
+        "source_function_id": "F_dish_冬笋炒肉丝_P3_A0_Ss0"
+      }
+    ],
+    "warnings": [
+      "S5: mode not recognized; confirmation required",
+      "S5: temperature missing; confirmation required"
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "dish": {
+    "dish_id": "dish_白灼生菜",
+    "name": "白灼生菜"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "生菜",
+      "amount": 250,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 2.5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "色拉油",
+      "amount": 5,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒸鱼豉油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "粤菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "灼"
+    },
+    {
+      "dimension": "口味",
+      "value": "清淡"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "清洗"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "汆烫"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "淋汁装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "汆烫"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_白灼生菜_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "生菜清洗干净。",
+        "actions": [
+          "洗净"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "生菜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "洗净的生菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_白灼生菜_ph1_ab0"
+        }
+      }
+    ],
+    "dish_白灼生菜_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅中加水500ml，大火加热至沸腾（100℃），加入盐和色拉油；放入生菜，汆烫15s至变软，捞出生菜沥干，摆盘。",
+        "actions": [
+          "加热",
+          "汆烫"
+        ],
+        "times": [
+          "15s",
+          "至100℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "生菜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "汆烫的生菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_白灼生菜_ph2_ab0"
+        }
+      }
+    ],
+    "dish_白灼生菜_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "淋上蒸鱼豉油。",
+        "actions": [
+          "淋汁",
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "蒸鱼豉油",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "白灼生菜成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_白灼生菜_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

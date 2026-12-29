@@ -1,0 +1,214 @@
+{
+  "dish": {
+    "dish_id": "dish_鸡头米浓汤烩羊肚菌",
+    "name": "鸡头米浓汤烩羊肚菌"
+  },
+  "device_type": "steam_roast",
+  "ingredients": [
+    {
+      "name": "红彩椒",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "黄彩椒",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "新鲜百合",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "芦笋",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干羊肚菌",
+      "amount": 80,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干鸡头米",
+      "amount": 60,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "清水",
+      "amount": 600,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "旧庄蚝油",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白糖",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "鸡汁",
+      "amount": 50,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "家庭厨房"
+    },
+    {
+      "dimension": "技法",
+      "value": "蒸"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备料",
+      "ord": 1,
+      "description": "泡发、切配"
+    },
+    {
+      "name": "烹饪",
+      "ord": 2,
+      "description": "营养纯蒸（含中途加料）"
+    },
+    {
+      "name": "出品",
+      "ord": 3,
+      "description": "盛碗装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "主烹饪"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_鸡头米浓汤烩羊肚菌_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "鸡头米泡发，干羊肚菌清水浸泡半小时洗净；红黄彩椒切菱形片，芦笋去皮切4cm段，百合去根洗净。",
+        "actions": [
+          "泡发",
+          "切菱形片"
+        ],
+        "times": [
+          "30分钟"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "干羊肚菌",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "处理好的菌菇配料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_鸡头米浓汤烩羊肚菌_ph1_ab0"
+        }
+      }
+    ],
+    "dish_鸡头米浓汤烩羊肚菌_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "汤煲加鸡汁和水搅成浓汤，加盐、白糖、蚝油、泡发鸡头米和羊肚菌封保鲜膜；放蒸盘置腔体下层，关炉门，水盒加水，蒸烤箱启动【鸡头米浓汤烩羊肚菌】菜单，营养纯蒸模式100℃合计烹饪1小时。",
+        "actions": [
+          "蒸",
+          "烹饪"
+        ],
+        "times": [
+          "1小时",
+          "至100℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "处理好的菌菇配料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炖煮的浓汤",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_鸡头米浓汤烩羊肚菌_ph2_ab0"
+        }
+      }
+    ],
+    "dish_鸡头米浓汤烩羊肚菌_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "倒计时剩余10分钟提示音响起后开炉门撕保鲜膜，加红黄彩椒片、芦笋段、新鲜百合拌匀封膜放回，关炉门点击继续烹饪完剩余时间；结束后取出盛碗。",
+        "actions": [
+          "打开",
+          "加入",
+          "继续",
+          "装盘"
+        ],
+        "times": [
+          "10分钟"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "炖煮的浓汤",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "鸡头米浓汤烩羊肚菌成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_鸡头米浓汤烩羊肚菌_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

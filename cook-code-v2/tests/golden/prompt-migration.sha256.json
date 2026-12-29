@@ -1,0 +1,22 @@
+{
+  "source": "20260707-cooking-v3/Auto_Recipe; extracted literal UTF-8 prompt bodies before migration",
+  "prompts": {
+    "standardize.system.md": "1f06f5d0796acf3fd3ad9e7565a8532ea72a5fee70e34fa6d5453b4c54a7a0f8",
+    "standardize.user.md": "ecde47a5bece587fd95721e0abd71edea588323ee331a173f78bda8f1b89e3f0",
+    "refine.system.md": "d9a0a5b425306f458cc8b396e0c6dca3ae6550246441ff7966cd267df0e94ee2",
+    "refine.classify.system.md": "831536cd67fdc65e2dfbcc159df9e1d82e3def155137e01d28aa8d2a23c0171b",
+    "refine.classify.user.md": "ba8baadc2d2610c55790404bae40671a1e210b6e086450e75ac50db45a66c06b",
+    "refine.temperature.user.md": "465c4ceb5e603357a65ceaa276e84e5e277da8c0c1a4fefcd592091ccae1313e",
+    "refine.time.user.md": "5160bfc1300efa9fc003b8a1d58d27c380f281bf9ef26f2b4b8c74c3fc4ff616",
+    "refine.shape.user.md": "5518060336047f493a7cd6873d2db5e098039fe71434c371d4051ffad55d4cb8",
+    "refine.ingredient_amount.user.md": "d5904234399118f92721dd111b814c562081a3fbf360cb7a4573c32d234403f8",
+    "structure.abstracts.system.md": "2c03189fe7c0fde0eca50ce5910653df278a182eaf561e0c42c50720ac4f0092",
+    "structure.abstracts.user.md": "03bb15f9a27050e959ad34712f4d5a50da05bf1d88d6de6d7fe0eb3088649562",
+    "structure.phases.system.md": "2c03189fe7c0fde0eca50ce5910653df278a182eaf561e0c42c50720ac4f0092",
+    "structure.phases.user.md": "126f5ad5af2d7b1d5fef96a17caf4d720b378d6453eaeca34468749caf3c2f07",
+    "structure.steps.system.md": "66436e3aa31a762d46df6c08ae00858bfb39c3d95d7741db3afcc2f82b3bbb33",
+    "structure.steps.user.md": "650065480927698eb7de585a80eb47a0dac64f50520ee4933698092a4fdc65ba",
+    "structure.tags.system.md": "66436e3aa31a762d46df6c08ae00858bfb39c3d95d7741db3afcc2f82b3bbb33",
+    "structure.tags.user.md": "d21fca9d6af19e169b2f9f106b569dc717368c9b889a3e00442a836baaca7abc"
+  }
+}

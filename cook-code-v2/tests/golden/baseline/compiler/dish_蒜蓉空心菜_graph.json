@@ -1,0 +1,218 @@
+{
+  "dish": {
+    "dish_id": "dish_蒜蓉空心菜",
+    "name": "蒜蓉空心菜"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "空心菜",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜末",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 20,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "蒜香"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "切段"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "爆香炒制、调味"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_蒜蓉空心菜_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "空心菜洗净，切3cm段，蒜切末。",
+        "actions": [
+          "切段",
+          "切末"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "空心菜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "空心菜段",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_蒜蓉空心菜_ph1_ab0"
+        }
+      }
+    ],
+    "dish_蒜蓉空心菜_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅加热，倒入20ml食用油，加热至180℃，加入一半蒜末（7g），爆香15s。",
+        "actions": [
+          "加热",
+          "爆香"
+        ],
+        "times": [
+          "15s",
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "食用油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "爆香底料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_蒜蓉空心菜_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "下空心菜，大火（200℃）翻炒30s至菜叶变软。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "30s",
+          "至200℃"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "空心菜段",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒软的空心菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_蒜蓉空心菜_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "加入盐和剩余蒜末（8g），快速翻炒10s。",
+        "actions": [
+          "翻炒",
+          "调味"
+        ],
+        "times": [
+          "10s"
+        ],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "盐",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "蒜蓉空心菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_蒜蓉空心菜_ph2_ab0"
+        }
+      }
+    ],
+    "dish_蒜蓉空心菜_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "盛出装盘。",
+        "actions": [
+          "盛出",
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "蒜蓉空心菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "蒜蓉空心菜成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_蒜蓉空心菜_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

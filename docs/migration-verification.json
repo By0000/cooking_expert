@@ -1,0 +1,61 @@
+{
+  "source": {
+    "root": "D:\\work\\cookingsystem\\cook-code-v2\\var\\graph-demo",
+    "database_sha256": "ad2ce3e986ec89e4a212206356f4b2e824e15f027dd5a2c88243e8b8d999814d",
+    "database_bytes": 2985984,
+    "tables": {
+      "assets": 1505,
+      "edges": 153,
+      "execution_task_events": 4,
+      "execution_tasks": 1,
+      "generation_attempts": 4,
+      "generations": 1326,
+      "graph_projections": 49,
+      "kb_archive": 0,
+      "kb_events": 0,
+      "recipe_identity_tags": 1,
+      "recipe_metadata": 2,
+      "refined_recipes": 8,
+      "review_events": 0,
+      "reviews": 0,
+      "revisions": 1535,
+      "sqlite_sequence": 2,
+      "video_recipe_link": 0
+    },
+    "quick_check": "ok",
+    "foreign_key_errors": 0,
+    "registered_blobs": 1584,
+    "missing_blobs": [],
+    "asset_files": 1584
+  },
+  "target": {
+    "root": "D:\\work\\cookingsystem\\cook-code-v2\\.tmp\\joint-migration-run",
+    "database_sha256": "f724c3e82f0af860a1374779095819dc2cb541697906bf334fbf12abe0d78a3e",
+    "database_bytes": 2985984,
+    "tables": {
+      "assets": 1505,
+      "edges": 153,
+      "execution_task_events": 4,
+      "execution_tasks": 1,
+      "generation_attempts": 4,
+      "generations": 1326,
+      "graph_projections": 49,
+      "kb_archive": 0,
+      "kb_events": 0,
+      "recipe_identity_tags": 1,
+      "recipe_metadata": 2,
+      "refined_recipes": 8,
+      "review_events": 0,
+      "reviews": 0,
+      "revisions": 1535,
+      "sqlite_sequence": 2,
+      "video_recipe_link": 0
+    },
+    "quick_check": "ok",
+    "foreign_key_errors": 0,
+    "registered_blobs": 1584,
+    "missing_blobs": [],
+    "asset_files": 1584
+  },
+  "same_tables": true
+}

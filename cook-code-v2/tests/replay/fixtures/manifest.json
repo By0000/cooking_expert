@@ -1,0 +1,284 @@
+{
+  "schema": "GM-01b-fixtures-1",
+  "records": [
+    {
+      "fixture": "historical-01",
+      "path": "tests/replay/fixtures/historical-01/03_refined.json",
+      "source_path": "data/intermediate/dish_宫保鸡丁/03_refined.json",
+      "sha256": "sha256:b1444827200232136f5ad1296aa70a2860e32b4d11ba700f48ae036be93156fc",
+      "stage": "03_refined",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-01",
+      "path": "tests/replay/fixtures/historical-01/04_structured.json",
+      "source_path": "data/intermediate/dish_宫保鸡丁/04_structured.json",
+      "sha256": "sha256:03d02504fcf811a7228f0b38f078086a788cb6d7922faf3171f98eb23a2a8a42",
+      "stage": "04_structured",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-02",
+      "path": "tests/replay/fixtures/historical-02/03_refined.json",
+      "source_path": "data/intermediate/dish_番茄炒鸡蛋/03_refined.json",
+      "sha256": "sha256:ff1dd18809c346677c55c4e11d46d8b9cf116836892e6059e640ecf7ad36a06c",
+      "stage": "03_refined",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-02",
+      "path": "tests/replay/fixtures/historical-02/04_structured.json",
+      "source_path": "data/intermediate/dish_番茄炒鸡蛋/04_structured.json",
+      "sha256": "sha256:d95cf4389d7d2b0a958e00b765031a8886141e929cf16959533613c7e26194eb",
+      "stage": "04_structured",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-03",
+      "path": "tests/replay/fixtures/historical-03/03_refined.json",
+      "source_path": "data/intermediate/dish_端到端联调测试菜20261028土豆胡萝卜炖鸡/03_refined.json",
+      "sha256": "sha256:a74984f4145aa2ea22c3a507acddb4b159b928631f059dc30a5689b734087282",
+      "stage": "03_refined",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-03",
+      "path": "tests/replay/fixtures/historical-03/04_structured.json",
+      "source_path": "data/intermediate/dish_端到端联调测试菜20261028土豆胡萝卜炖鸡/04_structured.json",
+      "sha256": "sha256:49819e438540ee8224ab3363c40ecd3a3c6c2f4fc6cc815f24e90c2252565fe2",
+      "stage": "04_structured",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-04",
+      "path": "tests/replay/fixtures/historical-04/03_refined.json",
+      "source_path": "data/intermediate/dish_联调验证鸡肉土豆炖菜20261028B/03_refined.json",
+      "sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+      "stage": "03_refined",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-04",
+      "path": "tests/replay/fixtures/historical-04/04_structured.json",
+      "source_path": "data/intermediate/dish_联调验证鸡肉土豆炖菜20261028B/04_structured.json",
+      "sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+      "stage": "04_structured",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-05",
+      "path": "tests/replay/fixtures/historical-05/03_refined.json",
+      "source_path": "data/intermediate/dish_西红柿炒鸡蛋/03_refined.json",
+      "sha256": "sha256:35288874baf6578dc8d4a3a7fbd7ae9829319ba8b62409856b465dbd74679030",
+      "stage": "03_refined",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-05",
+      "path": "tests/replay/fixtures/historical-05/04_structured.json",
+      "source_path": "data/intermediate/dish_西红柿炒鸡蛋/04_structured.json",
+      "sha256": "sha256:cdbda900d33d83bee6f229125da7472c2c9aba7a8d848f842afd93be9a10a606",
+      "stage": "04_structured",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-06",
+      "path": "tests/replay/fixtures/historical-06/03_refined.json",
+      "source_path": "data/intermediate/dish_酸辣土豆丝/03_refined.json",
+      "sha256": "sha256:0880fe6518430aaa9dcb261bbaaad5dd90e1c4769b5040afb9ad179f78883f29",
+      "stage": "03_refined",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-06",
+      "path": "tests/replay/fixtures/historical-06/04_structured.json",
+      "source_path": "data/intermediate/dish_酸辣土豆丝/04_structured.json",
+      "sha256": "sha256:b9f4dae4f44405d1d0841043dc5768108e855131f0ce8f0e39164bb0f77a3a99",
+      "stage": "04_structured",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-07",
+      "path": "tests/replay/fixtures/historical-07/03_refined.json",
+      "source_path": "data/intermediate/dish_酸辣土豆肉丝/03_refined.json",
+      "sha256": "sha256:e1f0bd18a045dc79e8427152b473e6822828a21d593c5d98a6cf3b6b92deaf04",
+      "stage": "03_refined",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-07",
+      "path": "tests/replay/fixtures/historical-07/04_structured.json",
+      "source_path": "data/intermediate/dish_酸辣土豆肉丝/04_structured.json",
+      "sha256": "sha256:c684dffc4b36d505448c0295cca669d498dace034ebdc73ac246915eaefdd31c",
+      "stage": "04_structured",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-08",
+      "path": "tests/replay/fixtures/historical-08/03_refined.json",
+      "source_path": "data/intermediate/dish_青椒炒肉丝/03_refined.json",
+      "sha256": "sha256:68889a813a4f7af1b85964b65990eaf7e8b91153014a30fdf4183110f9320a13",
+      "stage": "03_refined",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-08",
+      "path": "tests/replay/fixtures/historical-08/04_structured.json",
+      "source_path": "data/intermediate/dish_青椒炒肉丝/04_structured.json",
+      "sha256": "sha256:077937853a0ea330b4ce29277a97206fd6590728bb574943c691bb84e6e0053e",
+      "stage": "04_structured",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-09",
+      "path": "tests/replay/fixtures/historical-09/03_refined.json",
+      "source_path": "data/intermediate/dish_韭菜花炒肉/03_refined.json",
+      "sha256": "sha256:bad780b443bf65ae14ef8cca765890d6b82e9cc4549c69d805d47b0c4a32b5c5",
+      "stage": "03_refined",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "historical-09",
+      "path": "tests/replay/fixtures/historical-09/04_structured.json",
+      "source_path": "data/intermediate/dish_韭菜花炒肉/04_structured.json",
+      "sha256": "sha256:94a259fca96aff6364617bd4dadd5ed1ba87af6126da453d0994d4f54c7c10b7",
+      "stage": "04_structured",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "stage artifact; no original LLM recording"
+    },
+    {
+      "fixture": "abnormal-input",
+      "path": "tests/replay/fixtures/abnormal-input/input.json",
+      "source_path": "tests/golden/samples/abnormal-input.json",
+      "sha256": "sha256:69f8c9a2a35c386270e1140ff642964544e0c6f8e836b1d7497111067099e9a3",
+      "stage": "contract",
+      "provenance_kind": "synthetic_contract_case",
+      "source_uncertainty": "independently frozen contract input"
+    },
+    {
+      "fixture": "llm-malformed-response",
+      "path": "tests/replay/fixtures/llm-malformed-response/input.json",
+      "source_path": "tests/fixtures/llm/malformed-response.json",
+      "sha256": "sha256:2a212dad9179072c6232669de3645208c7df7f7d96094dd443eb2e09324017a9",
+      "stage": "contract",
+      "provenance_kind": "synthetic_contract_case",
+      "source_uncertainty": "independently frozen contract input"
+    },
+    {
+      "fixture": "historical-real-sample",
+      "path": "tests/replay/fixtures/historical-real-sample/review.json",
+      "source_path": "data/review/dish_青椒炒肉丝_review.json",
+      "sha256": "sha256:7f4f7dc08f318d0c16b1ddcc578987e2e01afa632cb7701f465dc96888530a58",
+      "stage": "human_review",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "review payload is not a complete raw-input/LLM-response recording"
+    },
+    {
+      "fixture": "historical-01",
+      "path": "tests/replay/fixtures/historical-01/responses.json",
+      "source_path": "historical-01/03_refined.json + historical-01/04_structured.json",
+      "sha256": "sha256:accd9da44af2c0e81a69aec1fda4e4d3dd0b9059e6cabfa36d19587e65087b01",
+      "stage": "derived_response_table",
+      "provenance_kind": "derived_from_recorded_stage_artifact",
+      "source_uncertainty": "fixed payloads derived from frozen adjacent stage artifacts; not raw historical LLM recordings"
+    },
+    {
+      "fixture": "historical-02",
+      "path": "tests/replay/fixtures/historical-02/responses.json",
+      "source_path": "historical-02/03_refined.json + historical-02/04_structured.json",
+      "sha256": "sha256:d28290ddd20ded19d2558f1a3817063f114a25f87f4206e6118aed30882996fa",
+      "stage": "derived_response_table",
+      "provenance_kind": "derived_from_recorded_stage_artifact",
+      "source_uncertainty": "fixed payloads derived from frozen adjacent stage artifacts; not raw historical LLM recordings"
+    },
+    {
+      "fixture": "historical-03",
+      "path": "tests/replay/fixtures/historical-03/responses.json",
+      "source_path": "historical-03/03_refined.json + historical-03/04_structured.json",
+      "sha256": "sha256:0d323dae13fc7f2cbd3c57f57f4ac82df91f6549dbee7583f6e9e2a50451cb1d",
+      "stage": "derived_response_table",
+      "provenance_kind": "derived_from_recorded_stage_artifact",
+      "source_uncertainty": "fixed payloads derived from frozen adjacent stage artifacts; not raw historical LLM recordings"
+    },
+    {
+      "fixture": "historical-04",
+      "path": "tests/replay/fixtures/historical-04/responses.json",
+      "source_path": "historical-04/03_refined.json + historical-04/04_structured.json",
+      "sha256": "sha256:a1e276aeb5ff02c65b12958721897e7e393f82fa63aa16fe01d8e71629e1e6eb",
+      "stage": "derived_response_table",
+      "provenance_kind": "derived_from_recorded_stage_artifact",
+      "source_uncertainty": "fixed payloads derived from frozen adjacent stage artifacts; not raw historical LLM recordings"
+    },
+    {
+      "fixture": "historical-05",
+      "path": "tests/replay/fixtures/historical-05/responses.json",
+      "source_path": "historical-05/03_refined.json + historical-05/04_structured.json",
+      "sha256": "sha256:1e77acd49788c384262872af13bc431821c00852b994d49c9c23fbd8537b09ac",
+      "stage": "derived_response_table",
+      "provenance_kind": "derived_from_recorded_stage_artifact",
+      "source_uncertainty": "fixed payloads derived from frozen adjacent stage artifacts; not raw historical LLM recordings"
+    },
+    {
+      "fixture": "historical-06",
+      "path": "tests/replay/fixtures/historical-06/responses.json",
+      "source_path": "historical-06/03_refined.json + historical-06/04_structured.json",
+      "sha256": "sha256:2e8491000dcf148de19ce0a2bede9229a4cc7d6e29ed84a834808f5da6f1e0d7",
+      "stage": "derived_response_table",
+      "provenance_kind": "derived_from_recorded_stage_artifact",
+      "source_uncertainty": "fixed payloads derived from frozen adjacent stage artifacts; not raw historical LLM recordings"
+    },
+    {
+      "fixture": "historical-07",
+      "path": "tests/replay/fixtures/historical-07/responses.json",
+      "source_path": "historical-07/03_refined.json + historical-07/04_structured.json",
+      "sha256": "sha256:820547d6d45c87ec58506fdee985825ec11a62cd901c338f74cf7ea1e2f45b25",
+      "stage": "derived_response_table",
+      "provenance_kind": "derived_from_recorded_stage_artifact",
+      "source_uncertainty": "fixed payloads derived from frozen adjacent stage artifacts; not raw historical LLM recordings"
+    },
+    {
+      "fixture": "historical-08",
+      "path": "tests/replay/fixtures/historical-08/responses.json",
+      "source_path": "historical-08/03_refined.json + historical-08/04_structured.json",
+      "sha256": "sha256:6dd7f83fb4f0a51e2380bf5aa37f3d75794d2662493dbf9c75d0a81a8a550dbf",
+      "stage": "derived_response_table",
+      "provenance_kind": "derived_from_recorded_stage_artifact",
+      "source_uncertainty": "fixed payloads derived from frozen adjacent stage artifacts; not raw historical LLM recordings"
+    },
+    {
+      "fixture": "historical-09",
+      "path": "tests/replay/fixtures/historical-09/responses.json",
+      "source_path": "historical-09/03_refined.json + historical-09/04_structured.json",
+      "sha256": "sha256:d3fb69891368d171e0c2f8b889f7ab354fd9d756158efd7468990e533114bf98",
+      "stage": "derived_response_table",
+      "provenance_kind": "derived_from_recorded_stage_artifact",
+      "source_uncertainty": "fixed payloads derived from frozen adjacent stage artifacts; not raw historical LLM recordings"
+    },
+    {
+      "fixture": "approved-dependency-differences",
+      "path": "tests/replay/fixtures/approved_dependency_differences.json",
+      "source_path": "historical-01..historical-09/responses.json + actual old/V2 execution",
+      "sha256": "sha256:58dee2a66cb71873c825ff9d85f4e7cc6d3a8c9bdaafc9ab08a4d2dc82ba2bf2",
+      "stage": "dependency-diff-report",
+      "provenance_kind": "historical_stage_replay",
+      "source_uncertainty": "execution result derived from controlled replay"
+    }
+  ]
+}

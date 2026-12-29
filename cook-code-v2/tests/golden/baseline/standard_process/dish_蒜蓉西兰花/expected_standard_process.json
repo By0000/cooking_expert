@@ -1,0 +1,391 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_蒜蓉西兰花",
+  "recipe_name": "蒜蓉西兰花",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "蒜香"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "西兰花",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 40,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "小米辣",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "蚝油",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 30,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_蒜蓉西兰花",
+    "name": "蒜蓉西兰花",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_蒜蓉西兰花"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_蒜蓉西兰花_P1",
+        "name": "备菜",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "切配、焯水"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_蒜蓉西兰花_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_蒜蓉西兰花_P1_A0_Ss0",
+                "name": "西兰花剪小朵，泡盐水600s；烧开水至100℃，加盐和油，放入西兰花焯水60s，捞出沥干。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_蒜蓉西兰花_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "西兰花剪小朵，泡盐水600s；烧开水至100℃，加盐和油，放入西兰花焯水60s，捞出沥干。",
+                  "actions": [
+                    "剪朵",
+                    "焯水"
+                  ],
+                  "times": [
+                    "600s",
+                    "60s",
+                    "至100℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "西兰花",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "焯好的西兰花",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_蒜蓉西兰花_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_蒜蓉西兰花_P1_A0_Ss1",
+                "name": "蒜切末，小米辣切圈。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_蒜蓉西兰花_ph1_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "蒜切末，小米辣切圈。",
+                  "actions": [
+                    "切末",
+                    "切圈"
+                  ],
+                  "times": [],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "蒜",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "蒜末",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_蒜蓉西兰花_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_蒜蓉西兰花_P2",
+        "name": "烹调",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "爆香炒制、调味"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_蒜蓉西兰花_P2_A0",
+            "name": "炒制与调味",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_蒜蓉西兰花_P2_A0_Ss0",
+                "name": "锅内加25ml食用油，加热至160℃，放入蒜末和小米辣爆香30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_蒜蓉西兰花_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "锅内加25ml食用油，加热至160℃，放入蒜末和小米辣爆香30s。",
+                  "actions": [
+                    "加热",
+                    "爆香"
+                  ],
+                  "times": [
+                    "30s",
+                    "至160℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "食用油",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "爆香底料",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_蒜蓉西兰花_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_蒜蓉西兰花_P2_A0_Ss1",
+                "name": "加入西兰花，180℃翻炒60s，加入蚝油和糖，继续翻炒30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_蒜蓉西兰花_ph2_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "加入西兰花，180℃翻炒60s，加入蚝油和糖，继续翻炒30s。",
+                  "actions": [
+                    "翻炒",
+                    "调味"
+                  ],
+                  "times": [
+                    "60s",
+                    "30s",
+                    "至180℃"
+                  ],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "焯好的西兰花",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "蒜蓉西兰花",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_蒜蓉西兰花_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_蒜蓉西兰花_P3",
+        "name": "美化",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_蒜蓉西兰花_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_蒜蓉西兰花_P3_A0_Ss0",
+                "name": "装盘。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_蒜蓉西兰花_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "装盘。",
+                  "actions": [
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "蒜蓉西兰花",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "蒜蓉西兰花成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_蒜蓉西兰花_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

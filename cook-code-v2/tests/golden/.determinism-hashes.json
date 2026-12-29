@@ -1,0 +1,237 @@
+{
+  "dish_冬笋炒肉丝": {
+    "first_sha256": "41d6929f187e618945f4abca8e84e68a4f50994cee3ee865a9721e18aad7524c",
+    "second_sha256": "41d6929f187e618945f4abca8e84e68a4f50994cee3ee865a9721e18aad7524c",
+    "equal": true
+  },
+  "dish_地三鲜": {
+    "first_sha256": "b9d49a0926b89c224a8c33e1562de8ea8eb50d21a5d46835f84f16a59dfc9718",
+    "second_sha256": "b9d49a0926b89c224a8c33e1562de8ea8eb50d21a5d46835f84f16a59dfc9718",
+    "equal": true
+  },
+  "dish_干煸豆角": {
+    "first_sha256": "a7575a8dc5a3bfbf676e89059d6296ff2c4f33bde131551bad41d0582b08caf1",
+    "second_sha256": "a7575a8dc5a3bfbf676e89059d6296ff2c4f33bde131551bad41d0582b08caf1",
+    "equal": true
+  },
+  "dish_干豆角炒腊肉": {
+    "first_sha256": "97f076d41acc5a7aee2887bef18b5bfddb2644c949e6c10383f3dd4e2d800901",
+    "second_sha256": "97f076d41acc5a7aee2887bef18b5bfddb2644c949e6c10383f3dd4e2d800901",
+    "equal": true
+  },
+  "dish_手撕包菜": {
+    "first_sha256": "2034b2876073359e1b7ee6f36c6bfdce4d2ac742c5a9b24046b1243f533bd753",
+    "second_sha256": "2034b2876073359e1b7ee6f36c6bfdce4d2ac742c5a9b24046b1243f533bd753",
+    "equal": true
+  },
+  "dish_泡椒猪皮": {
+    "first_sha256": "1aaa97d28dd463c3a931496447357b19d7ccc17280a2526a6906b110d484fe72",
+    "second_sha256": "1aaa97d28dd463c3a931496447357b19d7ccc17280a2526a6906b110d484fe72",
+    "equal": true
+  },
+  "dish_洋葱炒肉片": {
+    "first_sha256": "9ff5327f6622c4c935b25a30d8343517ba8029683484c015b2f467253d9c16fe",
+    "second_sha256": "9ff5327f6622c4c935b25a30d8343517ba8029683484c015b2f467253d9c16fe",
+    "equal": true
+  },
+  "dish_清炒小菜": {
+    "first_sha256": "1f4a526e117e0df663658f9382b74a7c54b726e12104b3d2afd5fd3d89c2cff2",
+    "second_sha256": "1f4a526e117e0df663658f9382b74a7c54b726e12104b3d2afd5fd3d89c2cff2",
+    "equal": true
+  },
+  "dish_清炒山药": {
+    "first_sha256": "59b4006690a7b09083db46671a54a47f9d0af4f3ea910e26a2d8def953f0cd8d",
+    "second_sha256": "59b4006690a7b09083db46671a54a47f9d0af4f3ea910e26a2d8def953f0cd8d",
+    "equal": true
+  },
+  "dish_清炒时蔬": {
+    "first_sha256": "ce84e0a7020eb403dcfc995e0bbf5edc87af700efd07d4ce8b96c4ba39f4b5f7",
+    "second_sha256": "ce84e0a7020eb403dcfc995e0bbf5edc87af700efd07d4ce8b96c4ba39f4b5f7",
+    "equal": true
+  },
+  "dish_清炒油麦菜": {
+    "first_sha256": "f8186908a8e49e38da811cc6e0da875271d3d630165216b255005039ac937aad",
+    "second_sha256": "f8186908a8e49e38da811cc6e0da875271d3d630165216b255005039ac937aad",
+    "equal": true
+  },
+  "dish_清炒西兰花": {
+    "first_sha256": "bc6c082c39fc789e07cbddafe583ae87e2a0220b132f44f9eba73705dd097ea8",
+    "second_sha256": "bc6c082c39fc789e07cbddafe583ae87e2a0220b132f44f9eba73705dd097ea8",
+    "equal": true
+  },
+  "dish_白灼生菜": {
+    "first_sha256": "719d377317ad26b1be6465463d32a7552c458311c9242eaeae1dac1e457d1d58",
+    "second_sha256": "719d377317ad26b1be6465463d32a7552c458311c9242eaeae1dac1e457d1d58",
+    "equal": true
+  },
+  "dish_笋尖炒肉": {
+    "first_sha256": "99c3b3228e202d288de764db31dc43d877d1745803077e1911dc5978e0da5b39",
+    "second_sha256": "99c3b3228e202d288de764db31dc43d877d1745803077e1911dc5978e0da5b39",
+    "equal": true
+  },
+  "dish_芹菜炒肉丝": {
+    "first_sha256": "70d0d40241fa9c06a67626ff0a62e903bc22555be86b7b57193d4b20e69c9070",
+    "second_sha256": "70d0d40241fa9c06a67626ff0a62e903bc22555be86b7b57193d4b20e69c9070",
+    "equal": true
+  },
+  "dish_茭白丝炒肉丝": {
+    "first_sha256": "f6c5a5de64a5069b26e74f46aa448af0bdfa67945892c8b8d8850c6bfa0ecd27",
+    "second_sha256": "f6c5a5de64a5069b26e74f46aa448af0bdfa67945892c8b8d8850c6bfa0ecd27",
+    "equal": true
+  },
+  "dish_荷兰豆炒腊肉": {
+    "first_sha256": "5e8b9e325b750dc5627ec0100f42b2ef591793978ac1c868bbf52f827920d558",
+    "second_sha256": "5e8b9e325b750dc5627ec0100f42b2ef591793978ac1c868bbf52f827920d558",
+    "equal": true
+  },
+  "dish_蒜苗炒腊肉": {
+    "first_sha256": "d59e2bf05e92ab997095d10cbc46bfd32846d4a0c425cd34e71099104c2291b2",
+    "second_sha256": "d59e2bf05e92ab997095d10cbc46bfd32846d4a0c425cd34e71099104c2291b2",
+    "equal": true
+  },
+  "dish_蒜蓉上海青": {
+    "first_sha256": "e5e6546eb6bd6aea2beba226e92b4ded39ae8063dd7906b0fa909187066e9fe3",
+    "second_sha256": "e5e6546eb6bd6aea2beba226e92b4ded39ae8063dd7906b0fa909187066e9fe3",
+    "equal": true
+  },
+  "dish_蒜蓉空心菜": {
+    "first_sha256": "712f3ea4139f90c25a9f5ccac2c00b57deb9978d1bc73e4df4cf5dfa452a7657",
+    "second_sha256": "712f3ea4139f90c25a9f5ccac2c00b57deb9978d1bc73e4df4cf5dfa452a7657",
+    "equal": true
+  },
+  "dish_蒜蓉西兰花": {
+    "first_sha256": "b2bab2ff139487819beb6b36a7b8d0cbbb70fd85bccf6e2b116fe6f35ca5b377",
+    "second_sha256": "b2bab2ff139487819beb6b36a7b8d0cbbb70fd85bccf6e2b116fe6f35ca5b377",
+    "equal": true
+  },
+  "dish_蚝油包生菜": {
+    "first_sha256": "79c1816aa834f7ed4e85d2bcc5ec43bc6a2155b7130b735dab13064e94680eee",
+    "second_sha256": "79c1816aa834f7ed4e85d2bcc5ec43bc6a2155b7130b735dab13064e94680eee",
+    "equal": true
+  },
+  "dish_西红柿炒土豆片": {
+    "first_sha256": "324d64ae3206e1a052166a31d43b3c4598838e9bb2a93cf880c3a9fca67e607f",
+    "second_sha256": "324d64ae3206e1a052166a31d43b3c4598838e9bb2a93cf880c3a9fca67e607f",
+    "equal": true
+  },
+  "dish_酱爆茄子": {
+    "first_sha256": "c457d7d4fda450321ba3e3b8c80a0d11e7e453d0b7cf85788be8d93b4f2d3c3c",
+    "second_sha256": "c457d7d4fda450321ba3e3b8c80a0d11e7e453d0b7cf85788be8d93b4f2d3c3c",
+    "equal": true
+  },
+  "dish_酸辣土豆肉丝": {
+    "first_sha256": "1e5a806f0526b659b35e6595d9f0a7903d4ca1d2a6ab6d5ef1b1f6ca544268d9",
+    "second_sha256": "1e5a806f0526b659b35e6595d9f0a7903d4ca1d2a6ab6d5ef1b1f6ca544268d9",
+    "equal": true
+  },
+  "dish_醋溜图土豆丝": {
+    "first_sha256": "0ba1d88c49da6427d2b8071c3c8b8f50465a15de289e8b82cf55288623c38455",
+    "second_sha256": "0ba1d88c49da6427d2b8071c3c8b8f50465a15de289e8b82cf55288623c38455",
+    "equal": true
+  },
+  "dish_青椒炒土豆片": {
+    "first_sha256": "38a2cbf0959063a7f4aae9bce6a4e98a3d389ca6bef5787e1d649df45a0ec396",
+    "second_sha256": "38a2cbf0959063a7f4aae9bce6a4e98a3d389ca6bef5787e1d649df45a0ec396",
+    "equal": true
+  },
+  "dish_青椒炒肉丝": {
+    "first_sha256": "0cf82e52852bae6e779ad12db67113fd382e6ba46eedaab18e2adee73bf7bee8",
+    "second_sha256": "0cf82e52852bae6e779ad12db67113fd382e6ba46eedaab18e2adee73bf7bee8",
+    "equal": true
+  },
+  "dish_鱼香茄子": {
+    "first_sha256": "f592290835a185c234d95b69e576da4f0eaffd41344cced9a1f78d95251c082c",
+    "second_sha256": "f592290835a185c234d95b69e576da4f0eaffd41344cced9a1f78d95251c082c",
+    "equal": true
+  },
+  "dish_黑木耳炒山药": {
+    "first_sha256": "50c04bc32d1a9d36292b20bc3bf00b45dc7a3bc0c1b80cca39854521331a9924",
+    "second_sha256": "50c04bc32d1a9d36292b20bc3bf00b45dc7a3bc0c1b80cca39854521331a9924",
+    "equal": true
+  },
+  "dish_南瓜粉蒸排骨": {
+    "first_sha256": "8ca26fd6f151e0df2a3b71e9df5f8a7cbac36d773f6863853f209e1208101ae5",
+    "second_sha256": "8ca26fd6f151e0df2a3b71e9df5f8a7cbac36d773f6863853f209e1208101ae5",
+    "equal": true
+  },
+  "dish_发酵酸奶": {
+    "first_sha256": "05b1d134ee7d301c92217e3dd9ded3dc5c4fbb437858a65695f306164f207a62",
+    "second_sha256": "05b1d134ee7d301c92217e3dd9ded3dc5c4fbb437858a65695f306164f207a62",
+    "equal": true
+  },
+  "dish_吉祥如意八宝饭": {
+    "first_sha256": "87aefe2dda7340079e8ab87ead5021ffe6ecb97f76e3da50a00a3f126047fceb",
+    "second_sha256": "87aefe2dda7340079e8ab87ead5021ffe6ecb97f76e3da50a00a3f126047fceb",
+    "equal": true
+  },
+  "dish_和风柚子酱烧鲷鱼": {
+    "first_sha256": "4c5933069d287ad3c84d9ba6d408d5db8bba9fda696d2a4f88fc1a8d82a47f7b",
+    "second_sha256": "4c5933069d287ad3c84d9ba6d408d5db8bba9fda696d2a4f88fc1a8d82a47f7b",
+    "equal": true
+  },
+  "dish_川味烤鱼": {
+    "first_sha256": "200c1f13c0d14c5aecd724796d4421d68045edf116ecd549cf58c61a9fcb94ac",
+    "second_sha256": "200c1f13c0d14c5aecd724796d4421d68045edf116ecd549cf58c61a9fcb94ac",
+    "equal": true
+  },
+  "dish_意大利水果派": {
+    "first_sha256": "d331c562c760bc6faa6335623875b4560e3e4ac15983fa0f50fc0d5a24d95c03",
+    "second_sha256": "d331c562c760bc6faa6335623875b4560e3e4ac15983fa0f50fc0d5a24d95c03",
+    "equal": true
+  },
+  "dish_枸杞百合蒸鸡": {
+    "first_sha256": "e46ab9e9543e8baed9b2905e9a03c3b0073c27ac4567ece163eefbcf781a3a14",
+    "second_sha256": "e46ab9e9543e8baed9b2905e9a03c3b0073c27ac4567ece163eefbcf781a3a14",
+    "equal": true
+  },
+  "dish_桃胶雪燕糖水": {
+    "first_sha256": "96475e7762ec179feb9303176c0c37d074ce676c8b0cf68e021112d2fc307eb3",
+    "second_sha256": "96475e7762ec179feb9303176c0c37d074ce676c8b0cf68e021112d2fc307eb3",
+    "equal": true
+  },
+  "dish_港式菠萝包": {
+    "first_sha256": "b495e9159546f5ec6497d9ae1620ced51457702d86f114bbe6af09826c503197",
+    "second_sha256": "b495e9159546f5ec6497d9ae1620ced51457702d86f114bbe6af09826c503197",
+    "equal": true
+  },
+  "dish_烤秋刀鱼": {
+    "first_sha256": "1e06972a363bccc99d60d3a6a83d05e5f986b4c9784845ec93a8acdeacaf61d9",
+    "second_sha256": "1e06972a363bccc99d60d3a6a83d05e5f986b4c9784845ec93a8acdeacaf61d9",
+    "equal": true
+  },
+  "dish_焗口蘑配鱼子酱": {
+    "first_sha256": "cd3893a5297087132b64195140a58ee0c8886853fc63e9764c1b384e415b4399",
+    "second_sha256": "cd3893a5297087132b64195140a58ee0c8886853fc63e9764c1b384e415b4399",
+    "equal": true
+  },
+  "dish_糟卤鸭": {
+    "first_sha256": "6306650323dfbfe8d2fbe273419315ebdd4c51ed4df4c7a28106d4016c2dd935",
+    "second_sha256": "6306650323dfbfe8d2fbe273419315ebdd4c51ed4df4c7a28106d4016c2dd935",
+    "equal": true
+  },
+  "dish_脆皮乳鸽": {
+    "first_sha256": "00f8636de62c83f13f2da838e944095d864dd262257ed48c8cc41c32f1fbdf72",
+    "second_sha256": "00f8636de62c83f13f2da838e944095d864dd262257ed48c8cc41c32f1fbdf72",
+    "equal": true
+  },
+  "dish_芝士虾仁披萨": {
+    "first_sha256": "8584d43b7f538361e0d5576fedaa377d656d61c4eb9fc5b1067d132db5871a97",
+    "second_sha256": "8584d43b7f538361e0d5576fedaa377d656d61c4eb9fc5b1067d132db5871a97",
+    "equal": true
+  },
+  "dish_花旗参炖鸡汤": {
+    "first_sha256": "d005f53b02f7ec7b7d31037d627e944869dc552ea8b5f6c06ef5cf9569351916",
+    "second_sha256": "d005f53b02f7ec7b7d31037d627e944869dc552ea8b5f6c06ef5cf9569351916",
+    "equal": true
+  },
+  "dish_苹果烤猪排": {
+    "first_sha256": "49c98396fc8b8430a8c0e89c955ffbb4a5a21b1111b0cacbad099964bbc53327",
+    "second_sha256": "49c98396fc8b8430a8c0e89c955ffbb4a5a21b1111b0cacbad099964bbc53327",
+    "equal": true
+  },
+  "dish_鸡头米浓汤烩羊肚菌": {
+    "first_sha256": "ce5798f4b3134a223632bb1ebd620d6d6f5745d7469534843d7604619a5130da",
+    "second_sha256": "ce5798f4b3134a223632bb1ebd620d6d6f5745d7469534843d7604619a5130da",
+    "equal": true
+  }
+}

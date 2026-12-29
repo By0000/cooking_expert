@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cooking-v2"
+version = "0.1.0"
+description = "Cooking V2 foundation and asset contracts"
+requires-python = ">=3.11"
+dependencies = ["httpx>=0.25", "jsonschema>=4", "fastapi>=0.110", "uvicorn>=0.29", "pydantic>=2"]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+graph = ["neo4j>=5,<6"]
+
+[project.scripts]
+cooking-api = "apps.api.main:main"
+cooking-ops = "apps.ops.main:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"cooking.compiler" = ["prompts/*.md"]
+"cooking.process" = ["prompts/*.md"]
+"cooking.cdm" = ["schemas/*.json"]
+"cooking.devices" = ["schemas/*.json"]
+"cooking.infra.registry" = ["schema.sql"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+markers = [
+  "replay: controlled GM-01b differential replay evidence",
+  "evidence_encoder: validates the framework-independent SSE encoder only",
+  "evidence_compiler_integration: validates SSE events driven by the real Compiler pipeline with fake providers",
+]

@@ -1,0 +1,381 @@
+{
+  "count": 47,
+  "dishes": [
+    {
+      "dish_id": "dish_冬笋炒肉丝",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_冬笋炒肉丝_graph.json",
+      "source_graph_sha256": "609083adfb6d77c1f8e733aa2e1457824abb3901ab4123ce934bfe031299cbdc"
+    },
+    {
+      "dish_id": "dish_地三鲜",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_地三鲜_graph.json",
+      "source_graph_sha256": "69372f8ec06208d9f86735a95f79edbb5e3b7aad9751b93c67488cdb5e97470c"
+    },
+    {
+      "dish_id": "dish_干煸豆角",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_干煸豆角_graph.json",
+      "source_graph_sha256": "8066e92c5a075e184675b2f044d36c98539875931fa2b19052ebfb7061430c0a"
+    },
+    {
+      "dish_id": "dish_干豆角炒腊肉",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_干豆角炒腊肉_graph.json",
+      "source_graph_sha256": "e027a6ee3f888706afd782637cc9a129b37f2d0ec595733213b101b9e5375672"
+    },
+    {
+      "dish_id": "dish_手撕包菜",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_手撕包菜_graph.json",
+      "source_graph_sha256": "f7384f6037bbb807acf4e5ec25d6fb49079c00134b34f66716aec44524e3022f"
+    },
+    {
+      "dish_id": "dish_泡椒猪皮",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_泡椒猪皮_graph.json",
+      "source_graph_sha256": "bede5166bb6639c16827a8379ebe93faed9e4f66587236082792e4c74ea0d812"
+    },
+    {
+      "dish_id": "dish_洋葱炒肉片",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_洋葱炒肉片_graph.json",
+      "source_graph_sha256": "99aab30606e5a4b1628a1ece6e77d0530368ea17e1f87dd90f657c2d358ee600"
+    },
+    {
+      "dish_id": "dish_清炒小菜",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_清炒小菜_graph.json",
+      "source_graph_sha256": "9420222e6bec4a0fbe889e2dbbac6ca84dbd1b224e4af5362c7c074b376bbbe0"
+    },
+    {
+      "dish_id": "dish_清炒山药",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_清炒山药_graph.json",
+      "source_graph_sha256": "9790ed1fe24f94466a23c14efa30930bb7fe4859c17f01fabd9fae6d3a6730df"
+    },
+    {
+      "dish_id": "dish_清炒时蔬",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_清炒时蔬_graph.json",
+      "source_graph_sha256": "b75e1f06bd8745e6f27ddb3565a61dc3c9fa15704ebe4984795c29e7ea73ae2d"
+    },
+    {
+      "dish_id": "dish_清炒油麦菜",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_清炒油麦菜_graph.json",
+      "source_graph_sha256": "9b265757b31620739db9703efa7c94c7a9839befa975ffe1eafa6275782227ee"
+    },
+    {
+      "dish_id": "dish_清炒西兰花",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_清炒西兰花_graph.json",
+      "source_graph_sha256": "3170063b4b202828270b488b0cc63230fd914b42331ddadb5326f7d882e80d51"
+    },
+    {
+      "dish_id": "dish_白灼生菜",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_白灼生菜_graph.json",
+      "source_graph_sha256": "b78acc4864a6efacb31d58e8e4ce34fa52bcbd61825103e5a8493014470f2985"
+    },
+    {
+      "dish_id": "dish_笋尖炒肉",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_笋尖炒肉_graph.json",
+      "source_graph_sha256": "0e102cf321b7e2678f3df0b965bcce60b974554be389ce5e8109770f61a14fad"
+    },
+    {
+      "dish_id": "dish_芹菜炒肉丝",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_芹菜炒肉丝_graph.json",
+      "source_graph_sha256": "796878ec9fdeecb94905c5cfe6c6aa42d22df9dfc41d26132d9bac562bd65ead"
+    },
+    {
+      "dish_id": "dish_茭白丝炒肉丝",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_茭白丝炒肉丝_graph.json",
+      "source_graph_sha256": "38c6513c3f6adf39f0e7d98574b39f1002702e0cc2b5fea7d44205bf83eba1e6"
+    },
+    {
+      "dish_id": "dish_荷兰豆炒腊肉",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_荷兰豆炒腊肉_graph.json",
+      "source_graph_sha256": "e93b19958b31ad4ce6a69fa0a42ca817c40a617674cac0340d56414b3d9c9859"
+    },
+    {
+      "dish_id": "dish_蒜苗炒腊肉",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_蒜苗炒腊肉_graph.json",
+      "source_graph_sha256": "44773894527a92c1d8e0d287f8c587a7e08a0000b51f69c5848f020cac54f1b4"
+    },
+    {
+      "dish_id": "dish_蒜蓉上海青",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_蒜蓉上海青_graph.json",
+      "source_graph_sha256": "f9a13265e94e8b91f08a0ff020c3ee4016d15816c960c4057698d06b4f8fd938"
+    },
+    {
+      "dish_id": "dish_蒜蓉空心菜",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_蒜蓉空心菜_graph.json",
+      "source_graph_sha256": "df8f487356eb51a0c2b799f5f3c159e46756ac8e9e13d4d4b27b986ec566482e"
+    },
+    {
+      "dish_id": "dish_蒜蓉西兰花",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_蒜蓉西兰花_graph.json",
+      "source_graph_sha256": "296623b4de2e3127fab374079b228133893062bf9ddabbbf32b50f3e228c4d5b"
+    },
+    {
+      "dish_id": "dish_蚝油包生菜",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_蚝油包生菜_graph.json",
+      "source_graph_sha256": "5fa38f3cf0a6ee941600398cba91710881201dd93c0001bb85b90fd8e9fab3f3"
+    },
+    {
+      "dish_id": "dish_西红柿炒土豆片",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_西红柿炒土豆片_graph.json",
+      "source_graph_sha256": "85c8b1bd296b27af4ac027e530cdbcdec7d34cce3ee3cef6a28a98d99044b216"
+    },
+    {
+      "dish_id": "dish_酱爆茄子",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_酱爆茄子_graph.json",
+      "source_graph_sha256": "7ba2f100fc23625b145bf40e01918eac333b1a09b49719508d67044825d05c63"
+    },
+    {
+      "dish_id": "dish_酸辣土豆肉丝",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_酸辣土豆肉丝_graph.json",
+      "source_graph_sha256": "50a8ab39fdfb8352b323ae70ac2841c0d6cb177ca965986089e7a6e35363ca6d"
+    },
+    {
+      "dish_id": "dish_醋溜图土豆丝",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_醋溜图土豆丝_graph.json",
+      "source_graph_sha256": "97e0b26c6b1a59bb2df769aee02556f1684d08d911540989ccdea72e44b71172"
+    },
+    {
+      "dish_id": "dish_青椒炒土豆片",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_青椒炒土豆片_graph.json",
+      "source_graph_sha256": "6fb97f640b23da0692f90ba4c6676daba2350d4d45c7aa35e86938ac17c09bee"
+    },
+    {
+      "dish_id": "dish_青椒炒肉丝",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_青椒炒肉丝_graph.json",
+      "source_graph_sha256": "bc664303ddc4bed40087051adc1f045e0fefb5282527e858d472561262b0fe4f"
+    },
+    {
+      "dish_id": "dish_鱼香茄子",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_鱼香茄子_graph.json",
+      "source_graph_sha256": "9b1c7ee4fe5a7fc9ef56ff3ef58bb8c10152c999edacda27bdda7f5c061f7070"
+    },
+    {
+      "dish_id": "dish_黑木耳炒山药",
+      "devices": [
+        "btbu"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_黑木耳炒山药_graph.json",
+      "source_graph_sha256": "91703d532251aa8a9f5d1359c2f404d65c6ba2a558cf5944a64bd2f9979d724b"
+    },
+    {
+      "dish_id": "dish_南瓜粉蒸排骨",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_南瓜粉蒸排骨_graph.json",
+      "source_graph_sha256": "83e361cbf50e030168dcb235ca5fb2b916538c06d840f19619aa5a31ec827d07"
+    },
+    {
+      "dish_id": "dish_发酵酸奶",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_发酵酸奶_graph.json",
+      "source_graph_sha256": "34a5e01fd786376f6029d4046ef81e0443e662369c480142b9d302cb28997caf"
+    },
+    {
+      "dish_id": "dish_吉祥如意八宝饭",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_吉祥如意八宝饭_graph.json",
+      "source_graph_sha256": "b6a76a5e971cf20321b1f74b712aec4f9b1b72d26f208a51b57e449f71fe54ae"
+    },
+    {
+      "dish_id": "dish_和风柚子酱烧鲷鱼",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_和风柚子酱烧鲷鱼_graph.json",
+      "source_graph_sha256": "3c04f8a94357d07975cf8d26b2f5e8fb091dec30382860c4c850d17d6335687f"
+    },
+    {
+      "dish_id": "dish_川味烤鱼",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_川味烤鱼_graph.json",
+      "source_graph_sha256": "4be74fd7776e84c6a51f671eb9fe62d70341a1e7696c4fb33810d00464d3902a"
+    },
+    {
+      "dish_id": "dish_意大利水果派",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_意大利水果派_graph.json",
+      "source_graph_sha256": "f10b843d917b5b588ead20c2a00962c3d69e02f4dddb729fc3369daa1939ec48"
+    },
+    {
+      "dish_id": "dish_枸杞百合蒸鸡",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_枸杞百合蒸鸡_graph.json",
+      "source_graph_sha256": "cff8921a2e7cd3ee60dc8ce0c35182231fe55f69f180269ec4bf6edc0f374aa8"
+    },
+    {
+      "dish_id": "dish_桃胶雪燕糖水",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_桃胶雪燕糖水_graph.json",
+      "source_graph_sha256": "839f29518f774277afaeafa6de4f72bbb78f10fe06a0242a124d5a529971481f"
+    },
+    {
+      "dish_id": "dish_港式菠萝包",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_港式菠萝包_graph.json",
+      "source_graph_sha256": "85036131c2ebf7366ae95f17b02cb73583582455d96f6b19625827aa04ec73e2"
+    },
+    {
+      "dish_id": "dish_烤秋刀鱼",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_烤秋刀鱼_graph.json",
+      "source_graph_sha256": "fad67ffad6959c8dd0a4750bf4898f096332b711d345f9e3173a7f968af6afe9"
+    },
+    {
+      "dish_id": "dish_焗口蘑配鱼子酱",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_焗口蘑配鱼子酱_graph.json",
+      "source_graph_sha256": "b917ce9f8ed52cafea08807f6d00b49b641a20543ca42179bfebc5cd5e1e7967"
+    },
+    {
+      "dish_id": "dish_糟卤鸭",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_糟卤鸭_graph.json",
+      "source_graph_sha256": "de0209d2a413768c50790e8900ff361e420fe990cab6295baf921bb56ca575d7"
+    },
+    {
+      "dish_id": "dish_脆皮乳鸽",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_脆皮乳鸽_graph.json",
+      "source_graph_sha256": "1316f6bed39eddedd83854b4c045215101989751ae1066dec66dfc406deddc04"
+    },
+    {
+      "dish_id": "dish_芝士虾仁披萨",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_芝士虾仁披萨_graph.json",
+      "source_graph_sha256": "151a813e7f192851ac07dab6b7260a5b4a13103a7502d4f269363f5d71fb9bdb"
+    },
+    {
+      "dish_id": "dish_花旗参炖鸡汤",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_花旗参炖鸡汤_graph.json",
+      "source_graph_sha256": "23ee1a6da55d2241deba6d0345440ba0064bb4db5937d866e573197753da5579"
+    },
+    {
+      "dish_id": "dish_苹果烤猪排",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_苹果烤猪排_graph.json",
+      "source_graph_sha256": "993e73d68de9a92c4938d6c802e6e578e5976d149493c0103e0781e0e652bcce"
+    },
+    {
+      "dish_id": "dish_鸡头米浓汤烩羊肚菌",
+      "devices": [
+        "midea"
+      ],
+      "source_graph": "20260707-cooking-v3/Auto_Recipe/data/output/dish_鸡头米浓汤烩羊肚菌_graph.json",
+      "source_graph_sha256": "91f139ec583431a2eb8a15d3d8576d1974ea895fc79a4df5f27a7cfc561f34b2"
+    }
+  ]
+}

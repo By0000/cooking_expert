@@ -1,0 +1,36 @@
+{
+  "fixture_id": "gm-02/dish_发酵酸奶",
+  "source_graph": {
+    "path": "source_graph.json",
+    "sha256": "34a5e01fd786376f6029d4046ef81e0443e662369c480142b9d302cb28997caf",
+    "bytes": 3471
+  },
+  "expected": {
+    "path": "expected_standard_process.json",
+    "sha256": "05b1d134ee7d301c92217e3dd9ded3dc5c4fbb437858a65695f306164f207a62"
+  },
+  "schema_version": "V1.2",
+  "generator": {
+    "module": "standard_process.builder",
+    "entry": "build_skeleton",
+    "code_commit": "1ab9820f3c4a076138c95c8bfb3c6e621d38ac5b",
+    "code_source": "stash@{0}^3",
+    "generator_file_sha256": "51e8d61cf57780ffc5fd363eac285399622addcfe41df7f4a141721ce49c60e4",
+    "dirty": false
+  },
+  "generation_mode": "no-llm",
+  "llm_enabled": false,
+  "determinism": {
+    "first_sha256": "05b1d134ee7d301c92217e3dd9ded3dc5c4fbb437858a65695f306164f207a62",
+    "second_sha256": "05b1d134ee7d301c92217e3dd9ded3dc5c4fbb437858a65695f306164f207a62",
+    "equal": true
+  },
+  "config": {
+    "config_file": "20260707-cooking-v3/Auto_Recipe/config/config.json",
+    "config_file_sha256": "72f1612ec099bbc05f0a9194e79c8b45c8df9ba645f11c7bf6e40c77e69deab1",
+    "pipeline_section_sha256": "b61f54e1c101e51e6552924457d7ace58be064bcf7db282e0fbd72ac1a195273"
+  },
+  "source_graph_ref_literal": "dish_发酵酸奶_graph.json",
+  "frozen_at": "2026-12-02T21:48:29+08:00",
+  "frozen_by": "codex/v2-0"
+}

@@ -1,0 +1,461 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_地三鲜",
+  "recipe_name": "地三鲜",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "东北菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "茄子",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "青椒",
+      "amount": 80,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "水淀粉",
+      "amount": 50,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "鸡精",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_地三鲜",
+    "name": "地三鲜",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_地三鲜"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_地三鲜_P1",
+        "name": "备菜",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "切配"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_地三鲜_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_地三鲜_P1_A0_Ss0",
+                "name": "茄子切滚刀块，青椒切块，土豆切厚片。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_地三鲜_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "茄子切滚刀块，青椒切块，土豆切厚片。",
+                  "actions": [
+                    "切块",
+                    "切片"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "茄子",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "茄块",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_地三鲜_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_地三鲜_P2",
+        "name": "烹调",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "煎制、焖炒、勾芡"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_地三鲜_P2_A0",
+            "name": "炒制与调味",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_地三鲜_P2_A0_Ss0",
+                "name": "锅中加热15ml油至180℃，放入茄子、土豆、青椒煎120s，捞出备用。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_地三鲜_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "锅中加热15ml油至180℃，放入茄子、土豆、青椒煎120s，捞出备用。",
+                  "actions": [
+                    "加热",
+                    "煎"
+                  ],
+                  "times": [
+                    "120s",
+                    "至180℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "茄块",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "煎好的蔬菜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_地三鲜_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_地三鲜_P2_A0_Ss1",
+                "name": "锅中留10ml底油至200℃，倒入煎好的蔬菜快速翻炒30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_地三鲜_ph2_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "锅中留10ml底油至200℃，倒入煎好的蔬菜快速翻炒30s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "30s",
+                    "至200℃"
+                  ],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "煎好的蔬菜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "翻炒的蔬菜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_地三鲜_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_地三鲜_P2_A0_Ss2",
+                "name": "加入30ml水，焖60s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_地三鲜_ph2_ab0/s2"
+                },
+                "params": {
+                  "step_id": "s2",
+                  "name": "加入30ml水，焖60s。",
+                  "actions": [
+                    "焖"
+                  ],
+                  "times": [
+                    "60s"
+                  ],
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "inputs": {
+                  "name": "水",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "焖的蔬菜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_地三鲜_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_地三鲜_P2_A0_Ss3",
+                "name": "加入盐、鸡精，翻炒均匀。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_地三鲜_ph2_ab0/s3"
+                },
+                "params": {
+                  "step_id": "s3",
+                  "name": "加入盐、鸡精，翻炒均匀。",
+                  "actions": [
+                    "调味",
+                    "翻炒"
+                  ],
+                  "times": [],
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "inputs": {
+                  "name": "盐",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "调味的蔬菜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_地三鲜_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_地三鲜_P2_A0_Ss4",
+                "name": "倒入水淀粉，翻炒至汤汁浓稠，出锅。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_地三鲜_ph2_ab0/s4"
+                },
+                "params": {
+                  "step_id": "s4",
+                  "name": "倒入水淀粉，翻炒至汤汁浓稠，出锅。",
+                  "actions": [
+                    "勾芡",
+                    "翻炒",
+                    "出锅"
+                  ],
+                  "times": [],
+                  "depends_on": [
+                    "s3"
+                  ]
+                },
+                "inputs": {
+                  "name": "水淀粉",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "地三鲜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_地三鲜_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s3"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_地三鲜_P3",
+        "name": "美化",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_地三鲜_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_地三鲜_P3_A0_Ss0",
+                "name": "装盘。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_地三鲜_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "装盘。",
+                  "actions": [
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "地三鲜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "地三鲜成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_地三鲜_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

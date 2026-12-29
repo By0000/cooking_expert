@@ -1,0 +1,210 @@
+{
+  "dish": {
+    "dish_id": "dish_酱爆茄子",
+    "name": "酱爆茄子"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "长茄子",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "黄豆酱",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "大葱",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 500,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "酱香"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "切块、腌制、炸制"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "炒酱、合炒"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_酱爆茄子_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "茄子切滚刀块，加盐拌匀，静置600s，沥出黑水；用厨房纸巾擦干水分。",
+        "actions": [
+          "切块",
+          "腌制"
+        ],
+        "times": [
+          "600s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "长茄子",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "腌好的茄块",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_酱爆茄子_ph1_ab0"
+        }
+      }
+    ],
+    "dish_酱爆茄子_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "油温180℃，放入茄子炸90s，捞出沥油。",
+        "actions": [
+          "加热",
+          "炸"
+        ],
+        "times": [
+          "90s",
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "腌好的茄块",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炸好的茄块",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_酱爆茄子_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "平底锅加15ml油，油温120℃，放入葱丝煸炒30s，加入黄豆酱翻炒10s，倒入炸好的茄子，大火翻炒30s后出锅。",
+        "actions": [
+          "加热",
+          "煸炒",
+          "翻炒",
+          "出锅"
+        ],
+        "times": [
+          "30s",
+          "10s",
+          "30s",
+          "至120℃"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "大葱",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "酱爆茄子",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_酱爆茄子_ph2_ab0"
+        }
+      }
+    ],
+    "dish_酱爆茄子_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "酱爆茄子",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "酱爆茄子成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_酱爆茄子_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

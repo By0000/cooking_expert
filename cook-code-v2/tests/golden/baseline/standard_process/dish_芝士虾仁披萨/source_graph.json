@@ -1,0 +1,269 @@
+{
+  "dish": {
+    "dish_id": "dish_芝士虾仁披萨",
+    "name": "芝士虾仁披萨"
+  },
+  "device_type": "steam_roast",
+  "ingredients": [
+    {
+      "name": "高筋面粉",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "甜椒",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "培根",
+      "amount": 60,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "芝士条",
+      "amount": 120,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "虾仁",
+      "amount": 180,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "洋葱",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "帕玛森干酪番茄酱",
+      "amount": 150,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "大蒜粉",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "马苏里拉奶酪丝",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "帕玛森芝士粉",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "水",
+      "amount": 110,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "橄榄油",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡椒粉",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "干酵母粉",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "智能餐厅"
+    },
+    {
+      "dimension": "技法",
+      "value": "烤"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸香"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备料",
+      "ord": 1,
+      "description": "揉面发酵、备料"
+    },
+    {
+      "name": "烹饪",
+      "ord": 2,
+      "description": "预热与烘烤"
+    },
+    {
+      "name": "出品",
+      "ord": 3,
+      "description": "切块装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "预热"
+      },
+      {
+        "name": "主烹饪"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_芝士虾仁披萨_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "高筋面粉、干酵母、盐、糖、水、橄榄油揉成面团，38℃发酵45分钟至2倍大；虾仁加胡椒粉腌10分钟，洋葱甜椒切小块，培根切片，番茄酱加大蒜粉调成蒜味酱。",
+        "actions": [
+          "揉面",
+          "发酵",
+          "腌制"
+        ],
+        "times": [
+          "45分钟",
+          "至38℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "高筋面粉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "披萨饼坯与配料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_芝士虾仁披萨_ph1_ab0"
+        }
+      }
+    ],
+    "dish_芝士虾仁披萨_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "蒸烤箱启动【芝士虾仁披萨】菜单，190℃开始预热。",
+        "actions": [
+          "预热"
+        ],
+        "times": [
+          "至190℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "设备",
+          "category": "device",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "预热完成",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_芝士虾仁披萨_ph2_ab0"
+        }
+      }
+    ],
+    "dish_芝士虾仁披萨_ph2_ab1": [
+      {
+        "step_id": "s0",
+        "name": "擀开面团压平卷芝士条边，涂蒜味番茄酱，撒洋葱培根虾仁甜椒马苏里拉；预热结束后烤盘放腔体中层，关炉门，烘烤模式190℃烤21分钟至芝士融化饼皮上色。",
+        "actions": [
+          "烤",
+          "烹饪"
+        ],
+        "times": [
+          "21分钟"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "披萨饼坯与配料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "烤好的披萨",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_芝士虾仁披萨_ph2_ab1"
+        }
+      }
+    ],
+    "dish_芝士虾仁披萨_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "烤好之后取出切块食用。",
+        "actions": [
+          "取出",
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "烤好的披萨",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "芝士虾仁披萨成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_芝士虾仁披萨_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

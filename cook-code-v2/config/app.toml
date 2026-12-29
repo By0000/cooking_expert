@@ -1,0 +1,21 @@
+[app]
+name = "cooking-v2"
+environment = "development"
+host = "127.0.0.1"
+port = 8003
+log_level = "INFO"
+data_root = "data"
+var_root = "var"
+
+[limits]
+max_concurrency = 2
+http_request_timeout_seconds = 60
+max_llm_retry = 2
+
+[features]
+process_llm_fill = true
+process_build = true
+
+[future_limits]
+stage_timeout_seconds = 120
+recipe_timeout_seconds = 600

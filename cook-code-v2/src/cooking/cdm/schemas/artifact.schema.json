@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cooking-v2.invalid/schemas/artifact.schema.json",
+  "title": "Device Artifact Envelope",
+  "type": "object",
+  "properties": {
+    "recipe_id": {"type": "string", "pattern": "^dish_.+$"},
+    "device_id": {"type": "string", "minLength": 1},
+    "schema_name": {"type": "string", "minLength": 1},
+    "schema_version": {"type": "string", "minLength": 1},
+    "payload": {"type": "object"}
+  },
+  "required": ["recipe_id", "device_id", "schema_name", "schema_version", "payload"],
+  "additionalProperties": false
+}

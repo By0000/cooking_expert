@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cooking-v2.invalid/schemas/draft.schema.json",
+  "title": "Recipe Draft",
+  "type": "object",
+  "properties": {
+    "source_type": {"type": "string", "minLength": 1},
+    "raw_text": {"type": "string", "minLength": 1},
+    "hint_name": {"type": "string"},
+    "hint_ingredients": {"type": "array", "items": {"type": "object"}},
+    "hint_steps": {"type": "array", "items": {"type": "string"}},
+    "source_ref": {"type": "string"}
+  },
+  "required": ["source_type", "raw_text", "hint_name", "hint_ingredients", "hint_steps", "source_ref"],
+  "additionalProperties": false
+}

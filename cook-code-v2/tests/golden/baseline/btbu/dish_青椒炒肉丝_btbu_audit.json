@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "device_type": "btbu",
+    "source_standard_process": "dish_青椒肉丝_standard.json",
+    "dish_count": 1
+  },
+  "dishes": [
+    {
+      "dish_id": "dish_青椒炒肉丝",
+      "changes": [
+        {
+          "line": 26,
+          "instruction": "device.deliver_seasoning(\"酱油\")",
+          "instructions": [
+            "device.deliver_seasoning(\"酱油\")"
+          ],
+          "lead_ms": 3000,
+          "previous_sleep_ms": 60000,
+          "adjusted_sleep_ms": 57000,
+          "sleep_removed": false
+        },
+        {
+          "line": 33,
+          "instruction": "device.deliver_ingredient(\"青椒片\")",
+          "instructions": [
+            "device.deliver_ingredient(\"青椒片\")"
+          ],
+          "lead_ms": 15000,
+          "previous_sleep_ms": 60000,
+          "adjusted_sleep_ms": 45000,
+          "sleep_removed": false
+        }
+      ],
+      "skipped": [
+        {
+          "line": 13,
+          "instruction": "device.deliver_seasoning(\"盐\")",
+          "reason": "no_previous_sleep"
+        },
+        {
+          "line": 20,
+          "instruction": "device.deliver_ingredient(\"蒜瓣\")",
+          "reason": "no_previous_sleep"
+        }
+      ],
+      "warnings": [
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “淀粉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph2_ab0/s0/s0: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_青椒炒肉丝_ph2_ab2/s0/s0: “红椒”不在机械臂白名单，未生成投料调用"
+      ],
+      "verdict": "needs_human",
+      "anomalies": [
+        {
+          "type": "multiple_deliveries",
+          "line": 21,
+          "detail": "deliver_ingredient(\"蒜瓣\") 前无 sleep（前一条为 device.cooking），按规则 6 不折算，但该处无对应 changes 记录，需确认是否属跨步骤投料应关联后续 sleep(60000)",
+          "needs_human": true
+        },
+        {
+          "type": "no_previous_sleep",
+          "line": 21,
+          "detail": "蒜瓣投料前最近一条为 cooking 而非 sleep，无法折算；同时其后的 sleep(60000) 已被酱油投料按 3000 折算为 57000，存在多投料共用同一 sleep 的折算归属存疑",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": 20,
+          "detail": "盐（seasoning）投料前无 sleep，按规则 6 不折算，无 changes 记录，符合规则但需人工确认调味时机是否合理",
+          "needs_human": true
+        },
+        {
+          "type": "no_previous_sleep",
+          "line": 13,
+          "detail": "投料前没有可折算的 sleep，未执行提前量折算",
+          "needs_human": true
+        },
+        {
+          "type": "no_previous_sleep",
+          "line": 20,
+          "detail": "投料前没有可折算的 sleep，未执行提前量折算",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph1_ab1/s0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph1_ab1/s0/s0: “淀粉”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph1_ab1/s0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph2_ab2/s0/s0: “红椒”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        }
+      ]
+    }
+  ]
+}

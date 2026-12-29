@@ -1,0 +1,102 @@
+{
+  "dish_id": "dish_韭菜花炒肉",
+  "name": "韭菜花炒肉",
+  "ingredients": [
+    {
+      "name": "韭菜花",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪肉",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "老抽",
+      "amount": 5,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "淀粉",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "蒜",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    }
+  ],
+  "steps": [
+    "韭菜花洗净切段，姜切丝，蒜切末。",
+    "猪肉切丝，加入1g盐、5ml生抽、5g淀粉和5ml清水，搅拌均匀腌制900s。",
+    "锅加热至180℃，倒入15ml食用油，蒜末爆香。",
+    "倒入肉丝翻炒至变色，约需翻炒60秒。",
+    "倒入韭菜花在180°C下翻炒，加入5ml清水、1g盐、5ml生抽翻炒60s。"
+  ],
+  "_refine_report": [
+    {
+      "index": 0,
+      "original": "韭菜花洗净切段，姜切丝，蒜切末。",
+      "refined": "韭菜花洗净切段，姜切丝，蒜切末。",
+      "task_category": [
+        "shape"
+      ],
+      "applied_task": "shape"
+    },
+    {
+      "index": 1,
+      "original": "猪肉切丝，加入1g盐、5ml生抽、5g淀粉和5ml清水，搅拌均匀腌制900s。",
+      "refined": "猪肉切丝，加入1g盐、5ml生抽、5g淀粉和5ml清水，搅拌均匀腌制900s。",
+      "task_category": [
+        "shape"
+      ],
+      "applied_task": "shape"
+    },
+    {
+      "index": 2,
+      "original": "锅加热至180℃，倒入15ml食用油，蒜末爆香。",
+      "refined": "锅加热至180℃，倒入15ml食用油，蒜末爆香。",
+      "task_category": [
+        "other"
+      ],
+      "applied_task": null
+    },
+    {
+      "index": 3,
+      "original": "倒入肉丝翻炒至变色。",
+      "refined": "倒入肉丝翻炒至变色，约需翻炒60秒。",
+      "task_category": [
+        "time"
+      ],
+      "applied_task": "time"
+    },
+    {
+      "index": 4,
+      "original": "倒入韭菜花翻炒，加入5ml清水、1g盐、5ml生抽翻炒60s。",
+      "refined": "倒入韭菜花在180°C下翻炒，加入5ml清水、1g盐、5ml生抽翻炒60s。",
+      "task_category": [
+        "temperature"
+      ],
+      "applied_task": "temperature"
+    }
+  ]
+}

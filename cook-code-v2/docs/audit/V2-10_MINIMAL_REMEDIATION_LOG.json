@@ -1,0 +1,39 @@
+{
+  "first_run": {
+    "status": "complete",
+    "original_backup_verified": "D:\\work\\cook-code-v2\\var\\backups\\v2-10-20261216-190408-416275",
+    "repair_backup": "D:\\work\\cook-code-v2\\var\\remediation\\v2-10-20261216-204507-556612\\backup",
+    "before_edges": 140,
+    "after_edges": 94,
+    "before_process_to_artifact": 92,
+    "after_process_to_artifact": 47,
+    "execution_sources_proven": 47,
+    "blobs_unchanged": true,
+    "generations_unchanged": true,
+    "conflict": {
+      "asset_id": "recipe:legacy:c070d0f70cc04853f27439db8b47a0cace22d2649cc7f3f43e441845d56c81db",
+      "revision": 1,
+      "status": "legacy",
+      "hit_eligible": 0
+    }
+  },
+  "repeat_run": {
+    "status": "complete",
+    "original_backup_verified": "D:\\work\\cook-code-v2\\var\\backups\\v2-10-20261216-190408-416275",
+    "repair_backup": "D:\\work\\cook-code-v2\\var\\remediation\\v2-10-20261216-204602-495414\\backup",
+    "before_edges": 94,
+    "after_edges": 94,
+    "before_process_to_artifact": 47,
+    "after_process_to_artifact": 47,
+    "execution_sources_proven": 47,
+    "blobs_unchanged": true,
+    "generations_unchanged": true,
+    "conflict": {
+      "asset_id": "recipe:legacy:c070d0f70cc04853f27439db8b47a0cace22d2649cc7f3f43e441845d56c81db",
+      "revision": 1,
+      "status": "legacy",
+      "hit_eligible": 0
+    }
+  },
+  "final_all_blob_bytes_and_revision_metadata_verified": true
+}

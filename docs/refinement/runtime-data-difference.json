@@ -1,0 +1,15 @@
+{
+  "expert_runtime": "D:\\work\\cookingsystem\\cook-code-v2\\.tmp\\device-naming",
+  "management_runtime": "D:\\work\\cookingsystem\\cook-code-v2\\var\\graph-demo",
+  "evidence_backup": "D:\\work\\cookingsystem\\var\\refinement-expert-evidence",
+  "isolated_target": "D:\\work\\cookingsystem\\var\\refinement-acceptance",
+  "assets_preserved_in_isolation": [
+    {
+      "asset_id": "artifact:dish_黑木耳炒山药:openfire_household",
+      "natural_keys": {
+        "device_id": "openfire_household",
+        "recipe_id": "dish_黑木耳炒山药"
+      }
+    }
+  ]
+}

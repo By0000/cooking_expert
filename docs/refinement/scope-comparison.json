@@ -1,0 +1,16 @@
+{
+  "candidate_scope": {
+    "recipe_assets": 53,
+    "raw_present": 52,
+    "embedded_refined": 8,
+    "process_assets": 47,
+    "device_assets": 53,
+    "graph_assets": 47,
+    "device_distinct_recipes": 47,
+    "candidate_refined_recipes": 8,
+    "candidate_refined_versions": 10,
+    "confirmed_refined_heads": 0
+  },
+  "unchanged_original_db": "cook-code-v2/var/graph-demo",
+  "extra_expert_runtime_asset_preserved": true
+}

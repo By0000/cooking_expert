@@ -1,0 +1,217 @@
+{
+  "status": "PASS",
+  "provider": "scripted_test_only_no_network",
+  "database": ".tmp\\phase1-demo\\3ac3fb2c3c034adaafae9cfc120b4f28\\registry.sqlite3",
+  "scope": "real API + Compiler + AssetStore + SQLite, no browser, no production data writes",
+  "events": [
+    {
+      "action": "新建并编译进入人工审核",
+      "result": {
+        "status": "pending_review",
+        "stage": "validate",
+        "review_id": "rv_65d444ade8194f44b6f6592bcc9753af",
+        "issues": [
+          {
+            "stage": "depends_on",
+            "severity": "error",
+            "message": "步骤不得依赖自身",
+            "context": {
+              "abstract_id": "dish_青椒炒肉丝_ph1_ab0",
+              "step_id": "s0"
+            }
+          },
+          {
+            "stage": "depends_on",
+            "severity": "error",
+            "message": "抽象步骤内存在循环依赖",
+            "context": {
+              "abstract_id": "dish_青椒炒肉丝_ph1_ab0"
+            }
+          },
+          {
+            "stage": "depends_on",
+            "severity": "warning",
+            "message": "状态由另一抽象步骤产出；当前 Canonical 契约不表达跨抽象依赖",
+            "context": {
+              "abstract_id": "dish_青椒炒肉丝_ph2_ab0",
+              "step_id": "s0",
+              "producer_abstract_id": "dish_青椒炒肉丝_ph1_ab0",
+              "producer_step_id": "s1",
+              "code": "cross_abstract_dependency_unexpressed"
+            }
+          },
+          {
+            "stage": "depends_on",
+            "severity": "warning",
+            "message": "状态由另一抽象步骤产出；当前 Canonical 契约不表达跨抽象依赖",
+            "context": {
+              "abstract_id": "dish_青椒炒肉丝_ph2_ab0",
+              "step_id": "s1",
+              "producer_abstract_id": "dish_青椒炒肉丝_ph1_ab0",
+              "producer_step_id": "s0",
+              "code": "cross_abstract_dependency_unexpressed"
+            }
+          },
+          {
+            "stage": "depends_on",
+            "severity": "warning",
+            "message": "状态由另一抽象步骤产出；当前 Canonical 契约不表达跨抽象依赖",
+            "context": {
+              "abstract_id": "dish_青椒炒肉丝_ph3_ab0",
+              "step_id": "s0",
+              "producer_abstract_id": "dish_青椒炒肉丝_ph2_ab0",
+              "producer_step_id": "s1",
+              "code": "cross_abstract_dependency_unexpressed"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "action": "修改审核内容",
+      "result": {
+        "status": "pending_review"
+      }
+    },
+    {
+      "action": "批准审核",
+      "result": {
+        "status": "resolved"
+      }
+    },
+    {
+      "action": "恢复并保存",
+      "result": {
+        "status": "ok",
+        "recipe_id": "dish_青椒炒肉丝",
+        "revision": 1,
+        "process_revision": 1,
+        "url": "/api/recipes/dish_青椒炒肉丝",
+        "reason": "compiled and persisted",
+        "decision_status": "MISS",
+        "review_id": "rv_65d444ade8194f44b6f6592bcc9753af"
+      }
+    },
+    {
+      "action": "重新查询四层",
+      "result": {
+        "available": {
+          "raw": true,
+          "refined": true,
+          "canonical": true,
+          "process": true
+        },
+        "source_hash": "sha256:e55731195ddeccc7ccc70d109e1fdd3f99a8ec50f9cc6b25b4aee73717b363d4"
+      }
+    },
+    {
+      "action": "重复恢复",
+      "result": {
+        "status": "ok",
+        "review_id": "rv_65d444ade8194f44b6f6592bcc9753af",
+        "recipe_id": "dish_青椒炒肉丝",
+        "revision": 1,
+        "process_revision": 1,
+        "decision_status": "HIT",
+        "url": "/api/recipes/dish_青椒炒肉丝"
+      }
+    },
+    {
+      "action": "原始菜谱编辑",
+      "result": {
+        "status": "MISS",
+        "recipe_id": "dish_青椒炒肉丝",
+        "revision": 2,
+        "process_revision": 2,
+        "url": "/api/recipes/dish_青椒炒肉丝",
+        "reason": "compiled and persisted"
+      }
+    },
+    {
+      "action": "细化菜谱编辑并仅恢复结构化阶段",
+      "result": {
+        "status": "MISS",
+        "recipe_id": "dish_青椒炒肉丝",
+        "revision": 3,
+        "process_revision": 3,
+        "url": "/api/recipes/dish_青椒炒肉丝",
+        "reason": "compiled and persisted"
+      }
+    },
+    {
+      "action": "txt 文件导入",
+      "result": {
+        "status": "MISS",
+        "recipe_id": "dish_文本导入示例",
+        "revision": 1,
+        "process_revision": 1,
+        "url": "/api/recipes/dish_文本导入示例",
+        "reason": "compiled and persisted"
+      }
+    },
+    {
+      "action": "md 文件导入",
+      "result": {
+        "status": "MISS",
+        "recipe_id": "dish_标记导入示例",
+        "revision": 1,
+        "process_revision": 1,
+        "url": "/api/recipes/dish_标记导入示例",
+        "reason": "compiled and persisted"
+      }
+    },
+    {
+      "action": "修改分类和标签",
+      "result": {
+        "recipe_id": "dish_青椒炒肉丝",
+        "category": "演示分类",
+        "tags": [
+          "人工审核",
+          "快手"
+        ],
+        "deleted": false,
+        "deleted_at": null,
+        "updated_at": "2026-12-16T14:51:41.822417+00:00"
+      }
+    },
+    {
+      "action": "逻辑删除",
+      "result": {
+        "recipe_id": "dish_青椒炒肉丝",
+        "category": "演示分类",
+        "tags": [
+          "人工审核",
+          "快手"
+        ],
+        "deleted": true,
+        "deleted_at": "2026-12-16T14:51:41.841807+00:00",
+        "updated_at": "2026-12-16T14:51:41.841807+00:00",
+        "status": "deleted"
+      }
+    },
+    {
+      "action": "回收站恢复",
+      "result": {
+        "recipe_id": "dish_青椒炒肉丝",
+        "category": "演示分类",
+        "tags": [
+          "人工审核",
+          "快手"
+        ],
+        "deleted": false,
+        "deleted_at": null,
+        "updated_at": "2026-12-16T14:51:41.869671+00:00",
+        "status": "restored"
+      }
+    },
+    {
+      "action": "审核历史",
+      "result": [
+        "created",
+        "edit_saved",
+        "approved",
+        "completed"
+      ]
+    }
+  ]
+}

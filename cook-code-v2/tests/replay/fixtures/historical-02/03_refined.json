@@ -1,0 +1,127 @@
+{
+  "dish_id": "dish_番茄炒鸡蛋",
+  "name": "番茄炒鸡蛋",
+  "ingredients": [
+    {
+      "name": "番茄",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 20,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白砂糖",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "葱花",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    }
+  ],
+  "steps": [
+    "番茄洗净切块，鸡蛋打入碗中搅散，加入1g盐拌匀。",
+    "炒锅加热，加入10ml食用油，加热至160℃。",
+    "倒入鸡蛋液，在160℃下翻炒45s至凝固，盛出备用。",
+    "锅中加入剩余10ml食用油，加热30s至160℃。",
+    "锅中加入剩余10ml食用油，加热30s至160°C，放入番茄块，翻炒60s至出汁。",
+    "加入剩余2g盐和白砂糖2g，翻炒30s使调味均匀。",
+    "倒入炒好的鸡蛋，翻炒45s使鸡蛋裹上番茄汁。",
+    "撒入葱花，关火，翻拌15s后装盘。"
+  ],
+  "_refine_report": [
+    {
+      "index": 0,
+      "original": "番茄洗净切块，鸡蛋打入碗中搅散，加入1g盐拌匀。",
+      "refined": "番茄洗净切块，鸡蛋打入碗中搅散，加入1g盐拌匀。",
+      "task_category": [
+        "shape"
+      ],
+      "applied_task": "shape"
+    },
+    {
+      "index": 1,
+      "original": "炒锅加热，加入10ml食用油，加热至160℃。",
+      "refined": "炒锅加热，加入10ml食用油，加热至160℃。",
+      "task_category": [
+        "temperature"
+      ],
+      "applied_task": null
+    },
+    {
+      "index": 2,
+      "original": "倒入鸡蛋液，翻炒45s至凝固，盛出备用。",
+      "refined": "倒入鸡蛋液，在160℃下翻炒45s至凝固，盛出备用。",
+      "task_category": [
+        "time",
+        "temperature"
+      ],
+      "applied_task": "temperature"
+    },
+    {
+      "index": 3,
+      "original": "锅中加入剩余10ml食用油，加热30s。",
+      "refined": "锅中加入剩余10ml食用油，加热30s至160℃。",
+      "task_category": [
+        "temperature"
+      ],
+      "applied_task": "temperature"
+    },
+    {
+      "index": 4,
+      "original": "放入番茄块，翻炒60s至出汁。",
+      "refined": "锅中加入剩余10ml食用油，加热30s至160°C，放入番茄块，翻炒60s至出汁。",
+      "task_category": [
+        "temperature"
+      ],
+      "applied_task": "temperature"
+    },
+    {
+      "index": 5,
+      "original": "加入剩余2g盐和白砂糖2g，翻炒30s使调味均匀。",
+      "refined": "加入剩余2g盐和白砂糖2g，翻炒30s使调味均匀。",
+      "task_category": [
+        "time"
+      ],
+      "applied_task": null
+    },
+    {
+      "index": 6,
+      "original": "倒入炒好的鸡蛋，翻炒45s使鸡蛋裹上番茄汁。",
+      "refined": "倒入炒好的鸡蛋，翻炒45s使鸡蛋裹上番茄汁。",
+      "task_category": [
+        "time"
+      ],
+      "applied_task": null
+    },
+    {
+      "index": 7,
+      "original": "撒入葱花，关火，翻拌15s后装盘。",
+      "refined": "撒入葱花，关火，翻拌15s后装盘。",
+      "task_category": [
+        "time"
+      ],
+      "applied_task": null
+    }
+  ]
+}

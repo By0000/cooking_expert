@@ -1,0 +1,4 @@
+[graph]
+uri = "neo4j://127.0.0.1:7687"
+username = "neo4j"
+database = "neo4j"

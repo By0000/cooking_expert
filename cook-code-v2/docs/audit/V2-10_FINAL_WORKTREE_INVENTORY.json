@@ -1,0 +1,79 @@
+{
+  "baseline_head": "8d6ab4698dc60581ac7c4b2ebc8eab24fc32ac92",
+  "files": [
+    {
+      "path": "README.md",
+      "exists": true,
+      "sha256": "cabae8e9dddcfadecfea65efb66be3b4b6c65387d487d2f42aa28ba730d6b99d",
+      "class": "B"
+    },
+    {
+      "path": "config/graph.toml",
+      "exists": true,
+      "sha256": "6e4069794801622b4cf6b771e1c68854ee1455d681932cab0b334e01a0f33827",
+      "class": "C"
+    },
+    {
+      "path": "config/llm.toml",
+      "exists": true,
+      "sha256": "57690e256963bb14c851708aa8a4ae1004d28220a462ee9914f1f3c9e1e8a892",
+      "class": "C"
+    },
+    {
+      "path": "frontend/index.html",
+      "exists": true,
+      "sha256": "bb2c27f018f48388f4ffc85c70b74e3dde27b3288380d7d1933a8bf49a5f3f90",
+      "class": "B"
+    },
+    {
+      "path": "frontend/src/main.jsx",
+      "exists": true,
+      "sha256": "c010cef16a19c7744e11d58d39631bc6bc58bfcd4c1640cfada9aa2e935ea10a",
+      "class": "A+B mixed"
+    },
+    {
+      "path": "frontend/src/style.css",
+      "exists": true,
+      "sha256": "58dc6b8ff82ed80fff11160598c0c1124fd1a901346813651c73e0d60cf50110",
+      "class": "B"
+    },
+    {
+      "path": "secrets.toml.example",
+      "exists": false,
+      "sha256": null,
+      "class": "C"
+    },
+    {
+      "path": "src/apps/api/main.py",
+      "exists": true,
+      "sha256": "9de210ef0844a3230306d1bdca5044635fc15338179a18ba38f5afe2ce15d11e",
+      "class": "B"
+    },
+    {
+      "path": "src/cooking/agent/service.py",
+      "exists": true,
+      "sha256": "e7d7f26f632548aa8a34326bc78dac24067fe2041f8c18ee38be6a49f53b7fdb",
+      "class": "B"
+    },
+    {
+      "path": "frontend/check-interface.mjs",
+      "exists": true,
+      "sha256": "c5242d32067752024cba0513b506d5915e879e48620c1582a4bb0823f5f979ba",
+      "class": "B"
+    },
+    {
+      "path": "frontend/src/components.jsx",
+      "exists": true,
+      "sha256": "4197056218a44154026525a1ced375dab699965834fd24fa7e65cf0d3889a8e9",
+      "class": "B"
+    },
+    {
+      "path": "frontend/src/presentation.js",
+      "exists": true,
+      "sha256": "12704b21fa8bbe8d85cb6068a63657c8e8b5fa3877fea3b51ff6c466c6eb1f6e",
+      "class": "A+B mixed"
+    }
+  ],
+  "policy": "Only new acceptance reports/evidence committed. A hunks in pre-existing B files are preserved, not staged as entire files. C excluded.",
+  "status": " M README.md\n M config/graph.toml\n M config/llm.toml\nA  docs/audit/V2-10_DEEPSEEK_REVIEW_PACKET.md\nA  docs/audit/V2-10_FINAL_ACCEPTANCE.md\nA  docs/audit/V2-10_FINAL_ACCEPTANCE_EVIDENCE.json\nA  docs/audit/V2-10_FINAL_WORKTREE_INVENTORY.json\nA  docs/audit/V2-10_FRONTEND_A_ONLY.patch\n M frontend/index.html\n M frontend/src/main.jsx\n M frontend/src/style.css\n D secrets.toml.example\n M src/apps/api/main.py\n M src/cooking/agent/service.py\n?? frontend/check-interface.mjs\n?? frontend/src/components.jsx\n?? frontend/src/presentation.js\n"
+}

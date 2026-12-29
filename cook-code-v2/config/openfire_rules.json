@@ -1,0 +1,355 @@
+{
+  "schema_version": "1.0",
+  "device_type": "openfire",
+  "functions": [
+    {
+      "function_ref": "OF_PLATE",
+      "function_name": "plate",
+      "action": "PLATE",
+      "keywords": [
+        "装盘",
+        "摆盘"
+      ],
+      "executor": "HUMAN",
+      "control_type": "CONFIRMATION_BASED",
+      "equipment_refs": [],
+      "requires_time": false,
+      "requires_temperature": false
+    },
+    {
+      "function_ref": "OF_STOP_HEATING",
+      "function_name": "stop_heating",
+      "action": "STOP_HEATING",
+      "keywords": [
+        "关火",
+        "停止加热",
+        "熄火"
+      ],
+      "executor": "DEVICE",
+      "control_type": "SEQUENTIAL",
+      "equipment_refs": [
+        "HeatingStove_01"
+      ],
+      "requires_time": false,
+      "requires_temperature": false
+    },
+    {
+      "function_ref": "OF_REMOVE_FOOD",
+      "function_name": "remove_food",
+      "action": "REMOVE_FOOD",
+      "keywords": [
+        "盛出",
+        "取出",
+        "捞出",
+        "装碗"
+      ],
+      "executor": "HUMAN",
+      "control_type": "CONFIRMATION_BASED",
+      "equipment_refs": [],
+      "requires_time": false,
+      "requires_temperature": false
+    },
+    {
+      "function_ref": "OF_MARINATE",
+      "function_name": "marinate",
+      "action": "MARINATE",
+      "keywords": [
+        "腌制"
+      ],
+      "executor": "HUMAN",
+      "control_type": "TIME_BASED",
+      "equipment_refs": [],
+      "requires_time": true,
+      "requires_temperature": false
+    },
+    {
+      "function_ref": "OF_SLICE",
+      "function_name": "slice",
+      "action": "SLICE",
+      "keywords": [
+        "切丝",
+        "切片",
+        "切块",
+        "切丁",
+        "切段",
+        "切配",
+        "改刀"
+      ],
+      "executor": "HUMAN",
+      "control_type": "CONFIRMATION_BASED",
+      "equipment_refs": [
+        "CuttingImplement_01"
+      ],
+      "requires_time": false,
+      "requires_temperature": false
+    },
+    {
+      "function_ref": "OF_WEIGH",
+      "function_name": "weigh",
+      "action": "WEIGH",
+      "keywords": [
+        "称量",
+        "称取",
+        "称重"
+      ],
+      "executor": "HUMAN",
+      "control_type": "CONFIRMATION_BASED",
+      "equipment_refs": [
+        "WeighingImplement_01"
+      ],
+      "requires_time": false,
+      "requires_temperature": false
+    },
+    {
+      "function_ref": "OF_MIX",
+      "function_name": "mix",
+      "action": "MIX",
+      "keywords": [
+        "混合",
+        "拌匀",
+        "搅匀",
+        "抓匀"
+      ],
+      "executor": "HUMAN",
+      "control_type": "CONFIRMATION_BASED",
+      "equipment_refs": [],
+      "requires_time": false,
+      "requires_temperature": false
+    },
+    {
+      "function_ref": "OF_STIR_FRY",
+      "function_name": "stir_fry",
+      "action": "STIR_FRY",
+      "keywords": [
+        "翻炒",
+        "爆炒",
+        "煸炒",
+        "合炒",
+        "快炒",
+        "炒制",
+        "炒匀",
+        "炒至",
+        "炒"
+      ],
+      "executor": "DEVICE",
+      "control_type": "STATE_BASED",
+      "equipment_refs": [
+        "IronWok_01",
+        "HeatingStove_01"
+      ],
+      "requires_time": false,
+      "requires_temperature": false
+    },
+    {
+      "function_ref": "OF_PREHEAT",
+      "function_name": "preheat",
+      "action": "PREHEAT",
+      "keywords": [
+        "预热"
+      ],
+      "executor": "DEVICE",
+      "control_type": "STATE_BASED",
+      "equipment_refs": [
+        "HeatingStove_01",
+        "InfraredThermometer_01"
+      ],
+      "requires_time": false,
+      "requires_temperature": true
+    },
+    {
+      "function_ref": "OF_HEAT",
+      "function_name": "heat",
+      "action": "HEAT",
+      "keywords": [
+        "加热",
+        "升温",
+        "烧热",
+        "焯水",
+        "煮",
+        "炖",
+        "焖",
+        "蒸",
+        "烧",
+        "熬"
+      ],
+      "executor": "DEVICE",
+      "control_type": "STATE_BASED",
+      "equipment_refs": [
+        "HeatingStove_01",
+        "IronWok_01"
+      ],
+      "requires_time": true,
+      "requires_temperature": true
+    },
+    {
+      "function_ref": "OF_ADD_MEDIUM",
+      "function_name": "add_medium",
+      "action": "ADD_MEDIUM",
+      "keywords": [
+        "食用油",
+        "玉米油",
+        "倒入油",
+        "加油",
+        "加水",
+        "清水"
+      ],
+      "executor": "UNBOUND",
+      "control_type": "CONFIRMATION_BASED",
+      "equipment_refs": [
+        "IronWok_01"
+      ],
+      "requires_time": false,
+      "requires_temperature": false
+    },
+    {
+      "function_ref": "OF_ADD_INGREDIENT",
+      "function_name": "add_ingredient",
+      "action": "ADD_INGREDIENT",
+      "keywords": [
+        "加入",
+        "放入",
+        "投入",
+        "添加",
+        "下入",
+        "倒入",
+        "撒入",
+        "淋入"
+      ],
+      "executor": "UNBOUND",
+      "control_type": "CONFIRMATION_BASED",
+      "equipment_refs": [
+        "IronWok_01"
+      ],
+      "requires_time": false,
+      "requires_temperature": false
+    },
+    {
+      "function_ref": "OF_STIR",
+      "function_name": "stir",
+      "action": "STIR",
+      "keywords": [
+        "搅拌",
+        "搅动",
+        "翻拌"
+      ],
+      "executor": "HUMAN",
+      "control_type": "TIME_BASED",
+      "equipment_refs": [],
+      "requires_time": true,
+      "requires_temperature": false
+    },
+    {
+      "function_ref": "OF_OPERATOR_CONFIRM",
+      "function_name": "operator_confirm",
+      "action": "OPERATOR_CONFIRM",
+      "keywords": [],
+      "executor": "HUMAN",
+      "control_type": "CONFIRMATION_BASED",
+      "equipment_refs": [],
+      "requires_time": false,
+      "requires_temperature": false
+    }
+  ],
+  "equipment_catalog": {
+    "HeatingStove_01": {
+      "name": "加热炉",
+      "equipment_type": "HEATING_SOURCE",
+      "capabilities": [
+        "HEATING"
+      ]
+    },
+    "IronWok_01": {
+      "name": "铁锅",
+      "equipment_type": "COOKING_EQUIPMENT",
+      "capabilities": [
+        "HEATING",
+        "STIRRING"
+      ]
+    },
+    "InfraredThermometer_01": {
+      "name": "红外测温仪",
+      "equipment_type": "MEASURING_IMPLEMENT",
+      "capabilities": [
+        "TEMPERATURE_OBSERVATION"
+      ]
+    },
+    "CuttingImplement_01": {
+      "name": "切配器具",
+      "equipment_type": "CUTTING_IMPLEMENT",
+      "capabilities": [
+        "SLICING"
+      ]
+    },
+    "WeighingImplement_01": {
+      "name": "称量器具",
+      "equipment_type": "MEASURING_IMPLEMENT",
+      "capabilities": [
+        "WEIGHING"
+      ]
+    }
+  },
+  "calibration_profiles": [
+    {
+      "profile_id": "PorkDonenessProfile_01",
+      "applies_to": {
+        "dish_ids": [
+          "dish_辣椒炒肉"
+        ],
+        "target_keywords": [
+          "肉"
+        ]
+      },
+      "document": {
+        "profile_id": "PorkDonenessProfile_01",
+        "target": "Pork",
+        "scope": "纯炒肉实验条件",
+        "reference_conditions": {
+          "raw_material": "三元杂交猪后腿肉",
+          "slice_dimensions_mm": [
+            30,
+            40,
+            2
+          ],
+          "initial_pork_mass_g": 100,
+          "seasoning_mass_g": {
+            "salt": 0.5,
+            "msg": 0.5,
+            "soy_sauce": 4,
+            "water": 10
+          },
+          "marination_duration_s": 300,
+          "ambient_temperature_c": [
+            23,
+            27
+          ],
+          "heater_power_w": 2200,
+          "corn_oil_ml": 40
+        },
+        "points": [
+          {
+            "time_s": 15,
+            "level": 1
+          },
+          {
+            "time_s": 30,
+            "level": 2
+          },
+          {
+            "time_s": 60,
+            "level": 3
+          },
+          {
+            "time_s": 105,
+            "level": 4
+          },
+          {
+            "time_s": 150,
+            "level": 5
+          }
+        ],
+        "transfer_after_adding_chili": "UNVERIFIED",
+        "continuous_model": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,780 @@
+{
+  "schema_version": "V2-3-replay-inventory-1",
+  "old_root_reference": "D:/work/cooking-code",
+  "records": [
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_宫保鸡丁/01_draft.json",
+      "sha256": "sha256:8cdae8f082fd2ea38145d81cd8901bf6b2d19b417e70f120aa168a2d40c3fc4e",
+      "stage": "01_draft",
+      "generation_group": "dish_宫保鸡丁",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_宫保鸡丁/02_standardized.json",
+      "sha256": "sha256:8f61aa5f7bd6c2cf69ce2c38606ee5537acb8204211d8e597ed8510da6e62a6a",
+      "stage": "02_standardized",
+      "generation_group": "dish_宫保鸡丁",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_宫保鸡丁/03_refined.json",
+      "sha256": "sha256:b1444827200232136f5ad1296aa70a2860e32b4d11ba700f48ae036be93156fc",
+      "stage": "03_refined",
+      "generation_group": "dish_宫保鸡丁",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_宫保鸡丁/04_structured.json",
+      "sha256": "sha256:03d02504fcf811a7228f0b38f078086a788cb6d7922faf3171f98eb23a2a8a42",
+      "stage": "04_structured",
+      "generation_group": "dish_宫保鸡丁",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_番茄炒鸡蛋/01_draft.json",
+      "sha256": "sha256:5929e03a766726e357ffd74c6ebad49ad9dd79079f41295bee50e25f74999c9c",
+      "stage": "01_draft",
+      "generation_group": "dish_番茄炒鸡蛋",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_番茄炒鸡蛋/02_standardized.json",
+      "sha256": "sha256:a0f329fabb95e34d61080bc10e0dfb549eaae6999bf613dd74e5cf8b29b240f4",
+      "stage": "02_standardized",
+      "generation_group": "dish_番茄炒鸡蛋",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_番茄炒鸡蛋/03_refined.json",
+      "sha256": "sha256:ff1dd18809c346677c55c4e11d46d8b9cf116836892e6059e640ecf7ad36a06c",
+      "stage": "03_refined",
+      "generation_group": "dish_番茄炒鸡蛋",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_番茄炒鸡蛋/04_structured.json",
+      "sha256": "sha256:d95cf4389d7d2b0a958e00b765031a8886141e929cf16959533613c7e26194eb",
+      "stage": "04_structured",
+      "generation_group": "dish_番茄炒鸡蛋",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_端到端联调测试菜20261028土豆胡萝卜炖鸡/01_draft.json",
+      "sha256": "sha256:7beec50cced5262ecb4172ebbc837bd59e7a89a4bb811993e109995fbfaf6b3f",
+      "stage": "01_draft",
+      "generation_group": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_端到端联调测试菜20261028土豆胡萝卜炖鸡/02_standardized.json",
+      "sha256": "sha256:aaa1e2612a47ee369f58f67a69be9e708cbb1595c571ba16e5b2768988e5f371",
+      "stage": "02_standardized",
+      "generation_group": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_端到端联调测试菜20261028土豆胡萝卜炖鸡/03_refined.json",
+      "sha256": "sha256:a74984f4145aa2ea22c3a507acddb4b159b928631f059dc30a5689b734087282",
+      "stage": "03_refined",
+      "generation_group": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_端到端联调测试菜20261028土豆胡萝卜炖鸡/04_structured.json",
+      "sha256": "sha256:49819e438540ee8224ab3363c40ecd3a3c6c2f4fc6cc815f24e90c2252565fe2",
+      "stage": "04_structured",
+      "generation_group": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_联调验证鸡肉土豆炖菜20261028B/01_draft.json",
+      "sha256": "sha256:d92c45233aab7dc2dbcdfe16e16de240957274d9bf17b9272f3f875b98f08629",
+      "stage": "01_draft",
+      "generation_group": "dish_联调验证鸡肉土豆炖菜20261028B",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_联调验证鸡肉土豆炖菜20261028B/02_standardized.json",
+      "sha256": "sha256:ec14107577c77c6ce1463a09b344d52740a4bc47677db6ca2490741e82150331",
+      "stage": "02_standardized",
+      "generation_group": "dish_联调验证鸡肉土豆炖菜20261028B",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_联调验证鸡肉土豆炖菜20261028B/03_refined.json",
+      "sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+      "stage": "03_refined",
+      "generation_group": "dish_联调验证鸡肉土豆炖菜20261028B",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_联调验证鸡肉土豆炖菜20261028B/04_structured.json",
+      "sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+      "stage": "04_structured",
+      "generation_group": "dish_联调验证鸡肉土豆炖菜20261028B",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_西红柿炒鸡蛋/01_draft.json",
+      "sha256": "sha256:3e0126ecc7b2359cc5364436da53e2c256b3081d1e757a5754933d5e0de84f12",
+      "stage": "01_draft",
+      "generation_group": "dish_西红柿炒鸡蛋",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_西红柿炒鸡蛋/02_standardized.json",
+      "sha256": "sha256:a3f2876a0b250e817df5ce51ad3cf53b9b892e3cda45635e86c4cf1acfcb27e3",
+      "stage": "02_standardized",
+      "generation_group": "dish_西红柿炒鸡蛋",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_西红柿炒鸡蛋/03_refined.json",
+      "sha256": "sha256:35288874baf6578dc8d4a3a7fbd7ae9829319ba8b62409856b465dbd74679030",
+      "stage": "03_refined",
+      "generation_group": "dish_西红柿炒鸡蛋",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_西红柿炒鸡蛋/04_structured.json",
+      "sha256": "sha256:cdbda900d33d83bee6f229125da7472c2c9aba7a8d848f842afd93be9a10a606",
+      "stage": "04_structured",
+      "generation_group": "dish_西红柿炒鸡蛋",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_酸辣土豆丝/01_draft.json",
+      "sha256": "sha256:b56e6110e8a61d82c57843b479f26926e6106598e4848c68f810ebbf2f92bfa1",
+      "stage": "01_draft",
+      "generation_group": "dish_酸辣土豆丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_酸辣土豆丝/02_standardized.json",
+      "sha256": "sha256:7aa560d70dafa9a7f7a589a9c10cf25518ad44c9c98049cfd378053d8aff3899",
+      "stage": "02_standardized",
+      "generation_group": "dish_酸辣土豆丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_酸辣土豆丝/03_refined.json",
+      "sha256": "sha256:0880fe6518430aaa9dcb261bbaaad5dd90e1c4769b5040afb9ad179f78883f29",
+      "stage": "03_refined",
+      "generation_group": "dish_酸辣土豆丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_酸辣土豆丝/04_structured.json",
+      "sha256": "sha256:b9f4dae4f44405d1d0841043dc5768108e855131f0ce8f0e39164bb0f77a3a99",
+      "stage": "04_structured",
+      "generation_group": "dish_酸辣土豆丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_酸辣土豆肉丝/01_draft.json",
+      "sha256": "sha256:7c5aed78bacf68f3e186a33e4fe1fa0de367878b932956c9f44d3245dae3e7e7",
+      "stage": "01_draft",
+      "generation_group": "dish_酸辣土豆肉丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_酸辣土豆肉丝/02_standardized.json",
+      "sha256": "sha256:65e20bfc5a8d57405408a84ff910426512052ca3d7598551219d4f3bde357e16",
+      "stage": "02_standardized",
+      "generation_group": "dish_酸辣土豆肉丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_酸辣土豆肉丝/03_refined.json",
+      "sha256": "sha256:e1f0bd18a045dc79e8427152b473e6822828a21d593c5d98a6cf3b6b92deaf04",
+      "stage": "03_refined",
+      "generation_group": "dish_酸辣土豆肉丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_酸辣土豆肉丝/04_structured.json",
+      "sha256": "sha256:c684dffc4b36d505448c0295cca669d498dace034ebdc73ac246915eaefdd31c",
+      "stage": "04_structured",
+      "generation_group": "dish_酸辣土豆肉丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_青椒炒肉丝/01_draft.json",
+      "sha256": "sha256:c23f1132505c9450ea3cf6f5458c70b55e8d12687a8dd529ca59694116921802",
+      "stage": "01_draft",
+      "generation_group": "dish_青椒炒肉丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_青椒炒肉丝/02_standardized.json",
+      "sha256": "sha256:d1a0191a744acd797b5a00156f95ae61494a72514d55001db2c27bd132aa6c5e",
+      "stage": "02_standardized",
+      "generation_group": "dish_青椒炒肉丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_青椒炒肉丝/03_refined.json",
+      "sha256": "sha256:68889a813a4f7af1b85964b65990eaf7e8b91153014a30fdf4183110f9320a13",
+      "stage": "03_refined",
+      "generation_group": "dish_青椒炒肉丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_青椒炒肉丝/04_structured.json",
+      "sha256": "sha256:077937853a0ea330b4ce29277a97206fd6590728bb574943c691bb84e6e0053e",
+      "stage": "04_structured",
+      "generation_group": "dish_青椒炒肉丝",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_韭菜花炒肉/01_draft.json",
+      "sha256": "sha256:08cc3ba9bc05e566fb292ed9cf7d9395855768120c5f008eb40f0f09749f8f3b",
+      "stage": "01_draft",
+      "generation_group": "dish_韭菜花炒肉",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_韭菜花炒肉/02_standardized.json",
+      "sha256": "sha256:8c100481e00be6425cfdbd3e40381788426370b95ae54c99ebceeeddf86a226a",
+      "stage": "02_standardized",
+      "generation_group": "dish_韭菜花炒肉",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_韭菜花炒肉/03_refined.json",
+      "sha256": "sha256:bad780b443bf65ae14ef8cca765890d6b82e9cc4549c69d805d47b0c4a32b5c5",
+      "stage": "03_refined",
+      "generation_group": "dish_韭菜花炒肉",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_韭菜花炒肉/04_structured.json",
+      "sha256": "sha256:94a259fca96aff6364617bd4dadd5ed1ba87af6126da453d0994d4f54c7c10b7",
+      "stage": "04_structured",
+      "generation_group": "dish_韭菜花炒肉",
+      "suitable_for": "same-directory stage lineage; replay input/output evidence only",
+      "source_uncertainty": "stage artifact does not contain a recorded LLM response sequence"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/input/宫保鸡丁.txt",
+      "sha256": "sha256:bd99e10546bfc3d8ad7d06cfaef91600a121f10b50314ec3fdd5516da553bec0",
+      "stage": "raw_input",
+      "generation_group": "宫保鸡丁",
+      "suitable_for": "raw-input identity and controlled adapter tests",
+      "source_uncertainty": "input-to-stage generation timestamp/commit is not recorded"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/input/酸辣土豆丝.txt",
+      "sha256": "sha256:3b1b81853c296d34e331a5619f907165456c019a88b4e27eb2ceb8ae06dc14fe",
+      "stage": "raw_input",
+      "generation_group": "酸辣土豆丝",
+      "suitable_for": "raw-input identity and controlled adapter tests",
+      "source_uncertainty": "input-to-stage generation timestamp/commit is not recorded"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/input/酸辣土豆肉丝.txt",
+      "sha256": "sha256:44b1e64b2a577f51cfd2594ba60754233570d233470e37c4167658656de95d22",
+      "stage": "raw_input",
+      "generation_group": "酸辣土豆肉丝",
+      "suitable_for": "raw-input identity and controlled adapter tests",
+      "source_uncertainty": "input-to-stage generation timestamp/commit is not recorded"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/input/青椒炒肉丝.txt",
+      "sha256": "sha256:8f135f8758044449f0b84bc2908bceac6e36ff0fb7b8f9470dbc4669f9bd37c8",
+      "stage": "raw_input",
+      "generation_group": "青椒炒肉丝",
+      "suitable_for": "raw-input identity and controlled adapter tests",
+      "source_uncertainty": "input-to-stage generation timestamp/commit is not recorded"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/review/dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_review.json",
+      "sha256": "sha256:2918d529841bbbcff20c8ce88efba06bd823cb5a5fc10ad5659b0419e749e8c9",
+      "stage": "human_review",
+      "generation_group": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡",
+      "suitable_for": "review payload shape and safe human-resolution semantics",
+      "source_uncertainty": "review payload is not a complete raw-input/LLM-response recording"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/review/dish_青椒炒肉丝_review.json",
+      "sha256": "sha256:7f4f7dc08f318d0c16b1ddcc578987e2e01afa632cb7701f465dc96888530a58",
+      "stage": "human_review",
+      "generation_group": "dish_青椒炒肉丝",
+      "suitable_for": "review payload shape and safe human-resolution semantics",
+      "source_uncertainty": "review payload is not a complete raw-input/LLM-response recording"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/review/dish_韭菜花炒肉_review.json",
+      "sha256": "sha256:bcc01358958809eac7d6851f569c76950837efa22d698a63038675374fb35bf8",
+      "stage": "human_review",
+      "generation_group": "dish_韭菜花炒肉",
+      "suitable_for": "review payload shape and safe human-resolution semantics",
+      "source_uncertainty": "review payload is not a complete raw-input/LLM-response recording"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_冬笋炒肉丝_graph.json",
+      "sha256": "sha256:609083adfb6d77c1f8e733aa2e1457824abb3901ab4123ce934bfe031299cbdc",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_南瓜粉蒸排骨_graph.json",
+      "sha256": "sha256:83e361cbf50e030168dcb235ca5fb2b916538c06d840f19619aa5a31ec827d07",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_发酵酸奶_graph.json",
+      "sha256": "sha256:34a5e01fd786376f6029d4046ef81e0443e662369c480142b9d302cb28997caf",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_吉祥如意八宝饭_graph.json",
+      "sha256": "sha256:b6a76a5e971cf20321b1f74b712aec4f9b1b72d26f208a51b57e449f71fe54ae",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_和风柚子酱烧鲷鱼_graph.json",
+      "sha256": "sha256:3c04f8a94357d07975cf8d26b2f5e8fb091dec30382860c4c850d17d6335687f",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_地三鲜_graph.json",
+      "sha256": "sha256:69372f8ec06208d9f86735a95f79edbb5e3b7aad9751b93c67488cdb5e97470c",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_宫保鸡丁_graph.json",
+      "sha256": "sha256:20fb25945636206013788a68f7414ff3ad4129882994a3688bf64e8012244e65",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_川味烤鱼_graph.json",
+      "sha256": "sha256:4be74fd7776e84c6a51f671eb9fe62d70341a1e7696c4fb33810d00464d3902a",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_干煸豆角_graph.json",
+      "sha256": "sha256:8066e92c5a075e184675b2f044d36c98539875931fa2b19052ebfb7061430c0a",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_干豆角炒腊肉_graph.json",
+      "sha256": "sha256:e027a6ee3f888706afd782637cc9a129b37f2d0ec595733213b101b9e5375672",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_意大利水果派_graph.json",
+      "sha256": "sha256:f10b843d917b5b588ead20c2a00962c3d69e02f4dddb729fc3369daa1939ec48",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_手撕包菜_graph.json",
+      "sha256": "sha256:f7384f6037bbb807acf4e5ec25d6fb49079c00134b34f66716aec44524e3022f",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_枸杞百合蒸鸡_graph.json",
+      "sha256": "sha256:cff8921a2e7cd3ee60dc8ce0c35182231fe55f69f180269ec4bf6edc0f374aa8",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_桃胶雪燕糖水_graph.json",
+      "sha256": "sha256:839f29518f774277afaeafa6de4f72bbb78f10fe06a0242a124d5a529971481f",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_泡椒猪皮_graph.json",
+      "sha256": "sha256:bede5166bb6639c16827a8379ebe93faed9e4f66587236082792e4c74ea0d812",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_洋葱炒肉片_graph.json",
+      "sha256": "sha256:99aab30606e5a4b1628a1ece6e77d0530368ea17e1f87dd90f657c2d358ee600",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_清炒小菜_graph.json",
+      "sha256": "sha256:9420222e6bec4a0fbe889e2dbbac6ca84dbd1b224e4af5362c7c074b376bbbe0",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_清炒山药_graph.json",
+      "sha256": "sha256:9790ed1fe24f94466a23c14efa30930bb7fe4859c17f01fabd9fae6d3a6730df",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_清炒时蔬_graph.json",
+      "sha256": "sha256:b75e1f06bd8745e6f27ddb3565a61dc3c9fa15704ebe4984795c29e7ea73ae2d",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_清炒油麦菜_graph.json",
+      "sha256": "sha256:9b265757b31620739db9703efa7c94c7a9839befa975ffe1eafa6275782227ee",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_清炒西兰花_graph.json",
+      "sha256": "sha256:3170063b4b202828270b488b0cc63230fd914b42331ddadb5326f7d882e80d51",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_港式菠萝包_graph.json",
+      "sha256": "sha256:85036131c2ebf7366ae95f17b02cb73583582455d96f6b19625827aa04ec73e2",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_烤秋刀鱼_graph.json",
+      "sha256": "sha256:fad67ffad6959c8dd0a4750bf4898f096332b711d345f9e3173a7f968af6afe9",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_焗口蘑配鱼子酱_graph.json",
+      "sha256": "sha256:b917ce9f8ed52cafea08807f6d00b49b641a20543ca42179bfebc5cd5e1e7967",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_番茄炒鸡蛋_graph.json",
+      "sha256": "sha256:18155198f7ecf97c2f9cbc6424bad7cbbccadc60ab2932a5bf83ad243461b90d",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_白灼生菜_graph.json",
+      "sha256": "sha256:b78acc4864a6efacb31d58e8e4ce34fa52bcbd61825103e5a8493014470f2985",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_笋尖炒肉_graph.json",
+      "sha256": "sha256:0e102cf321b7e2678f3df0b965bcce60b974554be389ce5e8109770f61a14fad",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_糟卤鸭_graph.json",
+      "sha256": "sha256:de0209d2a413768c50790e8900ff361e420fe990cab6295baf921bb56ca575d7",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_联调验证鸡肉土豆炖菜20261028B_graph.json",
+      "sha256": "sha256:894292eb3a700bc9418c98a183b1da3dcf34e5d0c107ab83532dfab746760c22",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_脆皮乳鸽_graph.json",
+      "sha256": "sha256:1316f6bed39eddedd83854b4c045215101989751ae1066dec66dfc406deddc04",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_芝士虾仁披萨_graph.json",
+      "sha256": "sha256:151a813e7f192851ac07dab6b7260a5b4a13103a7502d4f269363f5d71fb9bdb",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_花旗参炖鸡汤_graph.json",
+      "sha256": "sha256:23ee1a6da55d2241deba6d0345440ba0064bb4db5937d866e573197753da5579",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_芹菜炒肉丝_graph.json",
+      "sha256": "sha256:796878ec9fdeecb94905c5cfe6c6aa42d22df9dfc41d26132d9bac562bd65ead",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_苹果烤猪排_graph.json",
+      "sha256": "sha256:993e73d68de9a92c4938d6c802e6e578e5976d149493c0103e0781e0e652bcce",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_茭白丝炒肉丝_graph.json",
+      "sha256": "sha256:38c6513c3f6adf39f0e7d98574b39f1002702e0cc2b5fea7d44205bf83eba1e6",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_荷兰豆炒腊肉_graph.json",
+      "sha256": "sha256:e93b19958b31ad4ce6a69fa0a42ca817c40a617674cac0340d56414b3d9c9859",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_蒜苗炒腊肉_graph.json",
+      "sha256": "sha256:44773894527a92c1d8e0d287f8c587a7e08a0000b51f69c5848f020cac54f1b4",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_蒜蓉上海青_graph.json",
+      "sha256": "sha256:f9a13265e94e8b91f08a0ff020c3ee4016d15816c960c4057698d06b4f8fd938",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_蒜蓉空心菜_graph.json",
+      "sha256": "sha256:df8f487356eb51a0c2b799f5f3c159e46756ac8e9e13d4d4b27b986ec566482e",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_蒜蓉西兰花_graph.json",
+      "sha256": "sha256:296623b4de2e3127fab374079b228133893062bf9ddabbbf32b50f3e228c4d5b",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_蚝油包生菜_graph.json",
+      "sha256": "sha256:5fa38f3cf0a6ee941600398cba91710881201dd93c0001bb85b90fd8e9fab3f3",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_西红柿炒土豆片_graph.json",
+      "sha256": "sha256:85c8b1bd296b27af4ac027e530cdbcdec7d34cce3ee3cef6a28a98d99044b216",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_西红柿炒鸡蛋_graph.json",
+      "sha256": "sha256:7aa0baa058241b6c51e70577be185e605310bfb572e07d0aae56ca24245d3624",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_酱爆茄子_graph.json",
+      "sha256": "sha256:7ba2f100fc23625b145bf40e01918eac333b1a09b49719508d67044825d05c63",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_酸辣土豆丝_graph.json",
+      "sha256": "sha256:d0b44981701e07e4f1f2cb1ecd0a84e4e53be43e31fd78ba938b690827917c73",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_酸辣土豆肉丝_graph.json",
+      "sha256": "sha256:50a8ab39fdfb8352b323ae70ac2841c0d6cb177ca965986089e7a6e35363ca6d",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_醋溜图土豆丝_graph.json",
+      "sha256": "sha256:97e0b26c6b1a59bb2df769aee02556f1684d08d911540989ccdea72e44b71172",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_青椒炒土豆片_graph.json",
+      "sha256": "sha256:6fb97f640b23da0692f90ba4c6676daba2350d4d45c7aa35e86938ac17c09bee",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_青椒炒肉丝_graph.json",
+      "sha256": "sha256:0b39bcf605051c72135e3175fa884907b0d2b7d600e8c713627b5768fe9af797",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_韭菜花炒肉_graph.json",
+      "sha256": "sha256:221b88fb08edfcd7a7d1a845dfd447544edb48e2ab2c210ca822a42a7ab4c05e",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_鱼香茄子_graph.json",
+      "sha256": "sha256:9b1c7ee4fe5a7fc9ef56ff3ef58bb8c10152c999edacda27bdda7f5c061f7070",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_鸡头米浓汤烩羊肚菌_graph.json",
+      "sha256": "sha256:91f139ec583431a2eb8a15d3d8576d1974ea895fc79a4df5f27a7cfc561f34b2",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    },
+    {
+      "source_path": "20260707-cooking-v3/Auto_Recipe/data/graph_data/json/dish_黑木耳炒山药_graph.json",
+      "sha256": "sha256:91703d532251aa8a9f5d1359c2f404d65c6ba2a558cf5944a64bd2f9979d724b",
+      "stage": "output",
+      "generation_group": "unknown",
+      "suitable_for": "device/graph downstream evidence only",
+      "source_uncertainty": "not asserted to be same generation as intermediate artifacts; not pure Compiler output"
+    }
+  ],
+  "counts": {
+    "stage_artifacts": 36,
+    "raw_inputs": 4,
+    "human_review": 3,
+    "downstream_non_compiler": 53
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "device_type": "btbu",
+    "source_standard_process": "dish_酸辣土豆丝_standard.json",
+    "dish_count": 1
+  },
+  "dishes": [
+    {
+      "dish_id": "dish_酸辣土豆丝",
+      "changes": [
+        {
+          "line": 19,
+          "instruction": "device.deliver_ingredient(\"蒜瓣\")",
+          "instructions": [
+            "device.deliver_ingredient(\"蒜瓣\")",
+            "device.deliver_ingredient(\"姜片\")",
+            "device.deliver_ingredient(\"辣椒段\")"
+          ],
+          "lead_ms": 15000,
+          "previous_sleep_ms": 60000,
+          "adjusted_sleep_ms": 45000,
+          "sleep_removed": false
+        },
+        {
+          "line": 29,
+          "instruction": "device.deliver_ingredient(\"土豆丝\")",
+          "instructions": [
+            "device.deliver_ingredient(\"土豆丝\")"
+          ],
+          "lead_ms": 15000,
+          "previous_sleep_ms": 30000,
+          "adjusted_sleep_ms": 15000,
+          "sleep_removed": false
+        },
+        {
+          "line": 36,
+          "instruction": "device.deliver_seasoning(\"盐\")",
+          "instructions": [
+            "device.deliver_seasoning(\"盐\")"
+          ],
+          "lead_ms": 3000,
+          "previous_sleep_ms": 60000,
+          "adjusted_sleep_ms": 57000,
+          "sleep_removed": false
+        }
+      ],
+      "skipped": [],
+      "warnings": [
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白醋”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白砂糖”不在机械臂白名单，未生成投料调用"
+      ],
+      "verdict": "needs_human",
+      "anomalies": [
+        {
+          "type": "no_previous_sleep",
+          "line": 29,
+          "detail": "土豆丝投料前最近 sleep 为爆香后 sleep(30000)，已按 15000 折算为 15000；但该行投料前原文 sleep(30000) 属爆香步骤，与主料翻炒步骤时长 60s 无关，折算归属存疑",
+          "needs_human": false
+        },
+        {
+          "type": "multiple_deliveries",
+          "line": 19,
+          "detail": "蒜瓣/姜片/辣椒段连续三条净菜投料，已按规则 5 只扣一次取 15000，correct=true，无异常",
+          "needs_human": false
+        },
+        {
+          "type": "time_conflict",
+          "line": 0,
+          "detail": "食用油加热无明确时长，系统默认 60000ms 与原文'加热至180℃'无时长描述一致，但属默认值，建议人工确认",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_酸辣土豆丝_ph2_ab0/s0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白醋”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白砂糖”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        }
+      ]
+    }
+  ]
+}

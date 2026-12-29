@@ -1,0 +1,403 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_清炒时蔬",
+  "recipe_name": "清炒时蔬",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "清淡"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "胡萝卜",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "玉米粒",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "豌豆",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "山药",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "姜丝",
+      "amount": 3,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "水淀粉",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "芝麻油",
+      "amount": 5,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 10,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_清炒时蔬",
+    "name": "清炒时蔬",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_清炒时蔬"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_清炒时蔬_P1",
+        "name": "备菜",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "切配、浸泡"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_清炒时蔬_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_清炒时蔬_P1_A0_Ss0",
+                "name": "豌豆去壳，玉米剥粒，胡萝卜切丁，山药切丁后放入冷水浸泡。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒时蔬_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "豌豆去壳，玉米剥粒，胡萝卜切丁，山药切丁后放入冷水浸泡。",
+                  "actions": [
+                    "去壳",
+                    "剥粒",
+                    "切丁",
+                    "浸泡"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "山药",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "山药丁",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒时蔬_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_清炒时蔬_P2",
+        "name": "烹调",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "爆香炒制、勾芡"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_清炒时蔬_P2_A0",
+            "name": "炒制与调味",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_清炒时蔬_P2_A0_Ss0",
+                "name": "锅中加10ml食用油，加热至160℃，放入姜丝爆香30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒时蔬_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "锅中加10ml食用油，加热至160℃，放入姜丝爆香30s。",
+                  "actions": [
+                    "加热",
+                    "爆香"
+                  ],
+                  "times": [
+                    "30s",
+                    "至160℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "食用油",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "爆香底料",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒时蔬_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_清炒时蔬_P2_A0_Ss1",
+                "name": "捞出山药丁沥干，加入全部食材，以180℃翻炒150s，加5g盐。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒时蔬_ph2_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "捞出山药丁沥干，加入全部食材，以180℃翻炒150s，加5g盐。",
+                  "actions": [
+                    "翻炒",
+                    "调味"
+                  ],
+                  "times": [
+                    "150s",
+                    "至180℃"
+                  ],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "山药丁",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炒制的时蔬",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒时蔬_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_清炒时蔬_P2_A0_Ss2",
+                "name": "加入30ml水淀粉，翻炒30s，再加入5ml芝麻油，翻炒10s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒时蔬_ph2_ab0/s2"
+                },
+                "params": {
+                  "step_id": "s2",
+                  "name": "加入30ml水淀粉，翻炒30s，再加入5ml芝麻油，翻炒10s。",
+                  "actions": [
+                    "翻炒",
+                    "勾芡"
+                  ],
+                  "times": [
+                    "30s",
+                    "10s"
+                  ],
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "inputs": {
+                  "name": "水淀粉",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "清炒时蔬",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒时蔬_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_清炒时蔬_P3",
+        "name": "美化",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_清炒时蔬_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_清炒时蔬_P3_A0_Ss0",
+                "name": "装盘。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒时蔬_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "装盘。",
+                  "actions": [
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "清炒时蔬",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "清炒时蔬成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_清炒时蔬_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

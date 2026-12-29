@@ -1,0 +1,218 @@
+{
+  "schema": "GM-01b-derived-response-table-1",
+  "fixture": "historical-04",
+  "legacy_call_count": 10,
+  "v2_call_count": 10,
+  "responses": [
+    {
+      "task": "structure",
+      "payload": "[{\"dimension\":\"菜系\",\"value\":\"家常菜\"},{\"dimension\":\"口味\",\"value\":\"咸鲜\"},{\"dimension\":\"技法\",\"value\":\"炖\"},{\"dimension\":\"场景\",\"value\":\"晚餐\"},{\"dimension\":\"难度\",\"value\":\"初级\"}]",
+      "legacy_request_hash": "sha256:7c6208c99710fa51d99f3614d163db86b4f2088824b60691e322d093faaba138",
+      "v2_request_hash": "sha256:7c6208c99710fa51d99f3614d163db86b4f2088824b60691e322d093faaba138",
+      "provenance": {
+        "kind": "derived_from_recorded_stage_artifact",
+        "source_file": "tests/replay/fixtures/historical-04/04_structured.json",
+        "source_sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+        "conversion_rule": "join steps by exact name; map phase/local indexes in 03_refined source order; copy only tags, phase assignment, abstract grouping, actions/times/input_state/output_state/hint; omit step_id, depends_on, edges, diagnostics",
+        "related_source_file": "tests/replay/fixtures/historical-04/03_refined.json",
+        "related_source_sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+        "field_paths": [
+          "04_structured.tags",
+          "04_structured.abstracts",
+          "04_structured.steps[].name/actions/times/input_state/output_state/_llm_depends_on_hint",
+          "03_refined.steps[]",
+          "03_refined.ingredients[]"
+        ]
+      }
+    },
+    {
+      "task": "structure",
+      "payload": "{\"0\":1,\"1\":2,\"2\":2,\"3\":2,\"4\":3}",
+      "legacy_request_hash": "sha256:42de575e7b53a85b9de21375a782031a08f937effc4930f6120aa2763ff6eb41",
+      "v2_request_hash": "sha256:42de575e7b53a85b9de21375a782031a08f937effc4930f6120aa2763ff6eb41",
+      "provenance": {
+        "kind": "derived_from_recorded_stage_artifact",
+        "source_file": "tests/replay/fixtures/historical-04/04_structured.json",
+        "source_sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+        "conversion_rule": "join steps by exact name; map phase/local indexes in 03_refined source order; copy only tags, phase assignment, abstract grouping, actions/times/input_state/output_state/hint; omit step_id, depends_on, edges, diagnostics",
+        "related_source_file": "tests/replay/fixtures/historical-04/03_refined.json",
+        "related_source_sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+        "field_paths": [
+          "04_structured.tags",
+          "04_structured.abstracts",
+          "04_structured.steps[].name/actions/times/input_state/output_state/_llm_depends_on_hint",
+          "03_refined.steps[]",
+          "03_refined.ingredients[]"
+        ]
+      }
+    },
+    {
+      "task": "structure",
+      "payload": "{\"食材预处理\":[0]}",
+      "legacy_request_hash": "sha256:056bf9c6000c37f62204c98b4d7a050456e46e350a215d4d7d46c7264be540c5",
+      "v2_request_hash": "sha256:056bf9c6000c37f62204c98b4d7a050456e46e350a215d4d7d46c7264be540c5",
+      "provenance": {
+        "kind": "derived_from_recorded_stage_artifact",
+        "source_file": "tests/replay/fixtures/historical-04/04_structured.json",
+        "source_sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+        "conversion_rule": "join steps by exact name; map phase/local indexes in 03_refined source order; copy only tags, phase assignment, abstract grouping, actions/times/input_state/output_state/hint; omit step_id, depends_on, edges, diagnostics",
+        "related_source_file": "tests/replay/fixtures/historical-04/03_refined.json",
+        "related_source_sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+        "field_paths": [
+          "04_structured.tags",
+          "04_structured.abstracts",
+          "04_structured.steps[].name/actions/times/input_state/output_state/_llm_depends_on_hint",
+          "03_refined.steps[]",
+          "03_refined.ingredients[]"
+        ]
+      }
+    },
+    {
+      "task": "structure",
+      "payload": "[{\"local_index\":0,\"actions\":[\"洗净\",\"切块\",\"去皮\",\"切葱花\"],\"times\":[],\"input_state\":{\"name\":\"鸡腿肉\",\"category\":\"ingredient\"},\"output_state\":{\"name\":\"鸡腿肉\",\"category\":\"ingredient\"},\"uncertain_depends_on_hint\":\"\"}]",
+      "legacy_request_hash": "sha256:5390d4b09e60b616d73aced6aa32d02d2a23a8d3829f172a7d2ac6dc24c57421",
+      "v2_request_hash": "sha256:5390d4b09e60b616d73aced6aa32d02d2a23a8d3829f172a7d2ac6dc24c57421",
+      "provenance": {
+        "kind": "derived_from_recorded_stage_artifact",
+        "source_file": "tests/replay/fixtures/historical-04/04_structured.json",
+        "source_sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+        "conversion_rule": "join steps by exact name; map phase/local indexes in 03_refined source order; copy only tags, phase assignment, abstract grouping, actions/times/input_state/output_state/hint; omit step_id, depends_on, edges, diagnostics",
+        "related_source_file": "tests/replay/fixtures/historical-04/03_refined.json",
+        "related_source_sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+        "field_paths": [
+          "04_structured.tags",
+          "04_structured.abstracts",
+          "04_structured.steps[].name/actions/times/input_state/output_state/_llm_depends_on_hint",
+          "03_refined.steps[]",
+          "03_refined.ingredients[]"
+        ]
+      }
+    },
+    {
+      "task": "structure",
+      "payload": "{\"鸡肉翻炒\":[0],\"蔬菜炖煮\":[1],\"调味收汁盛盘\":[2]}",
+      "legacy_request_hash": "sha256:eff177f661db66633e3bc4dcba35a44d05cd75a9777a987f7e53746d1098d196",
+      "v2_request_hash": "sha256:eff177f661db66633e3bc4dcba35a44d05cd75a9777a987f7e53746d1098d196",
+      "provenance": {
+        "kind": "derived_from_recorded_stage_artifact",
+        "source_file": "tests/replay/fixtures/historical-04/04_structured.json",
+        "source_sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+        "conversion_rule": "join steps by exact name; map phase/local indexes in 03_refined source order; copy only tags, phase assignment, abstract grouping, actions/times/input_state/output_state/hint; omit step_id, depends_on, edges, diagnostics",
+        "related_source_file": "tests/replay/fixtures/historical-04/03_refined.json",
+        "related_source_sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+        "field_paths": [
+          "04_structured.tags",
+          "04_structured.abstracts",
+          "04_structured.steps[].name/actions/times/input_state/output_state/_llm_depends_on_hint",
+          "03_refined.steps[]",
+          "03_refined.ingredients[]"
+        ]
+      }
+    },
+    {
+      "task": "structure",
+      "payload": "[{\"local_index\":0,\"actions\":[\"加热食用油\",\"翻炒\"],\"times\":[],\"input_state\":{\"name\":\"鸡腿肉\",\"category\":\"ingredient\"},\"output_state\":{\"name\":\"翻炒变色的鸡腿肉\",\"category\":\"intermediate\"},\"uncertain_depends_on_hint\":\"\"}]",
+      "legacy_request_hash": "sha256:7a18247a4c2c224fb8db29a3eb55302473fa6ff7d08c4f0c0f5191020062fc95",
+      "v2_request_hash": "sha256:7a18247a4c2c224fb8db29a3eb55302473fa6ff7d08c4f0c0f5191020062fc95",
+      "provenance": {
+        "kind": "derived_from_recorded_stage_artifact",
+        "source_file": "tests/replay/fixtures/historical-04/04_structured.json",
+        "source_sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+        "conversion_rule": "join steps by exact name; map phase/local indexes in 03_refined source order; copy only tags, phase assignment, abstract grouping, actions/times/input_state/output_state/hint; omit step_id, depends_on, edges, diagnostics",
+        "related_source_file": "tests/replay/fixtures/historical-04/03_refined.json",
+        "related_source_sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+        "field_paths": [
+          "04_structured.tags",
+          "04_structured.abstracts",
+          "04_structured.steps[].name/actions/times/input_state/output_state/_llm_depends_on_hint",
+          "03_refined.steps[]",
+          "03_refined.ingredients[]"
+        ]
+      }
+    },
+    {
+      "task": "structure",
+      "payload": "[{\"local_index\":0,\"actions\":[\"翻炒\",\"加入清水\",\"烧开\",\"转小火\",\"炖煮\"],\"times\":[],\"input_state\":{\"name\":\"翻炒变色的鸡腿肉\",\"category\":\"intermediate\"},\"output_state\":{\"name\":\"炖煮至食材熟透的鸡腿肉土豆胡萝卜\",\"category\":\"intermediate\"},\"uncertain_depends_on_hint\":\"\"}]",
+      "legacy_request_hash": "sha256:a9b458bf6f8741298ab45ea23ff3d2595b52946b792819decb07281ce992d09a",
+      "v2_request_hash": "sha256:a9b458bf6f8741298ab45ea23ff3d2595b52946b792819decb07281ce992d09a",
+      "provenance": {
+        "kind": "derived_from_recorded_stage_artifact",
+        "source_file": "tests/replay/fixtures/historical-04/04_structured.json",
+        "source_sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+        "conversion_rule": "join steps by exact name; map phase/local indexes in 03_refined source order; copy only tags, phase assignment, abstract grouping, actions/times/input_state/output_state/hint; omit step_id, depends_on, edges, diagnostics",
+        "related_source_file": "tests/replay/fixtures/historical-04/03_refined.json",
+        "related_source_sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+        "field_paths": [
+          "04_structured.tags",
+          "04_structured.abstracts",
+          "04_structured.steps[].name/actions/times/input_state/output_state/_llm_depends_on_hint",
+          "03_refined.steps[]",
+          "03_refined.ingredients[]"
+        ]
+      }
+    },
+    {
+      "task": "structure",
+      "payload": "[{\"local_index\":0,\"actions\":[\"洗净\",\"切块\",\"去皮\",\"切葱花\",\"预热\",\"翻炒\",\"加入\",\"烧开\",\"炖煮\",\"调味\",\"收汁\",\"盛盘\",\"撒葱花\"],\"times\":[\"约20分钟\"],\"input_state\":{\"name\":\"鸡腿肉\",\"category\":\"ingredient\"},\"output_state\":{\"name\":\"炖煮至食材熟透的鸡腿肉土豆胡萝卜\",\"category\":\"intermediate\"},\"uncertain_depends_on_hint\":\"\"}]",
+      "legacy_request_hash": "sha256:860bbaafac8c5c4887197e1b7a233936712b1a0f86772c9b1172e80b24792267",
+      "v2_request_hash": "sha256:860bbaafac8c5c4887197e1b7a233936712b1a0f86772c9b1172e80b24792267",
+      "provenance": {
+        "kind": "derived_from_recorded_stage_artifact",
+        "source_file": "tests/replay/fixtures/historical-04/04_structured.json",
+        "source_sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+        "conversion_rule": "join steps by exact name; map phase/local indexes in 03_refined source order; copy only tags, phase assignment, abstract grouping, actions/times/input_state/output_state/hint; omit step_id, depends_on, edges, diagnostics",
+        "related_source_file": "tests/replay/fixtures/historical-04/03_refined.json",
+        "related_source_sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+        "field_paths": [
+          "04_structured.tags",
+          "04_structured.abstracts",
+          "04_structured.steps[].name/actions/times/input_state/output_state/_llm_depends_on_hint",
+          "03_refined.steps[]",
+          "03_refined.ingredients[]"
+        ]
+      }
+    },
+    {
+      "task": "structure",
+      "payload": "{\"装盘点缀\":[0]}",
+      "legacy_request_hash": "sha256:58e86a264ff1905254213b00f9de1d74037c552c7f8686e0a8fb33d8937f73de",
+      "v2_request_hash": "sha256:58e86a264ff1905254213b00f9de1d74037c552c7f8686e0a8fb33d8937f73de",
+      "provenance": {
+        "kind": "derived_from_recorded_stage_artifact",
+        "source_file": "tests/replay/fixtures/historical-04/04_structured.json",
+        "source_sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+        "conversion_rule": "join steps by exact name; map phase/local indexes in 03_refined source order; copy only tags, phase assignment, abstract grouping, actions/times/input_state/output_state/hint; omit step_id, depends_on, edges, diagnostics",
+        "related_source_file": "tests/replay/fixtures/historical-04/03_refined.json",
+        "related_source_sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+        "field_paths": [
+          "04_structured.tags",
+          "04_structured.abstracts",
+          "04_structured.steps[].name/actions/times/input_state/output_state/_llm_depends_on_hint",
+          "03_refined.steps[]",
+          "03_refined.ingredients[]"
+        ]
+      }
+    },
+    {
+      "task": "structure",
+      "payload": "[{\"local_index\":0,\"actions\":[\"盛入\",\"撒\",\"点缀\",\"上桌\"],\"times\":[],\"input_state\":{\"name\":\"炖煮至食材熟透的鸡腿肉土豆胡萝卜\",\"category\":\"intermediate\"},\"output_state\":{\"name\":\"炖煮至食材熟透的鸡腿肉土豆胡萝卜\",\"category\":\"intermediate\"},\"uncertain_depends_on_hint\":\"\"}]",
+      "legacy_request_hash": "sha256:c7c74ce598766692640901b3ff676e68aa1bc7eab2fc10b2f8a018ded0fdb6d7",
+      "v2_request_hash": "sha256:c7c74ce598766692640901b3ff676e68aa1bc7eab2fc10b2f8a018ded0fdb6d7",
+      "provenance": {
+        "kind": "derived_from_recorded_stage_artifact",
+        "source_file": "tests/replay/fixtures/historical-04/04_structured.json",
+        "source_sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+        "conversion_rule": "join steps by exact name; map phase/local indexes in 03_refined source order; copy only tags, phase assignment, abstract grouping, actions/times/input_state/output_state/hint; omit step_id, depends_on, edges, diagnostics",
+        "related_source_file": "tests/replay/fixtures/historical-04/03_refined.json",
+        "related_source_sha256": "sha256:7fc364250277db2b7f4b9a3aab9cb6db37c75b98a350a61af4359cf64a284759",
+        "field_paths": [
+          "04_structured.tags",
+          "04_structured.abstracts",
+          "04_structured.steps[].name/actions/times/input_state/output_state/_llm_depends_on_hint",
+          "03_refined.steps[]",
+          "03_refined.ingredients[]"
+        ]
+      }
+    }
+  ]
+}

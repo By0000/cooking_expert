@@ -1,0 +1,522 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_清炒小菜",
+  "recipe_name": "清炒小菜",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "清淡"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "长豆角",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "香菇",
+      "amount": 80,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "料酒",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_清炒小菜",
+    "name": "清炒小菜",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_清炒小菜"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_清炒小菜_P1",
+        "name": "备菜",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "切配"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_清炒小菜_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_清炒小菜_P1_A0_Ss0",
+                "name": "胡萝卜切条，香菇切片，长豆角切段，葱切片，姜切片。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒小菜_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "胡萝卜切条，香菇切片，长豆角切段，葱切片，姜切片。",
+                  "actions": [
+                    "切条",
+                    "切片",
+                    "切段"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "胡萝卜",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "胡萝卜条",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒小菜_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_清炒小菜_P2",
+        "name": "烹调",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "炒制调味"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_清炒小菜_P2_A0",
+            "name": "炒制与调味",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_清炒小菜_P2_A0_Ss0",
+                "name": "锅加热至180℃，倒入15ml食用油，加热至油温120℃。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒小菜_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "锅加热至180℃，倒入15ml食用油，加热至油温120℃。",
+                  "actions": [
+                    "加热"
+                  ],
+                  "times": [
+                    "至180℃",
+                    "至120℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "食用油",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "热油",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒小菜_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_清炒小菜_P2_A0_Ss1",
+                "name": "加入葱、姜，在180℃下翻炒30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒小菜_ph2_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "加入葱、姜，在180℃下翻炒30s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "30s",
+                    "至180℃"
+                  ],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "葱",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "爆香底料",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒小菜_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_清炒小菜_P2_A0_Ss2",
+                "name": "加入胡萝卜条，在180℃下翻炒30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒小菜_ph2_ab0/s2"
+                },
+                "params": {
+                  "step_id": "s2",
+                  "name": "加入胡萝卜条，在180℃下翻炒30s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "30s",
+                    "至180℃"
+                  ],
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "inputs": {
+                  "name": "胡萝卜条",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炒制的胡萝卜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒小菜_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_清炒小菜_P2_A0_Ss3",
+                "name": "加入长豆角段，在180℃下翻炒60s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒小菜_ph2_ab0/s3"
+                },
+                "params": {
+                  "step_id": "s3",
+                  "name": "加入长豆角段，在180℃下翻炒60s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "60s",
+                    "至180℃"
+                  ],
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "inputs": {
+                  "name": "长豆角段",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炒制的豆角",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒小菜_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_清炒小菜_P2_A0_Ss4",
+                "name": "加入香菇片，在180℃下翻炒60s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒小菜_ph2_ab0/s4"
+                },
+                "params": {
+                  "step_id": "s4",
+                  "name": "加入香菇片，在180℃下翻炒60s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "60s",
+                    "至180℃"
+                  ],
+                  "depends_on": [
+                    "s3"
+                  ]
+                },
+                "inputs": {
+                  "name": "香菇片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炒制的香菇",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒小菜_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s3"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_清炒小菜_P2_A0_Ss5",
+                "name": "加入料酒，在180℃下翻炒30s；加入盐，在180℃下翻炒30s即可出锅。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒小菜_ph2_ab0/s5"
+                },
+                "params": {
+                  "step_id": "s5",
+                  "name": "加入料酒，在180℃下翻炒30s；加入盐，在180℃下翻炒30s即可出锅。",
+                  "actions": [
+                    "翻炒",
+                    "调味",
+                    "出锅"
+                  ],
+                  "times": [
+                    "30s",
+                    "30s",
+                    "至180℃"
+                  ],
+                  "depends_on": [
+                    "s4"
+                  ]
+                },
+                "inputs": {
+                  "name": "料酒",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "清炒小菜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒小菜_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s4"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_清炒小菜_P3",
+        "name": "美化",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_清炒小菜_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_清炒小菜_P3_A0_Ss0",
+                "name": "装盘。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒小菜_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "装盘。",
+                  "actions": [
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "清炒小菜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "清炒小菜成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_清炒小菜_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

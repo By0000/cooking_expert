@@ -1,0 +1,414 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_芝士虾仁披萨",
+  "recipe_name": "芝士虾仁披萨",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "智能餐厅"
+    },
+    {
+      "dimension": "技法",
+      "value": "烤"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸香"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "高筋面粉",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "甜椒",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "培根",
+      "amount": 60,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "芝士条",
+      "amount": 120,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "虾仁",
+      "amount": 180,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "洋葱",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "帕玛森干酪番茄酱",
+      "amount": 150,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "大蒜粉",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "马苏里拉奶酪丝",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "帕玛森芝士粉",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "水",
+      "amount": 110,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "橄榄油",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡椒粉",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "干酵母粉",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_芝士虾仁披萨",
+    "name": "芝士虾仁披萨",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_芝士虾仁披萨"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_芝士虾仁披萨_P1",
+        "name": "备料",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "揉面发酵、备料"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_芝士虾仁披萨_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_芝士虾仁披萨_P1_A0_Ss0",
+                "name": "高筋面粉、干酵母、盐、糖、水、橄榄油揉成面团，38℃发酵45分钟至2倍大；虾仁加胡椒粉腌10分钟，洋葱甜椒切小块，培根切片，番茄酱加大蒜粉调成蒜味酱。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_芝士虾仁披萨_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "高筋面粉、干酵母、盐、糖、水、橄榄油揉成面团，38℃发酵45分钟至2倍大；虾仁加胡椒粉腌10分钟，洋葱甜椒切小块，培根切片，番茄酱加大蒜粉调成蒜味酱。",
+                  "actions": [
+                    "揉面",
+                    "发酵",
+                    "腌制"
+                  ],
+                  "times": [
+                    "45分钟",
+                    "至38℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "高筋面粉",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "披萨饼坯与配料",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_芝士虾仁披萨_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_芝士虾仁披萨_P2",
+        "name": "烹饪",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "预热与烘烤"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_芝士虾仁披萨_P2_A0",
+            "name": "预热",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_芝士虾仁披萨_P2_A0_Ss0",
+                "name": "蒸烤箱启动【芝士虾仁披萨】菜单，190℃开始预热。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_芝士虾仁披萨_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "蒸烤箱启动【芝士虾仁披萨】菜单，190℃开始预热。",
+                  "actions": [
+                    "预热"
+                  ],
+                  "times": [
+                    "至190℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "设备",
+                  "category": "device",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "预热完成",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_芝士虾仁披萨_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "function_id": "F_dish_芝士虾仁披萨_P2_A1",
+            "name": "主烹饪",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/1"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_芝士虾仁披萨_P2_A1_Ss0",
+                "name": "擀开面团压平卷芝士条边，涂蒜味番茄酱，撒洋葱培根虾仁甜椒马苏里拉；预热结束后烤盘放腔体中层，关炉门，烘烤模式190℃烤21分钟至芝士融化饼皮上色。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_芝士虾仁披萨_ph2_ab1/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "擀开面团压平卷芝士条边，涂蒜味番茄酱，撒洋葱培根虾仁甜椒马苏里拉；预热结束后烤盘放腔体中层，关炉门，烘烤模式190℃烤21分钟至芝士融化饼皮上色。",
+                  "actions": [
+                    "烤",
+                    "烹饪"
+                  ],
+                  "times": [
+                    "21分钟"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "披萨饼坯与配料",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "烤好的披萨",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_芝士虾仁披萨_ph2_ab1"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_芝士虾仁披萨_P3",
+        "name": "出品",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "切块装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_芝士虾仁披萨_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_芝士虾仁披萨_P3_A0_Ss0",
+                "name": "烤好之后取出切块食用。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_芝士虾仁披萨_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "烤好之后取出切块食用。",
+                  "actions": [
+                    "取出",
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "烤好的披萨",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "芝士虾仁披萨成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_芝士虾仁披萨_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

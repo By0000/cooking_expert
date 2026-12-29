@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-24T07:53:07.169Z",
+  "mode": "read-only HTTP, no mutations",
+  "backend": "http://127.0.0.1:8003",
+  "frontend": "http://127.0.0.1:5174",
+  "checks": [
+    {
+      "layer": "raw",
+      "total": 264,
+      "asset_id": "recipe:188",
+      "revision": 1,
+      "proxyEqual": true,
+      "expertAssetEqual": true
+    },
+    {
+      "layer": "refined",
+      "total": 10,
+      "asset_id": "recipe:dish_宫保鸡丁",
+      "revision": 1,
+      "proxyEqual": true,
+      "expertAssetEqual": true
+    },
+    {
+      "layer": "process",
+      "total": 49,
+      "asset_id": "process:dish_冬笋炒肉丝",
+      "revision": 1,
+      "proxyEqual": true,
+      "expertAssetEqual": true
+    },
+    {
+      "layer": "device",
+      "total": 55,
+      "asset_id": "artifact:dish_冬笋炒肉丝:btbu_robot",
+      "revision": 2,
+      "proxyEqual": true,
+      "expertAssetEqual": true
+    }
+  ]
+}

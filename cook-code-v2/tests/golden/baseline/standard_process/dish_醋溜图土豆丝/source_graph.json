@@ -1,0 +1,260 @@
+{
+  "dish": {
+    "dish_id": "dish_醋溜图土豆丝",
+    "name": "醋溜图土豆丝"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": 400,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "醋",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "干辣椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "酸辣"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "切丝、浸泡"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "爆香炒制、调味"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_醋溜图土豆丝_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "土豆切丝，浸泡凉水900s，捞出沥干。",
+        "actions": [
+          "切丝",
+          "浸泡"
+        ],
+        "times": [
+          "900s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "土豆",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "土豆丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_醋溜图土豆丝_ph1_ab0"
+        }
+      }
+    ],
+    "dish_醋溜图土豆丝_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅加热倒入15ml食用油，加热至180℃，放入干辣椒和蒜，爆香30s。",
+        "actions": [
+          "加热",
+          "爆香"
+        ],
+        "times": [
+          "30s",
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "食用油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "爆香底料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_醋溜图土豆丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "放入土豆丝，中火（170℃）翻炒300s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "300s",
+          "至170℃"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "土豆丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的土豆丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_醋溜图土豆丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "加入盐和糖，翻炒均匀。",
+        "actions": [
+          "翻炒",
+          "调味"
+        ],
+        "times": [],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "盐",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "调味的土豆丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_醋溜图土豆丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s3",
+        "name": "加入醋，继续翻炒30s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "30s"
+        ],
+        "depends_on": [
+          "s2"
+        ],
+        "input_state": {
+          "name": "醋",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "醋溜土豆丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_醋溜图土豆丝_ph2_ab0"
+        }
+      }
+    ],
+    "dish_醋溜图土豆丝_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "醋溜土豆丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "醋溜土豆丝成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_醋溜图土豆丝_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

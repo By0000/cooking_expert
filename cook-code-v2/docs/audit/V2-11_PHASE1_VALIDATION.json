@@ -1,0 +1,48 @@
+{
+  "preserved_existing_files": [
+    {
+      "path": "README.md",
+      "unchanged": true
+    },
+    {
+      "path": "config/graph.toml",
+      "unchanged": true
+    },
+    {
+      "path": "config/llm.toml",
+      "unchanged": true
+    },
+    {
+      "path": "secrets.toml.example",
+      "unchanged": true
+    },
+    {
+      "path": "docs/audit/V2-10_DEEPSEEK_FINAL_REVIEW.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/audit/V2-11_PHASE1_IMPLEMENTATION_PLAN.md",
+      "unchanged": true
+    },
+    {
+      "path": "docs/audit/V2_FUNCTIONAL_PARITY_AUDIT.md",
+      "unchanged": true
+    },
+    {
+      "path": "var\\graph-demo\\registry.sqlite3",
+      "unchanged": true
+    }
+  ],
+  "existing_interface_checks_preserved": true,
+  "targeted_tests": {
+    "passed": 38,
+    "framework": "system Python pytest 9.1.1",
+    "command": "python scripts/run_phase1_checks.py tests/unit/test_recipe_management.py tests/unit/test_review_workflow.py tests/unit/test_asset_store.py tests/unit/test_agent_integration.py tests/unit/test_graph.py tests/compiler_legacy/test_pipeline_recovery.py tests/compiler_legacy/test_pipeline_branches.py tests/boundary/test_no_destructive_routes.py"
+  },
+  "frontend_build": "PASS",
+  "frontend_ssr_checks": 19,
+  "live_frontend_http": "NOT VERIFIED; server not running",
+  "external_llm_neo4j_device": "not called",
+  "production_database_unchanged": true,
+  "production_data_schema_written": false
+}

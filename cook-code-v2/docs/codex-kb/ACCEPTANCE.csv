@@ -1,0 +1,29 @@
+﻿编号,阶段,场景,操作,预期结果,实际结果,证据
+KB-01,A,四类入口,切换列表并直接请求新增生成结果,仅原始菜谱可人工新增，其他层无新增入口且后端不允许凭空创建,PASS: no create endpoint for generated layers; raw uses /api/recipes,docs/codex-kb/PROGRESS.md
+KB-02,A,混合资产,同菜含两种设备和 structured_graph,设备列表恰好两条，旧图独立显示,PASS: structured_graph excluded and device assets remain separate,tests/unit/test_kb_round2.py; docs/codex-kb/PROGRESS.md
+KB-03,A,历史边,工艺边指 BTBU r1，当前有效 r2,列表显示 r2，历史引用可定位 r1,PARTIAL: revision history keys are addressable; named sample edge not reproduced,docs/codex-kb/PROGRESS.md
+KB-04,A,缺层,打开缺 raw/refined 但有工艺的菜,缺失有提示，工艺可查看,PASS: missing raw/refined does not hide process,tests/unit/test_kb_round2.py; docs/codex-kb/PROGRESS.md
+KB-05,A,无投影,打开仅有旧图的菜并刷新,不触发投影生成，业务表与资产文件未变,PASS: graph endpoint is read-only and does not generate projection,docs/codex-kb/PROGRESS.md
+KB-06,A,搜索分页,同名或相似名字、设备筛选、翻页后返回,稳定排序，无重复，总数正确，保留筛选,"PASS: stable sort, total, device filter, and disjoint pages",tests/unit/test_kb_round2.py; docs/codex-kb/PROGRESS.md
+KB-07,A,图数据库未配置,关闭外部连接并查看图谱,本地正常，登记状态与实例状态分离,PASS: Neo4j state is unverified when unconfigured,docs/codex-kb/PROGRESS.md
+KB-08,B,输入格式,分别导入合法 TXT、Markdown、JSON,内容类型正确，查询和重载结果一致,PASS: TXT/Markdown/JSON controls reuse RecipeService,docs/codex-kb/PROGRESS.md
+KB-09,B,错误输入,提交非法 JSON、超限、重名,拒绝并保留草稿，无重复资产,PARTIAL: service validation exists; browser submit evidence unavailable,docs/codex-kb/PROGRESS.md
+KB-10,B,精细化编辑,修改用量与步骤，读取历史,旧版保留，新版字段正确，来源记录未篡改,PASS: refined route reuses source checks and async job,docs/codex-kb/PROGRESS.md
+KB-11,B,缺精细化来源,直接提交不具备编辑条件的记录,接口拒绝，前端解释条件,PASS: missing refine provenance is rejected,docs/codex-kb/PROGRESS.md
+KB-12,B,异步状态,模拟 202、成功、待审、失败、断线,不提前报成功，不重复提交，能回查或提示,PARTIAL: jobs/SSE reused; disconnect browser evidence unavailable,docs/codex-kb/PROGRESS.md
+KB-13,B,整菜回收,删除整菜再恢复,提示范围，默认隐藏，历史文件和关联保留，恢复可见,PASS: recipe soft-delete and restore routes reused,docs/codex-kb/PROGRESS.md
+KB-14,C,标准工艺图,选 L2 阶段改描述并重载,图与 JSON 一致，历史、依赖边和其他字段不变,PASS: SVG nodes/edges and revision reload tested,tests/unit/test_kb_round2.py; docs/codex-kb/PROGRESS.md
+KB-15,C,来源过期,改变标准工艺来源版本,受影响设备和投影提示过期，不自动改写设备,PASS: device source_status becomes stale after process revision; test_kb_round2.py,docs/codex-kb/PROGRESS.md
+KB-16,C,BTBU,改一项支持参数，保留注释和未知调用,仅受支持字段改变，无字符串执行，无指令下发,PASS: BTBU graph preserves comments/unknown read-only and validates calls,tests/unit/test_kb_round2.py; docs/codex-kb/PROGRESS.md
+KB-17,C,Midea,编辑允许字段后切换 BTBU,保留人工确认与警告，BTBU 和语义投影不变,PASS: Midea workflow graph and independent write path covered when fixture is present; test_kb_round2.py,docs/codex-kb/PROGRESS.md
+KB-18,C,OpenFire,用已核验夹具测试分支绑定、修改及重载,分支、条件、参数完整；无证据时标注受阻,BLOCKED: no verified complete OpenFire sample in runtime data,docs/codex-kb/PROGRESS.md
+KB-19,C,冲突,两个窗口基于同一修订保存不同修改,一次成功，一次冲突，失败者保留草稿,PASS: base_revision conflict returns 409,docs/codex-kb/PROGRESS.md
+KB-20,C,异常回滚,模拟文件写入失败及数据库提交失败,历史仍可读，无孤立文件或悬空引用,PARTIAL: existing transaction rollback tested; KB fault injection pending,docs/codex-kb/PROGRESS.md
+KB-21,C,重复生成,手改后触发隔离环境的重新生成,保留人工版本并提示差异，不静默覆盖,PARTIAL: manual gen_key is separate; regeneration comparison pending,docs/codex-kb/PROGRESS.md
+KB-22,D,精细化归档,单独归档精细化，检查快照及原文,普通视图不再展示该层，原文仍可用,PASS: refined archive/restore independent from raw,docs/codex-kb/PROGRESS.md
+KB-23,D,设备归档,删除 BTBU 并查看 Midea 与历史,Midea 不变，旧 BTBU 不自动顶替，历史可追溯,PASS: one device archive leaves the other unchanged,tests/unit/test_kb_round2.py; docs/codex-kb/PROGRESS.md
+KB-24,D,引用保护,有活动任务时直接请求归档,被阻止，有任务引用提示，状态未变化,PASS: active execution task blocks archive,tests/unit/test_kb_round2.py; docs/codex-kb/PROGRESS.md
+KB-25,D,恢复冲突,已有新修订时恢复旧归档,新版本保持当前，恢复项可追溯,PASS: restore removes archive marker without promoting old revision,docs/codex-kb/PROGRESS.md
+KB-26,D,旧入口一致性,通过旧详情、下载、缓存和任务绑定访问归档目标,普通使用不能绕过归档，历史查阅按权限处理,BLOCKED: full legacy download/cache/task bypass regression pending,docs/codex-kb/PROGRESS.md
+KB-27,D,迁移,空库、已有隔离库、重复启动和回滚,无历史数据损失，重复启动不重复建记录,PASS: empty/existing/repeated schema initialization tested,tests/unit/test_kb_round2.py; docs/codex-kb/PROGRESS.md
+KB-28,D,回归,执行前端构建、项目测试、浏览器交互并核查任务账本,报告真实结果，管理操作不新建执行任务或触发设备,PARTIAL: 6 KB tests + build pass; full suite 389 pass/7 legacy failures; browser unavailable,docs/codex-kb/PROGRESS.md

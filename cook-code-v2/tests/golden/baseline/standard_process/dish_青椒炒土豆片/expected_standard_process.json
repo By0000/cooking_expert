@@ -1,0 +1,495 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_青椒炒土豆片",
+  "recipe_name": "青椒炒土豆片",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "青椒",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "土豆",
+      "amount": 400,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 20,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡椒粉",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "五香粉",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "生抽",
+      "amount": 15,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "蒜末",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜末",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱花",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡精",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_青椒炒土豆片",
+    "name": "青椒炒土豆片",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_青椒炒土豆片"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_青椒炒土豆片_P1",
+        "name": "备菜",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "切配"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_青椒炒土豆片_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_青椒炒土豆片_P1_A0_Ss0",
+                "name": "青椒洗净撕成片；土豆洗净去皮切成片。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_青椒炒土豆片_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "青椒洗净撕成片；土豆洗净去皮切成片。",
+                  "actions": [
+                    "撕片",
+                    "切片"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "青椒",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "青椒片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_青椒炒土豆片_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_青椒炒土豆片_P2",
+        "name": "烹调",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "爆香炒制、调味"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_青椒炒土豆片_P2_A0",
+            "name": "炒制与调味",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_青椒炒土豆片_P2_A0_Ss0",
+                "name": "加热炒锅中的食用油至180℃。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_青椒炒土豆片_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "加热炒锅中的食用油至180℃。",
+                  "actions": [
+                    "加热"
+                  ],
+                  "times": [
+                    "至180℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "食用油",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "热油",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_青椒炒土豆片_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_青椒炒土豆片_P2_A0_Ss1",
+                "name": "加入蒜末、姜末，爆香10s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_青椒炒土豆片_ph2_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "加入蒜末、姜末，爆香10s。",
+                  "actions": [
+                    "爆香"
+                  ],
+                  "times": [
+                    "10s"
+                  ],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "蒜末",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "爆香底料",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_青椒炒土豆片_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_青椒炒土豆片_P2_A0_Ss2",
+                "name": "加入土豆片，调至160℃，翻炒120s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_青椒炒土豆片_ph2_ab0/s2"
+                },
+                "params": {
+                  "step_id": "s2",
+                  "name": "加入土豆片，调至160℃，翻炒120s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "120s",
+                    "至160℃"
+                  ],
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "inputs": {
+                  "name": "土豆片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炒制的土豆片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_青椒炒土豆片_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_青椒炒土豆片_P2_A0_Ss3",
+                "name": "加入五香粉、胡椒粉、生抽，炒匀30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_青椒炒土豆片_ph2_ab0/s3"
+                },
+                "params": {
+                  "step_id": "s3",
+                  "name": "加入五香粉、胡椒粉、生抽，炒匀30s。",
+                  "actions": [
+                    "调味",
+                    "翻炒"
+                  ],
+                  "times": [
+                    "30s"
+                  ],
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "inputs": {
+                  "name": "生抽",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "调味的土豆片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_青椒炒土豆片_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_青椒炒土豆片_P2_A0_Ss4",
+                "name": "加入青椒片，调至160℃，翻炒90s；加入盐、葱花、鸡精，炒匀30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_青椒炒土豆片_ph2_ab0/s4"
+                },
+                "params": {
+                  "step_id": "s4",
+                  "name": "加入青椒片，调至160℃，翻炒90s；加入盐、葱花、鸡精，炒匀30s。",
+                  "actions": [
+                    "翻炒",
+                    "调味"
+                  ],
+                  "times": [
+                    "90s",
+                    "30s",
+                    "至160℃"
+                  ],
+                  "depends_on": [
+                    "s3"
+                  ]
+                },
+                "inputs": {
+                  "name": "青椒片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "青椒炒土豆片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_青椒炒土豆片_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s3"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_青椒炒土豆片_P3",
+        "name": "美化",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_青椒炒土豆片_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_青椒炒土豆片_P3_A0_Ss0",
+                "name": "盛出装盘。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_青椒炒土豆片_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "盛出装盘。",
+                  "actions": [
+                    "盛出",
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "青椒炒土豆片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "青椒炒土豆片成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_青椒炒土豆片_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "dish": {
+    "dish_id": "dish_清炒山药",
+    "name": "清炒山药"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "铁棍山药",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "黄瓜",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干木耳",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡精",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "清淡"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "切配、泡发、焯水"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "炒制调味"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_清炒山药_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "山药去皮洗净切片，放入白醋水浸泡120s；胡萝卜去皮切菱形块，黄瓜去心切菱形块；干木耳泡发600s。",
+        "actions": [
+          "切片",
+          "切菱形块",
+          "浸泡",
+          "泡发"
+        ],
+        "times": [
+          "120s",
+          "600s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "山药",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "山药片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒山药_ph1_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "黄瓜在100℃沸水焯水30s，捞出过凉；山药焯水60s，捞出过凉；木耳焯水30s，捞出过凉。",
+        "actions": [
+          "焯水"
+        ],
+        "times": [
+          "30s",
+          "60s",
+          "30s",
+          "至100℃"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "山药片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "焯好的山药物料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒山药_ph1_ab0"
+        }
+      }
+    ],
+    "dish_清炒山药_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅中倒15ml油，180℃煸炒胡萝卜60s。",
+        "actions": [
+          "煸炒"
+        ],
+        "times": [
+          "60s",
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "胡萝卜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "煸炒的胡萝卜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒山药_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "加入山药、黄瓜、木耳，加盐和鸡精，翻炒30s，出锅。",
+        "actions": [
+          "翻炒",
+          "调味",
+          "出锅"
+        ],
+        "times": [
+          "30s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "山药片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "清炒山药",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒山药_ph2_ab0"
+        }
+      }
+    ],
+    "dish_清炒山药_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "清炒山药",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "清炒山药成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_清炒山药_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

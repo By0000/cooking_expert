@@ -1,0 +1,545 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_干煸豆角",
+  "recipe_name": "干煸豆角",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "川菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "干煸"
+    },
+    {
+      "dimension": "口味",
+      "value": "麻辣"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "食用油",
+      "amount": 30,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "花椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "麻椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "干辣椒",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "四季豆",
+      "amount": 500,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪肉馅",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "生抽",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "蚝油",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 4,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_干煸豆角",
+    "name": "干煸豆角",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_干煸豆角"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_干煸豆角_P1",
+        "name": "备菜",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "折段、切配"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_干煸豆角_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_干煸豆角_P1_A0_Ss0",
+                "name": "清洗四季豆，折成段；葱切段，姜切片，蒜切片，干辣椒切段。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干煸豆角_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "清洗四季豆，折成段；葱切段，姜切片，蒜切片，干辣椒切段。",
+                  "actions": [
+                    "折段",
+                    "切段",
+                    "切片"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "四季豆",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "四季豆段",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干煸豆角_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_干煸豆角_P2",
+        "name": "烹调",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "干煸、炒肉、调味"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_干煸豆角_P2_A0",
+            "name": "炒制与调味",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_干煸豆角_P2_A0_Ss0",
+                "name": "锅中加入30ml食用油，加热至150℃。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干煸豆角_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "锅中加入30ml食用油，加热至150℃。",
+                  "actions": [
+                    "加热"
+                  ],
+                  "times": [
+                    "至150℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "食用油",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "热油",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干煸豆角_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_干煸豆角_P2_A0_Ss1",
+                "name": "放入四季豆，保持160℃翻炒至表面微皱，约240s，盛出备用。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干煸豆角_ph2_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "放入四季豆，保持160℃翻炒至表面微皱，约240s，盛出备用。",
+                  "actions": [
+                    "翻炒",
+                    "盛出"
+                  ],
+                  "times": [
+                    "240s",
+                    "至160℃"
+                  ],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "四季豆段",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "煸好的四季豆",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干煸豆角_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_干煸豆角_P2_A0_Ss2",
+                "name": "锅中留底油，放入葱段、姜片、蒜片、干辣椒段、花椒、麻椒，煸炒出香约30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干煸豆角_ph2_ab0/s2"
+                },
+                "params": {
+                  "step_id": "s2",
+                  "name": "锅中留底油，放入葱段、姜片、蒜片、干辣椒段、花椒、麻椒，煸炒出香约30s。",
+                  "actions": [
+                    "煸炒"
+                  ],
+                  "times": [
+                    "30s"
+                  ],
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "inputs": {
+                  "name": "花椒",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "爆香底料",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干煸豆角_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_干煸豆角_P2_A0_Ss3",
+                "name": "加入猪肉馅，翻炒至变色约60s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干煸豆角_ph2_ab0/s3"
+                },
+                "params": {
+                  "step_id": "s3",
+                  "name": "加入猪肉馅，翻炒至变色约60s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "60s"
+                  ],
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "inputs": {
+                  "name": "猪肉馅",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炒散的肉馅",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干煸豆角_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_干煸豆角_P2_A0_Ss4",
+                "name": "加入煸好的四季豆，翻炒均匀约30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干煸豆角_ph2_ab0/s4"
+                },
+                "params": {
+                  "step_id": "s4",
+                  "name": "加入煸好的四季豆，翻炒均匀约30s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "30s"
+                  ],
+                  "depends_on": [
+                    "s3"
+                  ]
+                },
+                "inputs": {
+                  "name": "煸好的四季豆",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "混合的豆角肉馅",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干煸豆角_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s3"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_干煸豆角_P2_A0_Ss5",
+                "name": "加入盐、生抽、蚝油、糖，翻炒均匀，出锅。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干煸豆角_ph2_ab0/s5"
+                },
+                "params": {
+                  "step_id": "s5",
+                  "name": "加入盐、生抽、蚝油、糖，翻炒均匀，出锅。",
+                  "actions": [
+                    "调味",
+                    "翻炒",
+                    "出锅"
+                  ],
+                  "times": [],
+                  "depends_on": [
+                    "s4"
+                  ]
+                },
+                "inputs": {
+                  "name": "盐",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "干煸豆角",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干煸豆角_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s4"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_干煸豆角_P3",
+        "name": "美化",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "出锅装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_干煸豆角_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_干煸豆角_P3_A0_Ss0",
+                "name": "装盘。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干煸豆角_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "装盘。",
+                  "actions": [
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "干煸豆角",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "干煸豆角成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_干煸豆角_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

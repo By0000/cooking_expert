@@ -1,0 +1,65 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "device_type": "btbu",
+    "source_standard_process": "dish_青椒肉丝_standard.json",
+    "dish_count": 1
+  },
+  "dishes": [
+    {
+      "dish_id": "dish_青椒炒肉丝",
+      "name": "青椒炒肉丝",
+      "device_type": "btbu",
+      "calls": [
+        "# 阶段: 备菜",
+        "# 抽象步骤: 辅料切配",
+        "# 函数: F_dish_青椒炒肉丝_P1_A0_Ss0",
+        "# 忽略（预处理步骤，机械臂不涉及）: 生姜切丝，蒜切片。",
+        "# 阶段: 备菜",
+        "# 抽象步骤: 辅料切配",
+        "# 函数: F_dish_青椒炒肉丝_P1_A0_Ss1",
+        "# 忽略（预处理步骤，机械臂不涉及）: 青椒切丝，红椒切丝。",
+        "# 阶段: 备菜",
+        "# 抽象步骤: 猪肉腌制",
+        "# 函数: F_dish_青椒炒肉丝_P1_A1_Ss0",
+        "# 警告: dish_青椒炒肉丝_ph1_ab1/s0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+        "device.deliver_seasoning(\"盐\")",
+        "# 警告: dish_青椒炒肉丝_ph1_ab1/s0/s0: “淀粉”不在机械臂白名单，未生成投料调用",
+        "# 警告: dish_青椒炒肉丝_ph1_ab1/s0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+        "# 阶段: 烹调",
+        "# 抽象步骤: 爆香底料",
+        "# 函数: F_dish_青椒炒肉丝_P2_A0_Ss0",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "device.cooking(set_power=1500, is_rotate=True)",
+        "device.sleep(duration_ms=57000)",
+        "# 阶段: 烹调",
+        "# 抽象步骤: 肉丝翻炒入味",
+        "# 函数: F_dish_青椒炒肉丝_P2_A1_Ss0",
+        "device.deliver_seasoning(\"酱油\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=45000)",
+        "# 阶段: 烹调",
+        "# 抽象步骤: 青红椒合炒出锅",
+        "# 函数: F_dish_青椒炒肉丝_P2_A2_Ss0",
+        "# 名称映射: 青椒 -> 青椒片",
+        "device.deliver_ingredient(\"青椒片\")",
+        "# 警告: dish_青椒炒肉丝_ph2_ab2/s0/s0: “红椒”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "device.plating()",
+        "# 阶段: 美化",
+        "# 抽象步骤: 出锅装盘",
+        "# 函数: F_dish_青椒炒肉丝_P3_A0_Ss0",
+        "device.plating()"
+      ],
+      "warnings": [
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “淀粉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph2_ab0/s0/s0: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_青椒炒肉丝_ph2_ab2/s0/s0: “红椒”不在机械臂白名单，未生成投料调用"
+      ]
+    }
+  ]
+}

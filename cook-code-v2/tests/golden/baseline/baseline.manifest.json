@@ -1,0 +1,1033 @@
+{
+  "schema_version": "V2-0",
+  "finalized_after": [
+    "S5-copy",
+    "S6-triads(+provenance)",
+    "S7-samples"
+  ],
+  "device_golden_dishes_sha256": "8dc6726747314784f9047a193e374491f4843aa5d32f3d81970c6b1c491ae8fd",
+  "count": 204,
+  "total_bytes": 1458308,
+  "files": [
+    {
+      "path": "btbu/dish_酸辣土豆丝_btbu.json",
+      "sha256": "523388b36ac757ae714c809bd7497f7ef0f91a3840490f43f38a9247e0c2d4ba",
+      "bytes": 3309
+    },
+    {
+      "path": "btbu/dish_酸辣土豆丝_btbu_audit.json",
+      "sha256": "673704ea5f7d5373cb0c4924538d6fb4b63a1cf2fedffb85ba9c1e5191c2c5c9",
+      "bytes": 3587
+    },
+    {
+      "path": "btbu/dish_青椒炒肉丝_btbu.json",
+      "sha256": "9c80df63dc8b273660c3e6f0e824b9532fb95594efef437526695a7e4b9c0029",
+      "bytes": 3107
+    },
+    {
+      "path": "btbu/dish_青椒炒肉丝_btbu_audit.json",
+      "sha256": "c16b59d723d44c03af01d7350d3db06338e71f525cb27a78929c1db938d00cb7",
+      "bytes": 4260
+    },
+    {
+      "path": "btbu/机械臂函数执行_30道_mapper生成.json",
+      "sha256": "5d1cf3836120d5a05a7397d102a4f977d352c63b5346fea129df1a00ef38cb2c",
+      "bytes": 123053
+    },
+    {
+      "path": "compiler/dish_冬笋炒肉丝_graph.json",
+      "sha256": "609083adfb6d77c1f8e733aa2e1457824abb3901ab4123ce934bfe031299cbdc",
+      "bytes": 6887
+    },
+    {
+      "path": "compiler/dish_南瓜粉蒸排骨_graph.json",
+      "sha256": "83e361cbf50e030168dcb235ca5fb2b916538c06d840f19619aa5a31ec827d07",
+      "bytes": 4986
+    },
+    {
+      "path": "compiler/dish_发酵酸奶_graph.json",
+      "sha256": "34a5e01fd786376f6029d4046ef81e0443e662369c480142b9d302cb28997caf",
+      "bytes": 3471
+    },
+    {
+      "path": "compiler/dish_吉祥如意八宝饭_graph.json",
+      "sha256": "b6a76a5e971cf20321b1f74b712aec4f9b1b72d26f208a51b57e449f71fe54ae",
+      "bytes": 4809
+    },
+    {
+      "path": "compiler/dish_和风柚子酱烧鲷鱼_graph.json",
+      "sha256": "3c04f8a94357d07975cf8d26b2f5e8fb091dec30382860c4c850d17d6335687f",
+      "bytes": 4670
+    },
+    {
+      "path": "compiler/dish_地三鲜_graph.json",
+      "sha256": "69372f8ec06208d9f86735a95f79edbb5e3b7aad9751b93c67488cdb5e97470c",
+      "bytes": 6128
+    },
+    {
+      "path": "compiler/dish_宫保鸡丁_graph.json",
+      "sha256": "20fb25945636206013788a68f7414ff3ad4129882994a3688bf64e8012244e65",
+      "bytes": 8302
+    },
+    {
+      "path": "compiler/dish_川味烤鱼_graph.json",
+      "sha256": "4be74fd7776e84c6a51f671eb9fe62d70341a1e7696c4fb33810d00464d3902a",
+      "bytes": 7101
+    },
+    {
+      "path": "compiler/dish_干煸豆角_graph.json",
+      "sha256": "8066e92c5a075e184675b2f044d36c98539875931fa2b19052ebfb7061430c0a",
+      "bytes": 7725
+    },
+    {
+      "path": "compiler/dish_干豆角炒腊肉_graph.json",
+      "sha256": "e027a6ee3f888706afd782637cc9a129b37f2d0ec595733213b101b9e5375672",
+      "bytes": 6335
+    },
+    {
+      "path": "compiler/dish_意大利水果派_graph.json",
+      "sha256": "f10b843d917b5b588ead20c2a00962c3d69e02f4dddb729fc3369daa1939ec48",
+      "bytes": 4916
+    },
+    {
+      "path": "compiler/dish_手撕包菜_graph.json",
+      "sha256": "f7384f6037bbb807acf4e5ec25d6fb49079c00134b34f66716aec44524e3022f",
+      "bytes": 5808
+    },
+    {
+      "path": "compiler/dish_枸杞百合蒸鸡_graph.json",
+      "sha256": "cff8921a2e7cd3ee60dc8ce0c35182231fe55f69f180269ec4bf6edc0f374aa8",
+      "bytes": 4699
+    },
+    {
+      "path": "compiler/dish_桃胶雪燕糖水_graph.json",
+      "sha256": "839f29518f774277afaeafa6de4f72bbb78f10fe06a0242a124d5a529971481f",
+      "bytes": 3802
+    },
+    {
+      "path": "compiler/dish_泡椒猪皮_graph.json",
+      "sha256": "bede5166bb6639c16827a8379ebe93faed9e4f66587236082792e4c74ea0d812",
+      "bytes": 6979
+    },
+    {
+      "path": "compiler/dish_洋葱炒肉片_graph.json",
+      "sha256": "99aab30606e5a4b1628a1ece6e77d0530368ea17e1f87dd90f657c2d358ee600",
+      "bytes": 6073
+    },
+    {
+      "path": "compiler/dish_清炒小菜_graph.json",
+      "sha256": "9420222e6bec4a0fbe889e2dbbac6ca84dbd1b224e4af5362c7c074b376bbbe0",
+      "bytes": 7218
+    },
+    {
+      "path": "compiler/dish_清炒山药_graph.json",
+      "sha256": "9790ed1fe24f94466a23c14efa30930bb7fe4859c17f01fabd9fae6d3a6730df",
+      "bytes": 5255
+    },
+    {
+      "path": "compiler/dish_清炒时蔬_graph.json",
+      "sha256": "b75e1f06bd8745e6f27ddb3565a61dc3c9fa15704ebe4984795c29e7ea73ae2d",
+      "bytes": 5466
+    },
+    {
+      "path": "compiler/dish_清炒油麦菜_graph.json",
+      "sha256": "9b265757b31620739db9703efa7c94c7a9839befa975ffe1eafa6275782227ee",
+      "bytes": 3786
+    },
+    {
+      "path": "compiler/dish_清炒西兰花_graph.json",
+      "sha256": "3170063b4b202828270b488b0cc63230fd914b42331ddadb5326f7d882e80d51",
+      "bytes": 7103
+    },
+    {
+      "path": "compiler/dish_港式菠萝包_graph.json",
+      "sha256": "85036131c2ebf7366ae95f17b02cb73583582455d96f6b19625827aa04ec73e2",
+      "bytes": 5085
+    },
+    {
+      "path": "compiler/dish_烤秋刀鱼_graph.json",
+      "sha256": "fad67ffad6959c8dd0a4750bf4898f096332b711d345f9e3173a7f968af6afe9",
+      "bytes": 4973
+    },
+    {
+      "path": "compiler/dish_焗口蘑配鱼子酱_graph.json",
+      "sha256": "b917ce9f8ed52cafea08807f6d00b49b641a20543ca42179bfebc5cd5e1e7967",
+      "bytes": 4842
+    },
+    {
+      "path": "compiler/dish_番茄炒鸡蛋_graph.json",
+      "sha256": "18155198f7ecf97c2f9cbc6424bad7cbbccadc60ab2932a5bf83ad243461b90d",
+      "bytes": 7701
+    },
+    {
+      "path": "compiler/dish_白灼生菜_graph.json",
+      "sha256": "b78acc4864a6efacb31d58e8e4ce34fa52bcbd61825103e5a8493014470f2985",
+      "bytes": 3469
+    },
+    {
+      "path": "compiler/dish_笋尖炒肉_graph.json",
+      "sha256": "0e102cf321b7e2678f3df0b965bcce60b974554be389ce5e8109770f61a14fad",
+      "bytes": 6825
+    },
+    {
+      "path": "compiler/dish_糟卤鸭_graph.json",
+      "sha256": "de0209d2a413768c50790e8900ff361e420fe990cab6295baf921bb56ca575d7",
+      "bytes": 4300
+    },
+    {
+      "path": "compiler/dish_联调验证鸡肉土豆炖菜20261028B_graph.json",
+      "sha256": "894292eb3a700bc9418c98a183b1da3dcf34e5d0c107ab83532dfab746760c22",
+      "bytes": 6729
+    },
+    {
+      "path": "compiler/dish_脆皮乳鸽_graph.json",
+      "sha256": "1316f6bed39eddedd83854b4c045215101989751ae1066dec66dfc406deddc04",
+      "bytes": 5860
+    },
+    {
+      "path": "compiler/dish_芝士虾仁披萨_graph.json",
+      "sha256": "151a813e7f192851ac07dab6b7260a5b4a13103a7502d4f269363f5d71fb9bdb",
+      "bytes": 6070
+    },
+    {
+      "path": "compiler/dish_花旗参炖鸡汤_graph.json",
+      "sha256": "23ee1a6da55d2241deba6d0345440ba0064bb4db5937d866e573197753da5579",
+      "bytes": 4089
+    },
+    {
+      "path": "compiler/dish_芹菜炒肉丝_graph.json",
+      "sha256": "796878ec9fdeecb94905c5cfe6c6aa42d22df9dfc41d26132d9bac562bd65ead",
+      "bytes": 5332
+    },
+    {
+      "path": "compiler/dish_苹果烤猪排_graph.json",
+      "sha256": "993e73d68de9a92c4938d6c802e6e578e5976d149493c0103e0781e0e652bcce",
+      "bytes": 5844
+    },
+    {
+      "path": "compiler/dish_茭白丝炒肉丝_graph.json",
+      "sha256": "38c6513c3f6adf39f0e7d98574b39f1002702e0cc2b5fea7d44205bf83eba1e6",
+      "bytes": 8180
+    },
+    {
+      "path": "compiler/dish_荷兰豆炒腊肉_graph.json",
+      "sha256": "e93b19958b31ad4ce6a69fa0a42ca817c40a617674cac0340d56414b3d9c9859",
+      "bytes": 5249
+    },
+    {
+      "path": "compiler/dish_蒜苗炒腊肉_graph.json",
+      "sha256": "44773894527a92c1d8e0d287f8c587a7e08a0000b51f69c5848f020cac54f1b4",
+      "bytes": 5940
+    },
+    {
+      "path": "compiler/dish_蒜蓉上海青_graph.json",
+      "sha256": "f9a13265e94e8b91f08a0ff020c3ee4016d15816c960c4057698d06b4f8fd938",
+      "bytes": 4517
+    },
+    {
+      "path": "compiler/dish_蒜蓉空心菜_graph.json",
+      "sha256": "df8f487356eb51a0c2b799f5f3c159e46756ac8e9e13d4d4b27b986ec566482e",
+      "bytes": 4821
+    },
+    {
+      "path": "compiler/dish_蒜蓉西兰花_graph.json",
+      "sha256": "296623b4de2e3127fab374079b228133893062bf9ddabbbf32b50f3e228c4d5b",
+      "bytes": 5268
+    },
+    {
+      "path": "compiler/dish_蚝油包生菜_graph.json",
+      "sha256": "5fa38f3cf0a6ee941600398cba91710881201dd93c0001bb85b90fd8e9fab3f3",
+      "bytes": 4505
+    },
+    {
+      "path": "compiler/dish_西红柿炒土豆片_graph.json",
+      "sha256": "85c8b1bd296b27af4ac027e530cdbcdec7d34cce3ee3cef6a28a98d99044b216",
+      "bytes": 5854
+    },
+    {
+      "path": "compiler/dish_西红柿炒鸡蛋_graph.json",
+      "sha256": "7aa0baa058241b6c51e70577be185e605310bfb572e07d0aae56ca24245d3624",
+      "bytes": 7068
+    },
+    {
+      "path": "compiler/dish_酱爆茄子_graph.json",
+      "sha256": "7ba2f100fc23625b145bf40e01918eac333b1a09b49719508d67044825d05c63",
+      "bytes": 4572
+    },
+    {
+      "path": "compiler/dish_酸辣土豆丝_graph.json",
+      "sha256": "d0b44981701e07e4f1f2cb1ecd0a84e4e53be43e31fd78ba938b690827917c73",
+      "bytes": 7175
+    },
+    {
+      "path": "compiler/dish_酸辣土豆肉丝_graph.json",
+      "sha256": "50a8ab39fdfb8352b323ae70ac2841c0d6cb177ca965986089e7a6e35363ca6d",
+      "bytes": 8402
+    },
+    {
+      "path": "compiler/dish_醋溜图土豆丝_graph.json",
+      "sha256": "97e0b26c6b1a59bb2df769aee02556f1684d08d911540989ccdea72e44b71172",
+      "bytes": 5731
+    },
+    {
+      "path": "compiler/dish_青椒炒土豆片_graph.json",
+      "sha256": "6fb97f640b23da0692f90ba4c6676daba2350d4d45c7aa35e86938ac17c09bee",
+      "bytes": 6890
+    },
+    {
+      "path": "compiler/dish_青椒炒肉丝_graph.json",
+      "sha256": "bc664303ddc4bed40087051adc1f045e0fefb5282527e858d472561262b0fe4f",
+      "bytes": 6906
+    },
+    {
+      "path": "compiler/dish_韭菜花炒肉_graph.json",
+      "sha256": "221b88fb08edfcd7a7d1a845dfd447544edb48e2ab2c210ca822a42a7ab4c05e",
+      "bytes": 5344
+    },
+    {
+      "path": "compiler/dish_鱼香茄子_graph.json",
+      "sha256": "9b1c7ee4fe5a7fc9ef56ff3ef58bb8c10152c999edacda27bdda7f5c061f7070",
+      "bytes": 6980
+    },
+    {
+      "path": "compiler/dish_鸡头米浓汤烩羊肚菌_graph.json",
+      "sha256": "91f139ec583431a2eb8a15d3d8576d1974ea895fc79a4df5f27a7cfc561f34b2",
+      "bytes": 5054
+    },
+    {
+      "path": "compiler/dish_黑木耳炒山药_graph.json",
+      "sha256": "91703d532251aa8a9f5d1359c2f404d65c6ba2a558cf5944a64bd2f9979d724b",
+      "bytes": 5790
+    },
+    {
+      "path": "midea/dish_酸辣土豆丝_midea.json",
+      "sha256": "54aa776fa667dfd3320f308c5ae3ae104855e55b7d087eedf7dcb4e67ef4816c",
+      "bytes": 5477
+    },
+    {
+      "path": "midea/dish_青椒炒肉丝_midea.json",
+      "sha256": "3f42294ecf84a11ab0e61838da6e636f42710cbfbadb1b6b2bb1a88620add1af",
+      "bytes": 4854
+    },
+    {
+      "path": "midea/美的函数执行_17道.json",
+      "sha256": "31886233a4e85ec7d81cde8b0abb99ad26d4c4f3db92818c7f3cc8eae9ed0ef0",
+      "bytes": 67882
+    },
+    {
+      "path": "process_reference/dish_酸辣土豆丝_standard.json",
+      "sha256": "bfb56e06f187904b4280af776f66c76dcecff26c269882f25adb8b8c939bf194",
+      "bytes": 16397
+    },
+    {
+      "path": "process_reference/dish_青椒肉丝_standard.json",
+      "sha256": "e935575d2703721826aaa861c9a5ca0306cd827929acdfa8022409172c7b963b",
+      "bytes": 15883
+    },
+    {
+      "path": "standard_process/dish_冬笋炒肉丝/expected_standard_process.json",
+      "sha256": "41d6929f187e618945f4abca8e84e68a4f50994cee3ee865a9721e18aad7524c",
+      "bytes": 15281
+    },
+    {
+      "path": "standard_process/dish_冬笋炒肉丝/provenance.json",
+      "sha256": "eba2f74aa33ebf68f0ea5441f314da455288e54cc32742fa5c493407ff8784ec",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_冬笋炒肉丝/source_graph.json",
+      "sha256": "609083adfb6d77c1f8e733aa2e1457824abb3901ab4123ce934bfe031299cbdc",
+      "bytes": 6887
+    },
+    {
+      "path": "standard_process/dish_南瓜粉蒸排骨/expected_standard_process.json",
+      "sha256": "8ca26fd6f151e0df2a3b71e9df5f8a7cbac36d773f6863853f209e1208101ae5",
+      "bytes": 9799
+    },
+    {
+      "path": "standard_process/dish_南瓜粉蒸排骨/provenance.json",
+      "sha256": "173438d1565e79da0be21d0698aded4e1c0df4230db834b146cae9d7ed688f92",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_南瓜粉蒸排骨/source_graph.json",
+      "sha256": "83e361cbf50e030168dcb235ca5fb2b916538c06d840f19619aa5a31ec827d07",
+      "bytes": 4986
+    },
+    {
+      "path": "standard_process/dish_发酵酸奶/expected_standard_process.json",
+      "sha256": "05b1d134ee7d301c92217e3dd9ded3dc5c4fbb437858a65695f306164f207a62",
+      "bytes": 8107
+    },
+    {
+      "path": "standard_process/dish_发酵酸奶/provenance.json",
+      "sha256": "117114b40a447689df8c20475c7b35871f72f809640a5544e71128667d4dd73a",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_发酵酸奶/source_graph.json",
+      "sha256": "34a5e01fd786376f6029d4046ef81e0443e662369c480142b9d302cb28997caf",
+      "bytes": 3471
+    },
+    {
+      "path": "standard_process/dish_吉祥如意八宝饭/expected_standard_process.json",
+      "sha256": "87aefe2dda7340079e8ab87ead5021ffe6ecb97f76e3da50a00a3f126047fceb",
+      "bytes": 9812
+    },
+    {
+      "path": "standard_process/dish_吉祥如意八宝饭/provenance.json",
+      "sha256": "867681bc9ba36db4316fe5c69dfa4dded0003b3d847ee65d0a735d158e5bd552",
+      "bytes": 1435
+    },
+    {
+      "path": "standard_process/dish_吉祥如意八宝饭/source_graph.json",
+      "sha256": "b6a76a5e971cf20321b1f74b712aec4f9b1b72d26f208a51b57e449f71fe54ae",
+      "bytes": 4809
+    },
+    {
+      "path": "standard_process/dish_和风柚子酱烧鲷鱼/expected_standard_process.json",
+      "sha256": "4c5933069d287ad3c84d9ba6d408d5db8bba9fda696d2a4f88fc1a8d82a47f7b",
+      "bytes": 10483
+    },
+    {
+      "path": "standard_process/dish_和风柚子酱烧鲷鱼/provenance.json",
+      "sha256": "8a5de6e99ff4989b46e7f40c2903bd41dc2c6fe08a4cd5c1724d4caab4500f8a",
+      "bytes": 1441
+    },
+    {
+      "path": "standard_process/dish_和风柚子酱烧鲷鱼/source_graph.json",
+      "sha256": "3c04f8a94357d07975cf8d26b2f5e8fb091dec30382860c4c850d17d6335687f",
+      "bytes": 4670
+    },
+    {
+      "path": "standard_process/dish_地三鲜/expected_standard_process.json",
+      "sha256": "b9d49a0926b89c224a8c33e1562de8ea8eb50d21a5d46835f84f16a59dfc9718",
+      "bytes": 13620
+    },
+    {
+      "path": "standard_process/dish_地三鲜/provenance.json",
+      "sha256": "8b73c412e706cb34a0f7a46e19f697ffd4a32bcf6c90ef51bb557775c5da4eef",
+      "bytes": 1411
+    },
+    {
+      "path": "standard_process/dish_地三鲜/source_graph.json",
+      "sha256": "69372f8ec06208d9f86735a95f79edbb5e3b7aad9751b93c67488cdb5e97470c",
+      "bytes": 6128
+    },
+    {
+      "path": "standard_process/dish_川味烤鱼/expected_standard_process.json",
+      "sha256": "200c1f13c0d14c5aecd724796d4421d68045edf116ecd549cf58c61a9fcb94ac",
+      "bytes": 14047
+    },
+    {
+      "path": "standard_process/dish_川味烤鱼/provenance.json",
+      "sha256": "5be5b6d9c468063464b7271fa2853d6156f116dea78a7bc1ae0dd10bdd46e87c",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_川味烤鱼/source_graph.json",
+      "sha256": "4be74fd7776e84c6a51f671eb9fe62d70341a1e7696c4fb33810d00464d3902a",
+      "bytes": 7101
+    },
+    {
+      "path": "standard_process/dish_干煸豆角/expected_standard_process.json",
+      "sha256": "a7575a8dc5a3bfbf676e89059d6296ff2c4f33bde131551bad41d0582b08caf1",
+      "bytes": 16161
+    },
+    {
+      "path": "standard_process/dish_干煸豆角/provenance.json",
+      "sha256": "868a0968b489accece28311a966b7ae697e0dcbbb18e757d302adc5812d7e6ac",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_干煸豆角/source_graph.json",
+      "sha256": "8066e92c5a075e184675b2f044d36c98539875931fa2b19052ebfb7061430c0a",
+      "bytes": 7725
+    },
+    {
+      "path": "standard_process/dish_干豆角炒腊肉/expected_standard_process.json",
+      "sha256": "97f076d41acc5a7aee2887bef18b5bfddb2644c949e6c10383f3dd4e2d800901",
+      "bytes": 13904
+    },
+    {
+      "path": "standard_process/dish_干豆角炒腊肉/provenance.json",
+      "sha256": "a72f6790be770aeeedbe30fa3a33e5c04d61f9bfbfd4aaf02d8beeb2126aed60",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_干豆角炒腊肉/source_graph.json",
+      "sha256": "e027a6ee3f888706afd782637cc9a129b37f2d0ec595733213b101b9e5375672",
+      "bytes": 6335
+    },
+    {
+      "path": "standard_process/dish_意大利水果派/expected_standard_process.json",
+      "sha256": "d331c562c760bc6faa6335623875b4560e3e4ac15983fa0f50fc0d5a24d95c03",
+      "bytes": 10795
+    },
+    {
+      "path": "standard_process/dish_意大利水果派/provenance.json",
+      "sha256": "b0d1ae7aa707bf13c28be618516899aba85696c90784588a953ee4a857005712",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_意大利水果派/source_graph.json",
+      "sha256": "f10b843d917b5b588ead20c2a00962c3d69e02f4dddb729fc3369daa1939ec48",
+      "bytes": 4916
+    },
+    {
+      "path": "standard_process/dish_手撕包菜/expected_standard_process.json",
+      "sha256": "2034b2876073359e1b7ee6f36c6bfdce4d2ac742c5a9b24046b1243f533bd753",
+      "bytes": 12536
+    },
+    {
+      "path": "standard_process/dish_手撕包菜/provenance.json",
+      "sha256": "cf22f51033c0e9f3af41f410b695d4821a66382990a7eef2683d300f389a893f",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_手撕包菜/source_graph.json",
+      "sha256": "f7384f6037bbb807acf4e5ec25d6fb49079c00134b34f66716aec44524e3022f",
+      "bytes": 5808
+    },
+    {
+      "path": "standard_process/dish_枸杞百合蒸鸡/expected_standard_process.json",
+      "sha256": "e46ab9e9543e8baed9b2905e9a03c3b0073c27ac4567ece163eefbcf781a3a14",
+      "bytes": 9466
+    },
+    {
+      "path": "standard_process/dish_枸杞百合蒸鸡/provenance.json",
+      "sha256": "902eaa4e0e7df95db2ff48a4b9a2479c9ac3bb55862ebad1f2aede5a3ee6c619",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_枸杞百合蒸鸡/source_graph.json",
+      "sha256": "cff8921a2e7cd3ee60dc8ce0c35182231fe55f69f180269ec4bf6edc0f374aa8",
+      "bytes": 4699
+    },
+    {
+      "path": "standard_process/dish_桃胶雪燕糖水/expected_standard_process.json",
+      "sha256": "96475e7762ec179feb9303176c0c37d074ce676c8b0cf68e021112d2fc307eb3",
+      "bytes": 8556
+    },
+    {
+      "path": "standard_process/dish_桃胶雪燕糖水/provenance.json",
+      "sha256": "c3111d03ac2e5d477da419530fa10f114b0f6bc312c9e3f9bd94f24046472657",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_桃胶雪燕糖水/source_graph.json",
+      "sha256": "839f29518f774277afaeafa6de4f72bbb78f10fe06a0242a124d5a529971481f",
+      "bytes": 3802
+    },
+    {
+      "path": "standard_process/dish_泡椒猪皮/expected_standard_process.json",
+      "sha256": "1aaa97d28dd463c3a931496447357b19d7ccc17280a2526a6906b110d484fe72",
+      "bytes": 15216
+    },
+    {
+      "path": "standard_process/dish_泡椒猪皮/provenance.json",
+      "sha256": "02c1560976f7af2606873509bb05b1f3e7bfa5ab90ed96c9cc771653c74c9873",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_泡椒猪皮/source_graph.json",
+      "sha256": "bede5166bb6639c16827a8379ebe93faed9e4f66587236082792e4c74ea0d812",
+      "bytes": 6979
+    },
+    {
+      "path": "standard_process/dish_洋葱炒肉片/expected_standard_process.json",
+      "sha256": "9ff5327f6622c4c935b25a30d8343517ba8029683484c015b2f467253d9c16fe",
+      "bytes": 13509
+    },
+    {
+      "path": "standard_process/dish_洋葱炒肉片/provenance.json",
+      "sha256": "2bed8b67d22f7a2942ad0a203efa8091d74edfbf1d37d7a99ee8371cfa13fa5b",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_洋葱炒肉片/source_graph.json",
+      "sha256": "99aab30606e5a4b1628a1ece6e77d0530368ea17e1f87dd90f657c2d358ee600",
+      "bytes": 6073
+    },
+    {
+      "path": "standard_process/dish_清炒小菜/expected_standard_process.json",
+      "sha256": "1f4a526e117e0df663658f9382b74a7c54b726e12104b3d2afd5fd3d89c2cff2",
+      "bytes": 15663
+    },
+    {
+      "path": "standard_process/dish_清炒小菜/provenance.json",
+      "sha256": "eea3a94cab31b4c5d79f6a76284228869e8943bbdc14f8a6018f21d0e495e4b4",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_清炒小菜/source_graph.json",
+      "sha256": "9420222e6bec4a0fbe889e2dbbac6ca84dbd1b224e4af5362c7c074b376bbbe0",
+      "bytes": 7218
+    },
+    {
+      "path": "standard_process/dish_清炒山药/expected_standard_process.json",
+      "sha256": "59b4006690a7b09083db46671a54a47f9d0af4f3ea910e26a2d8def953f0cd8d",
+      "bytes": 11477
+    },
+    {
+      "path": "standard_process/dish_清炒山药/provenance.json",
+      "sha256": "1d9e76e58f02ba14e7961891cedea512d3253b0fb29cfba449af8b6c9835ebdd",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_清炒山药/source_graph.json",
+      "sha256": "9790ed1fe24f94466a23c14efa30930bb7fe4859c17f01fabd9fae6d3a6730df",
+      "bytes": 5255
+    },
+    {
+      "path": "standard_process/dish_清炒时蔬/expected_standard_process.json",
+      "sha256": "ce84e0a7020eb403dcfc995e0bbf5edc87af700efd07d4ce8b96c4ba39f4b5f7",
+      "bytes": 11591
+    },
+    {
+      "path": "standard_process/dish_清炒时蔬/provenance.json",
+      "sha256": "cf14b79d2972b374413f72c50c9db6099563447410c5b6cc71dbb4575590ce86",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_清炒时蔬/source_graph.json",
+      "sha256": "b75e1f06bd8745e6f27ddb3565a61dc3c9fa15704ebe4984795c29e7ea73ae2d",
+      "bytes": 5466
+    },
+    {
+      "path": "standard_process/dish_清炒油麦菜/expected_standard_process.json",
+      "sha256": "f8186908a8e49e38da811cc6e0da875271d3d630165216b255005039ac937aad",
+      "bytes": 8971
+    },
+    {
+      "path": "standard_process/dish_清炒油麦菜/provenance.json",
+      "sha256": "44cf95e1642b47512b8dfd9c66fac1d5d8c23666c32bd64027d0e5813bb1f691",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_清炒油麦菜/source_graph.json",
+      "sha256": "9b265757b31620739db9703efa7c94c7a9839befa975ffe1eafa6275782227ee",
+      "bytes": 3786
+    },
+    {
+      "path": "standard_process/dish_清炒西兰花/expected_standard_process.json",
+      "sha256": "bc6c082c39fc789e07cbddafe583ae87e2a0220b132f44f9eba73705dd097ea8",
+      "bytes": 14998
+    },
+    {
+      "path": "standard_process/dish_清炒西兰花/provenance.json",
+      "sha256": "5eb23b562e07b7c13831c5c6f1ce5fbe12b1b63df1df74fbc377d2e2000ce546",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_清炒西兰花/source_graph.json",
+      "sha256": "3170063b4b202828270b488b0cc63230fd914b42331ddadb5326f7d882e80d51",
+      "bytes": 7103
+    },
+    {
+      "path": "standard_process/dish_港式菠萝包/expected_standard_process.json",
+      "sha256": "b495e9159546f5ec6497d9ae1620ced51457702d86f114bbe6af09826c503197",
+      "bytes": 10874
+    },
+    {
+      "path": "standard_process/dish_港式菠萝包/provenance.json",
+      "sha256": "23f3f93bd370f27aad2e6bc8227fcb152eb0558431e67f1d042d72178432edb7",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_港式菠萝包/source_graph.json",
+      "sha256": "85036131c2ebf7366ae95f17b02cb73583582455d96f6b19625827aa04ec73e2",
+      "bytes": 5085
+    },
+    {
+      "path": "standard_process/dish_烤秋刀鱼/expected_standard_process.json",
+      "sha256": "1e06972a363bccc99d60d3a6a83d05e5f986b4c9784845ec93a8acdeacaf61d9",
+      "bytes": 10694
+    },
+    {
+      "path": "standard_process/dish_烤秋刀鱼/provenance.json",
+      "sha256": "358055b441c367641a1b23ade42a70175477af2ba77a9cd57c7195f5094900ac",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_烤秋刀鱼/source_graph.json",
+      "sha256": "fad67ffad6959c8dd0a4750bf4898f096332b711d345f9e3173a7f968af6afe9",
+      "bytes": 4973
+    },
+    {
+      "path": "standard_process/dish_焗口蘑配鱼子酱/expected_standard_process.json",
+      "sha256": "cd3893a5297087132b64195140a58ee0c8886853fc63e9764c1b384e415b4399",
+      "bytes": 10688
+    },
+    {
+      "path": "standard_process/dish_焗口蘑配鱼子酱/provenance.json",
+      "sha256": "5ed656d78f33c9dadc090723ac71528bd86f0cd619c13b8bcc76ef40977c530e",
+      "bytes": 1435
+    },
+    {
+      "path": "standard_process/dish_焗口蘑配鱼子酱/source_graph.json",
+      "sha256": "b917ce9f8ed52cafea08807f6d00b49b641a20543ca42179bfebc5cd5e1e7967",
+      "bytes": 4842
+    },
+    {
+      "path": "standard_process/dish_白灼生菜/expected_standard_process.json",
+      "sha256": "719d377317ad26b1be6465463d32a7552c458311c9242eaeae1dac1e457d1d58",
+      "bytes": 7950
+    },
+    {
+      "path": "standard_process/dish_白灼生菜/provenance.json",
+      "sha256": "7659b02172891b4a8759892fae81516f327374ad951ba3d70be24f897371f6c9",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_白灼生菜/source_graph.json",
+      "sha256": "b78acc4864a6efacb31d58e8e4ce34fa52bcbd61825103e5a8493014470f2985",
+      "bytes": 3469
+    },
+    {
+      "path": "standard_process/dish_笋尖炒肉/expected_standard_process.json",
+      "sha256": "99c3b3228e202d288de764db31dc43d877d1745803077e1911dc5978e0da5b39",
+      "bytes": 15018
+    },
+    {
+      "path": "standard_process/dish_笋尖炒肉/provenance.json",
+      "sha256": "13b7ccd713783acf34cfe3c4b33a11c48a6bde4684d9ab312b214cb860f7e200",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_笋尖炒肉/source_graph.json",
+      "sha256": "0e102cf321b7e2678f3df0b965bcce60b974554be389ce5e8109770f61a14fad",
+      "bytes": 6825
+    },
+    {
+      "path": "standard_process/dish_糟卤鸭/expected_standard_process.json",
+      "sha256": "6306650323dfbfe8d2fbe273419315ebdd4c51ed4df4c7a28106d4016c2dd935",
+      "bytes": 8970
+    },
+    {
+      "path": "standard_process/dish_糟卤鸭/provenance.json",
+      "sha256": "21617fd41726d688b6ccdd2140e08e38738f37f30878091c60428e5784b0c9a9",
+      "bytes": 1411
+    },
+    {
+      "path": "standard_process/dish_糟卤鸭/source_graph.json",
+      "sha256": "de0209d2a413768c50790e8900ff361e420fe990cab6295baf921bb56ca575d7",
+      "bytes": 4300
+    },
+    {
+      "path": "standard_process/dish_脆皮乳鸽/expected_standard_process.json",
+      "sha256": "00f8636de62c83f13f2da838e944095d864dd262257ed48c8cc41c32f1fbdf72",
+      "bytes": 11734
+    },
+    {
+      "path": "standard_process/dish_脆皮乳鸽/provenance.json",
+      "sha256": "19db886dae75d189ab154584202ee0f1da6a3fc54c3808a91c8cdb0b5768724f",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_脆皮乳鸽/source_graph.json",
+      "sha256": "1316f6bed39eddedd83854b4c045215101989751ae1066dec66dfc406deddc04",
+      "bytes": 5860
+    },
+    {
+      "path": "standard_process/dish_芝士虾仁披萨/expected_standard_process.json",
+      "sha256": "8584d43b7f538361e0d5576fedaa377d656d61c4eb9fc5b1067d132db5871a97",
+      "bytes": 12015
+    },
+    {
+      "path": "standard_process/dish_芝士虾仁披萨/provenance.json",
+      "sha256": "dc76a6c524195c36a4a297ee036d763099b77cfcdb608ce4bec3d8b84fc30d95",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_芝士虾仁披萨/source_graph.json",
+      "sha256": "151a813e7f192851ac07dab6b7260a5b4a13103a7502d4f269363f5d71fb9bdb",
+      "bytes": 6070
+    },
+    {
+      "path": "standard_process/dish_花旗参炖鸡汤/expected_standard_process.json",
+      "sha256": "d005f53b02f7ec7b7d31037d627e944869dc552ea8b5f6c06ef5cf9569351916",
+      "bytes": 8808
+    },
+    {
+      "path": "standard_process/dish_花旗参炖鸡汤/provenance.json",
+      "sha256": "7c2ef20105e9b767573723410f187a0f6746f8be2396ebcf2d68987ebbfd4168",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_花旗参炖鸡汤/source_graph.json",
+      "sha256": "23ee1a6da55d2241deba6d0345440ba0064bb4db5937d866e573197753da5579",
+      "bytes": 4089
+    },
+    {
+      "path": "standard_process/dish_芹菜炒肉丝/expected_standard_process.json",
+      "sha256": "70d0d40241fa9c06a67626ff0a62e903bc22555be86b7b57193d4b20e69c9070",
+      "bytes": 12118
+    },
+    {
+      "path": "standard_process/dish_芹菜炒肉丝/provenance.json",
+      "sha256": "f0f7063a9e1e66cfb6c5da73efe1a9131cbfc1b9877cd10775ec189fd6324c33",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_芹菜炒肉丝/source_graph.json",
+      "sha256": "796878ec9fdeecb94905c5cfe6c6aa42d22df9dfc41d26132d9bac562bd65ead",
+      "bytes": 5332
+    },
+    {
+      "path": "standard_process/dish_苹果烤猪排/expected_standard_process.json",
+      "sha256": "49c98396fc8b8430a8c0e89c955ffbb4a5a21b1111b0cacbad099964bbc53327",
+      "bytes": 12791
+    },
+    {
+      "path": "standard_process/dish_苹果烤猪排/provenance.json",
+      "sha256": "f243250a2291fbe005d64bc284b958128e97c236b5674e383f8f1af28bcd733a",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_苹果烤猪排/source_graph.json",
+      "sha256": "993e73d68de9a92c4938d6c802e6e578e5976d149493c0103e0781e0e652bcce",
+      "bytes": 5844
+    },
+    {
+      "path": "standard_process/dish_茭白丝炒肉丝/expected_standard_process.json",
+      "sha256": "f6c5a5de64a5069b26e74f46aa448af0bdfa67945892c8b8d8850c6bfa0ecd27",
+      "bytes": 17487
+    },
+    {
+      "path": "standard_process/dish_茭白丝炒肉丝/provenance.json",
+      "sha256": "ba6bc2c198166fbebf93ebe357b7e03ef14d6e86b219d308d263fe03fbde6fc7",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_茭白丝炒肉丝/source_graph.json",
+      "sha256": "38c6513c3f6adf39f0e7d98574b39f1002702e0cc2b5fea7d44205bf83eba1e6",
+      "bytes": 8180
+    },
+    {
+      "path": "standard_process/dish_荷兰豆炒腊肉/expected_standard_process.json",
+      "sha256": "5e8b9e325b750dc5627ec0100f42b2ef591793978ac1c868bbf52f827920d558",
+      "bytes": 12073
+    },
+    {
+      "path": "standard_process/dish_荷兰豆炒腊肉/provenance.json",
+      "sha256": "16c9633953133e3b55fe7c4b19c03c47ec14cf094d8afec3349a32ca266a50f6",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_荷兰豆炒腊肉/source_graph.json",
+      "sha256": "e93b19958b31ad4ce6a69fa0a42ca817c40a617674cac0340d56414b3d9c9859",
+      "bytes": 5249
+    },
+    {
+      "path": "standard_process/dish_蒜苗炒腊肉/expected_standard_process.json",
+      "sha256": "d59e2bf05e92ab997095d10cbc46bfd32846d4a0c425cd34e71099104c2291b2",
+      "bytes": 13542
+    },
+    {
+      "path": "standard_process/dish_蒜苗炒腊肉/provenance.json",
+      "sha256": "f8695204806a604e23c4a6daafe659dd451793d52460690d22fc577a13cdec5e",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_蒜苗炒腊肉/source_graph.json",
+      "sha256": "44773894527a92c1d8e0d287f8c587a7e08a0000b51f69c5848f020cac54f1b4",
+      "bytes": 5940
+    },
+    {
+      "path": "standard_process/dish_蒜蓉上海青/expected_standard_process.json",
+      "sha256": "e5e6546eb6bd6aea2beba226e92b4ded39ae8063dd7906b0fa909187066e9fe3",
+      "bytes": 9933
+    },
+    {
+      "path": "standard_process/dish_蒜蓉上海青/provenance.json",
+      "sha256": "4667962dbaef7e75eb9f755decf7f3336d30dce82786ad10fa206bbff00a2775",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_蒜蓉上海青/source_graph.json",
+      "sha256": "f9a13265e94e8b91f08a0ff020c3ee4016d15816c960c4057698d06b4f8fd938",
+      "bytes": 4517
+    },
+    {
+      "path": "standard_process/dish_蒜蓉空心菜/expected_standard_process.json",
+      "sha256": "712f3ea4139f90c25a9f5ccac2c00b57deb9978d1bc73e4df4cf5dfa452a7657",
+      "bytes": 10919
+    },
+    {
+      "path": "standard_process/dish_蒜蓉空心菜/provenance.json",
+      "sha256": "c2e6116e97eb1bfd1f1588638a68df0714dc1431e6deabfc500e95fd6aaba0bb",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_蒜蓉空心菜/source_graph.json",
+      "sha256": "df8f487356eb51a0c2b799f5f3c159e46756ac8e9e13d4d4b27b986ec566482e",
+      "bytes": 4821
+    },
+    {
+      "path": "standard_process/dish_蒜蓉西兰花/expected_standard_process.json",
+      "sha256": "b2bab2ff139487819beb6b36a7b8d0cbbb70fd85bccf6e2b116fe6f35ca5b377",
+      "bytes": 11441
+    },
+    {
+      "path": "standard_process/dish_蒜蓉西兰花/provenance.json",
+      "sha256": "24b332576c2f2de95c2ce8c40fa2d286c9ca7d5dbbc540170711fc0ab9875e3a",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_蒜蓉西兰花/source_graph.json",
+      "sha256": "296623b4de2e3127fab374079b228133893062bf9ddabbbf32b50f3e228c4d5b",
+      "bytes": 5268
+    },
+    {
+      "path": "standard_process/dish_蚝油包生菜/expected_standard_process.json",
+      "sha256": "79c1816aa834f7ed4e85d2bcc5ec43bc6a2155b7130b735dab13064e94680eee",
+      "bytes": 9890
+    },
+    {
+      "path": "standard_process/dish_蚝油包生菜/provenance.json",
+      "sha256": "8c6893c32d34a85129ba3e0c9dc580072100a3f49d071efa09e740535379c20e",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_蚝油包生菜/source_graph.json",
+      "sha256": "5fa38f3cf0a6ee941600398cba91710881201dd93c0001bb85b90fd8e9fab3f3",
+      "bytes": 4505
+    },
+    {
+      "path": "standard_process/dish_西红柿炒土豆片/expected_standard_process.json",
+      "sha256": "324d64ae3206e1a052166a31d43b3c4598838e9bb2a93cf880c3a9fca67e607f",
+      "bytes": 12828
+    },
+    {
+      "path": "standard_process/dish_西红柿炒土豆片/provenance.json",
+      "sha256": "802756bf106967a9d5d4157c99e2f50adba11d2d2d557e530a8c612720d23cf9",
+      "bytes": 1435
+    },
+    {
+      "path": "standard_process/dish_西红柿炒土豆片/source_graph.json",
+      "sha256": "85c8b1bd296b27af4ac027e530cdbcdec7d34cce3ee3cef6a28a98d99044b216",
+      "bytes": 5854
+    },
+    {
+      "path": "standard_process/dish_酱爆茄子/expected_standard_process.json",
+      "sha256": "c457d7d4fda450321ba3e3b8c80a0d11e7e453d0b7cf85788be8d93b4f2d3c3c",
+      "bytes": 9970
+    },
+    {
+      "path": "standard_process/dish_酱爆茄子/provenance.json",
+      "sha256": "d9924e31ed66e90588b484d02cee6fc2fb42a96919d31200bf6085ed9d254460",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_酱爆茄子/source_graph.json",
+      "sha256": "7ba2f100fc23625b145bf40e01918eac333b1a09b49719508d67044825d05c63",
+      "bytes": 4572
+    },
+    {
+      "path": "standard_process/dish_酸辣土豆肉丝/expected_standard_process.json",
+      "sha256": "1e5a806f0526b659b35e6595d9f0a7903d4ca1d2a6ab6d5ef1b1f6ca544268d9",
+      "bytes": 17714
+    },
+    {
+      "path": "standard_process/dish_酸辣土豆肉丝/provenance.json",
+      "sha256": "f2409425cf039280cda27b07e03916bac2c2e900fa0ff69c3fbb60f77c1529d7",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_酸辣土豆肉丝/source_graph.json",
+      "sha256": "50a8ab39fdfb8352b323ae70ac2841c0d6cb177ca965986089e7a6e35363ca6d",
+      "bytes": 8402
+    },
+    {
+      "path": "standard_process/dish_醋溜图土豆丝/expected_standard_process.json",
+      "sha256": "0ba1d88c49da6427d2b8071c3c8b8f50465a15de289e8b82cf55288623c38455",
+      "bytes": 12603
+    },
+    {
+      "path": "standard_process/dish_醋溜图土豆丝/provenance.json",
+      "sha256": "92c24c20c653553e8e0f47a0003928b9a6b30cfa8a764165818962901f48057b",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_醋溜图土豆丝/source_graph.json",
+      "sha256": "97e0b26c6b1a59bb2df769aee02556f1684d08d911540989ccdea72e44b71172",
+      "bytes": 5731
+    },
+    {
+      "path": "standard_process/dish_青椒炒土豆片/expected_standard_process.json",
+      "sha256": "38a2cbf0959063a7f4aae9bce6a4e98a3d389ca6bef5787e1d649df45a0ec396",
+      "bytes": 14599
+    },
+    {
+      "path": "standard_process/dish_青椒炒土豆片/provenance.json",
+      "sha256": "bfb706abdded5641a6c8c62bf4b4059897a27bb3b28347d65a92a69b74512fad",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_青椒炒土豆片/source_graph.json",
+      "sha256": "6fb97f640b23da0692f90ba4c6676daba2350d4d45c7aa35e86938ac17c09bee",
+      "bytes": 6890
+    },
+    {
+      "path": "standard_process/dish_青椒炒肉丝/expected_standard_process.json",
+      "sha256": "0cf82e52852bae6e779ad12db67113fd382e6ba46eedaab18e2adee73bf7bee8",
+      "bytes": 15857
+    },
+    {
+      "path": "standard_process/dish_青椒炒肉丝/provenance.json",
+      "sha256": "a8d55bb41c73d6b64b4afa81e794433a75c70bcb91c39eb9e66a3a387240730b",
+      "bytes": 1423
+    },
+    {
+      "path": "standard_process/dish_青椒炒肉丝/source_graph.json",
+      "sha256": "bc664303ddc4bed40087051adc1f045e0fefb5282527e858d472561262b0fe4f",
+      "bytes": 6906
+    },
+    {
+      "path": "standard_process/dish_鱼香茄子/expected_standard_process.json",
+      "sha256": "f592290835a185c234d95b69e576da4f0eaffd41344cced9a1f78d95251c082c",
+      "bytes": 14743
+    },
+    {
+      "path": "standard_process/dish_鱼香茄子/provenance.json",
+      "sha256": "fa75cdf76af29f695f0d1f6d86d0f5759f2c89dd8d97e9566228948d6f78d236",
+      "bytes": 1417
+    },
+    {
+      "path": "standard_process/dish_鱼香茄子/source_graph.json",
+      "sha256": "9b1c7ee4fe5a7fc9ef56ff3ef58bb8c10152c999edacda27bdda7f5c061f7070",
+      "bytes": 6980
+    },
+    {
+      "path": "standard_process/dish_鸡头米浓汤烩羊肚菌/expected_standard_process.json",
+      "sha256": "ce5798f4b3134a223632bb1ebd620d6d6f5745d7469534843d7604619a5130da",
+      "bytes": 10185
+    },
+    {
+      "path": "standard_process/dish_鸡头米浓汤烩羊肚菌/provenance.json",
+      "sha256": "743fc6d8b34d0c9fdff6604b9e01251023e3f5e928d6cae930dfe96863869e9e",
+      "bytes": 1447
+    },
+    {
+      "path": "standard_process/dish_鸡头米浓汤烩羊肚菌/source_graph.json",
+      "sha256": "91f139ec583431a2eb8a15d3d8576d1974ea895fc79a4df5f27a7cfc561f34b2",
+      "bytes": 5054
+    },
+    {
+      "path": "standard_process/dish_黑木耳炒山药/expected_standard_process.json",
+      "sha256": "50c04bc32d1a9d36292b20bc3bf00b45dc7a3bc0c1b80cca39854521331a9924",
+      "bytes": 12685
+    },
+    {
+      "path": "standard_process/dish_黑木耳炒山药/provenance.json",
+      "sha256": "6b5a0a7fe08e15d2ddc9ccf283f478885dac290c5155493ca6d4f762fdd2d95d",
+      "bytes": 1429
+    },
+    {
+      "path": "standard_process/dish_黑木耳炒山药/source_graph.json",
+      "sha256": "91703d532251aa8a9f5d1359c2f404d65c6ba2a558cf5944a64bd2f9979d724b",
+      "bytes": 5790
+    }
+  ]
+}

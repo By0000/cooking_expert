@@ -1,0 +1,178 @@
+{
+  "dish": {
+    "dish_id": "dish_清炒油麦菜",
+    "name": "清炒油麦菜"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "油麦菜",
+      "amount": 400,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "清淡"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "备料"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "爆香炒制"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_清炒油麦菜_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "蒜切末，油麦菜洗净。",
+        "actions": [
+          "切末",
+          "洗净"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "油麦菜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "油麦菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒油麦菜_ph1_ab0"
+        }
+      }
+    ],
+    "dish_清炒油麦菜_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "热油至180℃，加入蒜末爆香10s。",
+        "actions": [
+          "加热",
+          "爆香"
+        ],
+        "times": [
+          "10s",
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "蒜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "爆香底料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒油麦菜_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "加入油麦菜，大火翻炒120s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "120s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "油麦菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "清炒油麦菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_清炒油麦菜_ph2_ab0"
+        }
+      }
+    ],
+    "dish_清炒油麦菜_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "清炒油麦菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "清炒油麦菜成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_清炒油麦菜_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

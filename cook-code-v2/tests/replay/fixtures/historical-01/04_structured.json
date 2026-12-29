@@ -1,0 +1,327 @@
+{
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "川菜"
+    },
+    {
+      "dimension": "口味",
+      "value": "酸甜"
+    },
+    {
+      "dimension": "口味",
+      "value": "微辣"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "原料清洗、切配、预处理"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "加热烹制、翻炒煎炸、调味入味的过程"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘、点缀、摆盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "鸡肉腌制",
+        "_abstract_id": "dish_宫保鸡丁_ph1_ab0"
+      },
+      {
+        "name": "辅料切配",
+        "_abstract_id": "dish_宫保鸡丁_ph1_ab1"
+      }
+    ],
+    "2": [
+      {
+        "name": "热锅起油",
+        "_abstract_id": "dish_宫保鸡丁_ph2_ab0"
+      },
+      {
+        "name": "滑炒鸡丁",
+        "_abstract_id": "dish_宫保鸡丁_ph2_ab1"
+      },
+      {
+        "name": "快炒配菜",
+        "_abstract_id": "dish_宫保鸡丁_ph2_ab2"
+      },
+      {
+        "name": "调味翻炒",
+        "_abstract_id": "dish_宫保鸡丁_ph2_ab3"
+      },
+      {
+        "name": "撒入花生",
+        "_abstract_id": "dish_宫保鸡丁_ph2_ab4"
+      }
+    ],
+    "3": [
+      {
+        "name": "盛出装盘",
+        "_abstract_id": "dish_宫保鸡丁_ph3_ab0"
+      }
+    ]
+  },
+  "steps": {
+    "dish_宫保鸡丁_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "鸡丁加入淀粉、料酒，拌匀，腌制10分钟。",
+        "actions": [
+          "加入",
+          "拌匀",
+          "腌制"
+        ],
+        "times": [
+          "10分钟"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "鸡丁",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "腌制好的鸡丁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_宫保鸡丁_ph1_ab0"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_宫保鸡丁_ph1_ab1": [
+      {
+        "step_id": "s0",
+        "name": "黄瓜切丁，葱切段。",
+        "actions": [
+          "切"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "葱段",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "葱段",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": "dish_宫保鸡丁_ph1_ab1"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_宫保鸡丁_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "热锅，加入30ml油，加热至180℃。",
+        "actions": [
+          "热锅",
+          "加油",
+          "加热"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": "dish_宫保鸡丁_ph2_ab0"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_宫保鸡丁_ph2_ab1": [
+      {
+        "step_id": "s0",
+        "name": "放入鸡丁，翻炒40s至变色。",
+        "actions": [
+          "放入",
+          "翻炒"
+        ],
+        "times": [
+          "40s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "鸡丁",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒熟的鸡丁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_宫保鸡丁_ph2_ab1"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_宫保鸡丁_ph2_ab2": [
+      {
+        "step_id": "s0",
+        "name": "放入葱段，翻炒15s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "15秒"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "葱段",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "葱段",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_宫保鸡丁_ph2_ab2"
+        },
+        "_llm_depends_on_hint": ""
+      },
+      {
+        "step_id": "s1",
+        "name": "放入黄瓜丁，翻炒45s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "45秒"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "黄瓜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "黄瓜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_宫保鸡丁_ph2_ab2"
+        },
+        "_llm_depends_on_hint": "必须在第0步之后执行，因为需在葱段炒香后加入黄瓜丁"
+      }
+    ],
+    "dish_宫保鸡丁_ph2_ab3": [
+      {
+        "step_id": "s0",
+        "name": "加入酱油15ml、醋15ml、盐3g，翻炒均匀55s。",
+        "actions": [
+          "加入",
+          "翻炒"
+        ],
+        "times": [
+          "55秒"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "炒熟的鸡丁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒熟的鸡丁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_宫保鸡丁_ph2_ab3"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_宫保鸡丁_ph2_ab4": [
+      {
+        "step_id": "s0",
+        "name": "放入熟花生米，翻炒25s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "25s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "熟花生米",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "熟花生米",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": "dish_宫保鸡丁_ph2_ab4"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_宫保鸡丁_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "关火，盛出装盘。",
+        "actions": [
+          "关火",
+          "盛出装盘"
+        ],
+        "times": [],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "炒熟的鸡丁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒熟的鸡丁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_宫保鸡丁_ph3_ab0"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ]
+  },
+  "_structure_issues": []
+}

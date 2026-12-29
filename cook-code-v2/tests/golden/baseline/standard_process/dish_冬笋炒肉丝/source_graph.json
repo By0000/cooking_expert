@@ -1,0 +1,307 @@
+{
+  "dish": {
+    "dish_id": "dish_冬笋炒肉丝",
+    "name": "冬笋炒肉丝"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "冬笋",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪肉",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "米酒",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "切配、腌制、焯水"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "爆香焖炒"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_冬笋炒肉丝_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "猪肉切丝，加入盐、糖、淀粉，腌制600s。",
+        "actions": [
+          "切丝",
+          "腌制"
+        ],
+        "times": [
+          "600s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "猪肉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "腌好的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_冬笋炒肉丝_ph1_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "冬笋切丝，焯水300s，过冷水。",
+        "actions": [
+          "切丝",
+          "焯水"
+        ],
+        "times": [
+          "300s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "冬笋",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "冬笋丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_冬笋炒肉丝_ph1_ab0"
+        }
+      }
+    ],
+    "dish_冬笋炒肉丝_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "加热至160℃，放入肉丝，炒60s盛出。",
+        "actions": [
+          "加热",
+          "翻炒",
+          "盛出"
+        ],
+        "times": [
+          "60s",
+          "至160℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "腌好的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒好的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_冬笋炒肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "加热至160℃，放入葱丝、姜丝、蒜爆香，倒入冬笋丝，翻炒60s。",
+        "actions": [
+          "加热",
+          "爆香",
+          "翻炒"
+        ],
+        "times": [
+          "60s",
+          "至160℃"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "冬笋丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的冬笋",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_冬笋炒肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "加入30ml水，焖煮120s。",
+        "actions": [
+          "焖"
+        ],
+        "times": [
+          "120s"
+        ],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "水",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "焖煮的冬笋",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_冬笋炒肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s3",
+        "name": "水收干时加入盐。",
+        "actions": [
+          "调味"
+        ],
+        "times": [],
+        "depends_on": [
+          "s2"
+        ],
+        "input_state": {
+          "name": "盐",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "调味的冬笋",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_冬笋炒肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s4",
+        "name": "倒入肉丝、米酒，翻炒30s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "30s"
+        ],
+        "depends_on": [
+          "s3"
+        ],
+        "input_state": {
+          "name": "炒好的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "冬笋炒肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_冬笋炒肉丝_ph2_ab0"
+        }
+      }
+    ],
+    "dish_冬笋炒肉丝_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "冬笋炒肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "冬笋炒肉丝成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_冬笋炒肉丝_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cooking-v2.invalid/schemas/standardized_recipe.schema.json",
+  "title": "Standardized Recipe",
+  "type": "object",
+  "$defs": {
+    "ingredient": {
+      "type": "object",
+      "properties": {
+        "name": {"type": "string"},
+        "amount": {"type": ["number", "null"]},
+        "unit": {"type": "string"},
+        "category": {"enum": ["ingredient", "seasoning"]}
+      },
+      "required": ["name", "amount", "unit", "category"],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "dish_id": {"type": "string", "pattern": "^dish_.+$"},
+    "name": {"type": "string", "minLength": 1},
+    "ingredients": {"type": "array", "items": {"$ref": "#/$defs/ingredient"}},
+    "steps": {"type": "array", "items": {"type": "string", "minLength": 1}, "minItems": 1}
+  },
+  "required": ["dish_id", "name", "ingredients", "steps"],
+  "additionalProperties": false
+}

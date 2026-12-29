@@ -1,0 +1,33 @@
+{
+  "recipe_count": 265,
+  "active_recipe_count": 47,
+  "pending_recipe_ids": [
+    "dish_宫保鸡丁",
+    "dish_番茄炒鸡蛋",
+    "dish_联调验证鸡肉土豆炖菜20261028B",
+    "dish_西红柿炒鸡蛋",
+    "dish_酸辣土豆丝",
+    "dish_青椒炒肉丝"
+  ],
+  "archive_categories": {
+    "legacy_collection_member": 42,
+    "intermediate": 12,
+    "structured_graph": 161,
+    "raw": 644,
+    "draft": 9,
+    "standardized": 13,
+    "refined": 13,
+    "execution": 95,
+    "review": 3,
+    "process": 2,
+    "unlinked_function_graph": 2,
+    "graph": 210,
+    "frontend_recipe": 47,
+    "raw_text": 4
+  },
+  "device_counts": {
+    "btbu_robot": 29,
+    "midea_steam_roast": 18
+  },
+  "checks": "source_bytes, layers, process, graph, API, Agent HIT passed"
+}

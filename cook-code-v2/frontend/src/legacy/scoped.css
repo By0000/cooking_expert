@@ -1,0 +1,12 @@
+@import './styles.css';
+@import './unified.css';
+.v13-user {min-width:0;overflow-wrap:anywhere}
+.v13-user .replica-dish-list {overflow-x:auto;flex-wrap:nowrap;display:flex}
+.v13-user .replica-dish-card {flex:0 0 196px}
+.v13-user .replica-result-wrap:fullscreen {background:white;overflow:auto}
+.v13-user .replica-result-wrap:fullscreen .replica-result-panel {height:auto}
+.v13-user .execution-task-logs {overflow:auto}
+.v13-user .execution-task-logs code {white-space:pre-wrap}
+.v13-user .processing-call-list code {display:block}
+.v13-user .processing-layout>* {min-width:0}
+.v13-user pre {max-width:100%;overflow:auto;white-space:pre-wrap}

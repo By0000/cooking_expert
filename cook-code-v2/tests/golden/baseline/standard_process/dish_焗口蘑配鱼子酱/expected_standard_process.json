@@ -1,0 +1,355 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_焗口蘑配鱼子酱",
+  "recipe_name": "焗口蘑配鱼子酱",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "智能餐厅"
+    },
+    {
+      "dimension": "技法",
+      "value": "烤"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "口蘑",
+      "amount": 160,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "三明治奶酪",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鱼子酱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "罗勒叶",
+      "amount": 2,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "油",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "黑胡椒粉",
+      "amount": 0.5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 0.5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_焗口蘑配鱼子酱",
+    "name": "焗口蘑配鱼子酱",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_焗口蘑配鱼子酱"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_焗口蘑配鱼子酱_P1",
+        "name": "备料",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "食材预处理"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_焗口蘑配鱼子酱_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_焗口蘑配鱼子酱_P1_A0_Ss0",
+                "name": "口蘑去柄，洗净沥干水分，三明治奶酪片切成小块备用。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_焗口蘑配鱼子酱_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "口蘑去柄，洗净沥干水分，三明治奶酪片切成小块备用。",
+                  "actions": [
+                    "切小块"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "口蘑",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "处理好的口蘑",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_焗口蘑配鱼子酱_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_焗口蘑配鱼子酱_P2",
+        "name": "烹饪",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "预热与烘烤"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_焗口蘑配鱼子酱_P2_A0",
+            "name": "预热",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_焗口蘑配鱼子酱_P2_A0_Ss0",
+                "name": "蒸烤箱启动【焗口蘑配鱼子酱】菜单，210℃开始预热。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_焗口蘑配鱼子酱_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "蒸烤箱启动【焗口蘑配鱼子酱】菜单，210℃开始预热。",
+                  "actions": [
+                    "预热"
+                  ],
+                  "times": [
+                    "至210℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "设备",
+                  "category": "device",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "预热完成",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_焗口蘑配鱼子酱_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "function_id": "F_dish_焗口蘑配鱼子酱_P2_A1",
+            "name": "主烹饪",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/1"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_焗口蘑配鱼子酱_P2_A1_Ss0",
+                "name": "口蘑撒上盐和黑胡椒粉，刷上一层油，塞入奶酪块，放在垫烘焙纸的烤盘上；预热结束后放入腔体中层，关上炉门，烘烤模式210℃烹饪11分钟至芝士全融。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_焗口蘑配鱼子酱_ph2_ab1/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "口蘑撒上盐和黑胡椒粉，刷上一层油，塞入奶酪块，放在垫烘焙纸的烤盘上；预热结束后放入腔体中层，关上炉门，烘烤模式210℃烹饪11分钟至芝士全融。",
+                  "actions": [
+                    "烤",
+                    "烹饪"
+                  ],
+                  "times": [
+                    "11分钟"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "处理好的口蘑",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "焗好的口蘑",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_焗口蘑配鱼子酱_ph2_ab1"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_焗口蘑配鱼子酱_P3",
+        "name": "出品",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "装饰装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_焗口蘑配鱼子酱_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_焗口蘑配鱼子酱_P3_A0_Ss0",
+                "name": "烹饪完成后取出，放上鱼子酱，加一片罗勒叶装饰即可享用。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_焗口蘑配鱼子酱_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "烹饪完成后取出，放上鱼子酱，加一片罗勒叶装饰即可享用。",
+                  "actions": [
+                    "取出",
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "焗好的口蘑",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "焗口蘑配鱼子酱成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_焗口蘑配鱼子酱_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

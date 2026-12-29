@@ -1,0 +1,210 @@
+{
+  "dish": {
+    "dish_id": "dish_焗口蘑配鱼子酱",
+    "name": "焗口蘑配鱼子酱"
+  },
+  "device_type": "steam_roast",
+  "ingredients": [
+    {
+      "name": "口蘑",
+      "amount": 160,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "三明治奶酪",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鱼子酱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "罗勒叶",
+      "amount": 2,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "油",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "黑胡椒粉",
+      "amount": 0.5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 0.5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "智能餐厅"
+    },
+    {
+      "dimension": "技法",
+      "value": "烤"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备料",
+      "ord": 1,
+      "description": "食材预处理"
+    },
+    {
+      "name": "烹饪",
+      "ord": 2,
+      "description": "预热与烘烤"
+    },
+    {
+      "name": "出品",
+      "ord": 3,
+      "description": "装饰装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "预热"
+      },
+      {
+        "name": "主烹饪"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_焗口蘑配鱼子酱_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "口蘑去柄，洗净沥干水分，三明治奶酪片切成小块备用。",
+        "actions": [
+          "切小块"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "口蘑",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "处理好的口蘑",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_焗口蘑配鱼子酱_ph1_ab0"
+        }
+      }
+    ],
+    "dish_焗口蘑配鱼子酱_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "蒸烤箱启动【焗口蘑配鱼子酱】菜单，210℃开始预热。",
+        "actions": [
+          "预热"
+        ],
+        "times": [
+          "至210℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "设备",
+          "category": "device",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "预热完成",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_焗口蘑配鱼子酱_ph2_ab0"
+        }
+      }
+    ],
+    "dish_焗口蘑配鱼子酱_ph2_ab1": [
+      {
+        "step_id": "s0",
+        "name": "口蘑撒上盐和黑胡椒粉，刷上一层油，塞入奶酪块，放在垫烘焙纸的烤盘上；预热结束后放入腔体中层，关上炉门，烘烤模式210℃烹饪11分钟至芝士全融。",
+        "actions": [
+          "烤",
+          "烹饪"
+        ],
+        "times": [
+          "11分钟"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "处理好的口蘑",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "焗好的口蘑",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_焗口蘑配鱼子酱_ph2_ab1"
+        }
+      }
+    ],
+    "dish_焗口蘑配鱼子酱_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "烹饪完成后取出，放上鱼子酱，加一片罗勒叶装饰即可享用。",
+        "actions": [
+          "取出",
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "焗好的口蘑",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "焗口蘑配鱼子酱成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_焗口蘑配鱼子酱_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+编号,验收要求,实际结果,证据
+CKBMS-01,新项目独立安装依赖,通过：本项目 package-lock 和 node_modules 独立安装,npm install
+CKBMS-02,npm run build,通过：Vite 构建成功；chunk 大小提示保留,PROGRESS.md
+CKBMS-03,5174端口可访问,通过：浏览器读取5174总览和标准图无页面错误,live-ui-verification.json
+CKBMS-04,原前端关闭后仍可使用,通过：验证时5173无监听；5174通过8003读取数据,PROGRESS.md
+CKBMS-05,读取原数据库真实数据,通过：四层264/10/49/55条；只读HTTP核验,shared-data-verification.json
+CKBMS-06,两系统同资产及修订一致,通过：代理与直连及原assets路由均匹配,shared-data-verification.json
+CKBMS-07,四类数据管理操作,部分完成：原始/精细化/标准和Midea保存归档恢复已测；BTBU/OpenFire缺后端校验故只读,tests/e2e/workspace.spec.js;BACKEND-GAPS.md
+CKBMS-08,标准设备真实图形化,通过：root_function树和calls/workflow/conditions绑定SVG；点击节点可查看属性,screenshots/04-standard-node-editor.png;screenshots/05-device-node-editor.png
+CKBMS-09,保存后重新加载新版本,通过：标准和Midea使用PATCH新key重读；原文和精细化等待jobs后刷新,tests/e2e/workspace.spec.js
+CKBMS-10,不依赖原项目前端代码,通过：独立入口/组件/样式/API；架构测试禁止跨项目引用/iframe/localStorage,tests/unit/architecture.test.js
+CKBMS-11,保留原有专家系统,通过本轮未修改原前端或后端；原业务后端健康正常；未重跑原系统全部回归,PROGRESS.md
+CKBMS-12,测试不修改真实业务数据,通过：写操作仅隔离15174/18003和临时SQLite/JSON；正式5174仅GET且写请求被拦截,tests/isolated_backend.py;live-ui-verification.json

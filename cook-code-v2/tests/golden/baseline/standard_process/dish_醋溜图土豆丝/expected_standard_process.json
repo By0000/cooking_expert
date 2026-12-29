@@ -1,0 +1,428 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_醋溜图土豆丝",
+  "recipe_name": "醋溜图土豆丝",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "酸辣"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": 400,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "醋",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "干辣椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_醋溜图土豆丝",
+    "name": "醋溜图土豆丝",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_醋溜图土豆丝"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_醋溜图土豆丝_P1",
+        "name": "备菜",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "切丝、浸泡"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_醋溜图土豆丝_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_醋溜图土豆丝_P1_A0_Ss0",
+                "name": "土豆切丝，浸泡凉水900s，捞出沥干。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_醋溜图土豆丝_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "土豆切丝，浸泡凉水900s，捞出沥干。",
+                  "actions": [
+                    "切丝",
+                    "浸泡"
+                  ],
+                  "times": [
+                    "900s"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "土豆",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "土豆丝",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_醋溜图土豆丝_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_醋溜图土豆丝_P2",
+        "name": "烹调",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "爆香炒制、调味"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_醋溜图土豆丝_P2_A0",
+            "name": "炒制与调味",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_醋溜图土豆丝_P2_A0_Ss0",
+                "name": "锅加热倒入15ml食用油，加热至180℃，放入干辣椒和蒜，爆香30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_醋溜图土豆丝_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "锅加热倒入15ml食用油，加热至180℃，放入干辣椒和蒜，爆香30s。",
+                  "actions": [
+                    "加热",
+                    "爆香"
+                  ],
+                  "times": [
+                    "30s",
+                    "至180℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "食用油",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "爆香底料",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_醋溜图土豆丝_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_醋溜图土豆丝_P2_A0_Ss1",
+                "name": "放入土豆丝，中火（170℃）翻炒300s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_醋溜图土豆丝_ph2_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "放入土豆丝，中火（170℃）翻炒300s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "300s",
+                    "至170℃"
+                  ],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "土豆丝",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炒制的土豆丝",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_醋溜图土豆丝_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_醋溜图土豆丝_P2_A0_Ss2",
+                "name": "加入盐和糖，翻炒均匀。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_醋溜图土豆丝_ph2_ab0/s2"
+                },
+                "params": {
+                  "step_id": "s2",
+                  "name": "加入盐和糖，翻炒均匀。",
+                  "actions": [
+                    "翻炒",
+                    "调味"
+                  ],
+                  "times": [],
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "inputs": {
+                  "name": "盐",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "调味的土豆丝",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_醋溜图土豆丝_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_醋溜图土豆丝_P2_A0_Ss3",
+                "name": "加入醋，继续翻炒30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_醋溜图土豆丝_ph2_ab0/s3"
+                },
+                "params": {
+                  "step_id": "s3",
+                  "name": "加入醋，继续翻炒30s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "30s"
+                  ],
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "inputs": {
+                  "name": "醋",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "醋溜土豆丝",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_醋溜图土豆丝_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_醋溜图土豆丝_P3",
+        "name": "美化",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_醋溜图土豆丝_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_醋溜图土豆丝_P3_A0_Ss0",
+                "name": "装盘。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_醋溜图土豆丝_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "装盘。",
+                  "actions": [
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "醋溜土豆丝",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "醋溜土豆丝成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_醋溜图土豆丝_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

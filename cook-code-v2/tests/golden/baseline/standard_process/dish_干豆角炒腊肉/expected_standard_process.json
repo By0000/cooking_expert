@@ -1,0 +1,466 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_干豆角炒腊肉",
+  "recipe_name": "干豆角炒腊肉",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "麻辣"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "豇豆",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "腊肉",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "辣椒",
+      "amount": 30,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "麻椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "花椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_干豆角炒腊肉",
+    "name": "干豆角炒腊肉",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_干豆角炒腊肉"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_干豆角炒腊肉_P1",
+        "name": "备菜",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "原料清洗、切配、泡发"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_干豆角炒腊肉_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_干豆角炒腊肉_P1_A0_Ss0",
+                "name": "葱、姜、蒜洗净切片；辣椒洗净切片；腊肉煮熟，切片；干豆角泡发。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干豆角炒腊肉_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "葱、姜、蒜洗净切片；辣椒洗净切片；腊肉煮熟，切片；干豆角泡发。",
+                  "actions": [
+                    "切片",
+                    "泡发"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "腊肉",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "腊肉片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干豆角炒腊肉_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_干豆角炒腊肉_P2",
+        "name": "烹调",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "爆香炒制"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_干豆角炒腊肉_P2_A0",
+            "name": "炒制与调味",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_干豆角炒腊肉_P2_A0_Ss0",
+                "name": "锅内加热至160℃，加入10ml食用油。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干豆角炒腊肉_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "锅内加热至160℃，加入10ml食用油。",
+                  "actions": [
+                    "加热"
+                  ],
+                  "times": [
+                    "至160℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "食用油",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "热油",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干豆角炒腊肉_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_干豆角炒腊肉_P2_A0_Ss1",
+                "name": "放入葱、姜、蒜炒香。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干豆角炒腊肉_ph2_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "放入葱、姜、蒜炒香。",
+                  "actions": [
+                    "炒香"
+                  ],
+                  "times": [],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "葱",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "爆香底料",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干豆角炒腊肉_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_干豆角炒腊肉_P2_A0_Ss2",
+                "name": "放入腊肉，加水，煮沸。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干豆角炒腊肉_ph2_ab0/s2"
+                },
+                "params": {
+                  "step_id": "s2",
+                  "name": "放入腊肉，加水，煮沸。",
+                  "actions": [
+                    "煮"
+                  ],
+                  "times": [],
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "inputs": {
+                  "name": "腊肉片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "煮制的腊肉",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干豆角炒腊肉_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_干豆角炒腊肉_P2_A0_Ss3",
+                "name": "放入干豆角，加入麻椒、花椒，翻炒均匀。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干豆角炒腊肉_ph2_ab0/s3"
+                },
+                "params": {
+                  "step_id": "s3",
+                  "name": "放入干豆角，加入麻椒、花椒，翻炒均匀。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [],
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "inputs": {
+                  "name": "干豆角",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炒制的豆角腊肉",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干豆角炒腊肉_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_干豆角炒腊肉_P2_A0_Ss4",
+                "name": "加入辣椒翻炒60s出锅。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干豆角炒腊肉_ph2_ab0/s4"
+                },
+                "params": {
+                  "step_id": "s4",
+                  "name": "加入辣椒翻炒60s出锅。",
+                  "actions": [
+                    "翻炒",
+                    "出锅"
+                  ],
+                  "times": [
+                    "60s"
+                  ],
+                  "depends_on": [
+                    "s3"
+                  ]
+                },
+                "inputs": {
+                  "name": "辣椒",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "干豆角炒腊肉",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_干豆角炒腊肉_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s3"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_干豆角炒腊肉_P3",
+        "name": "美化",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "出锅装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_干豆角炒腊肉_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_干豆角炒腊肉_P3_A0_Ss0",
+                "name": "装盘。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_干豆角炒腊肉_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "装盘。",
+                  "actions": [
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "干豆角炒腊肉",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "干豆角炒腊肉成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_干豆角炒腊肉_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

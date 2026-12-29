@@ -1,0 +1,234 @@
+{
+  "dish": {
+    "dish_id": "dish_荷兰豆炒腊肉",
+    "name": "荷兰豆炒腊肉"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "荷兰豆",
+      "amount": 250,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "腊肉",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干辣椒",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸香"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "原料清洗、切配"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "干煸炒制"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "出锅装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_荷兰豆炒腊肉_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "荷兰豆洗净，腊肉切片。",
+        "actions": [
+          "洗净",
+          "切片"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "荷兰豆",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "荷兰豆",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_荷兰豆炒腊肉_ph1_ab0"
+        }
+      }
+    ],
+    "dish_荷兰豆炒腊肉_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅加热至160℃，倒入腊肉干煸120s，盛出备用。",
+        "actions": [
+          "干煸",
+          "盛出"
+        ],
+        "times": [
+          "120s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "腊肉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "煸好的腊肉",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_荷兰豆炒腊肉_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "利用锅中底油，放入干辣椒翻炒10s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "10s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "干辣椒",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "爆香的辣椒",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_荷兰豆炒腊肉_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "放入荷兰豆翻炒60s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "60s"
+        ],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "荷兰豆",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的荷兰豆",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_荷兰豆炒腊肉_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s3",
+        "name": "加入腊肉，倒入10ml水，翻炒30s出锅。",
+        "actions": [
+          "翻炒",
+          "出锅"
+        ],
+        "times": [
+          "30s"
+        ],
+        "depends_on": [
+          "s2"
+        ],
+        "input_state": {
+          "name": "煸好的腊肉",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "荷兰豆炒腊肉",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_荷兰豆炒腊肉_ph2_ab0"
+        }
+      }
+    ],
+    "dish_荷兰豆炒腊肉_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "荷兰豆炒腊肉",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "荷兰豆炒腊肉成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_荷兰豆炒腊肉_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

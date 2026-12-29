@@ -1,50 +1,37 @@
-# ========== 1. 敏感信息与密钥（最高优先级）==========
+# 依赖与虚拟环境
+node_modules/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+
+# 构建产物
+dist/
+build/
+*.egg-info/
+test-results/
+playwright-report/
+
+# 敏感配置（只提交 .env.example，不提交真实密钥）
+secrets.toml
+secrets*.toml
 .env
 .env.*
 !.env.example
-CulinaryMaster/local-secrets.json
-*secrets.json
-!*secrets.example.json
+local-secrets.json
+*.local.*
 
-# ========== 2. 数据目录（核心需求：不上传任何 data）==========
-# 没有前导斜杠 = 匹配任意层级的 data 目录
-data/
-
-# ========== 3. Python ==========
-__pycache__/
-*.py[cod]
-*$py.class
-.venv/
-venv/
-env/
-*.egg-info/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-
-# ========== 4. 前端 Node / 构建产物 ==========
-node_modules/
-dist/
-build/
-*.local
-npm-debug.log*
-yarn-error.log*
-
-# ========== 5. 日志与数据库 ==========
-*.log
-*.db
-*.sqlite
-*.sqlite3
-
-# ========== 6. IDE / 操作系统 ==========
-.idea/
-.vscode/
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# ========== 7. 本项目工作区临时/备份目录 ==========
+# 运行时数据与临时产物
+var/
+.tmp/
+.tmp_old_styles_rules.txt
+.phase3-backup/
+.codex/
 .workbuddy/
-.home-width-backup/
-.pdf_tmp_midea/
-output/
+test-data/
+.playwright/
+
+# 本地数据文件（保留数据清单）
+cook-code-v2/data/*
+!cook-code-v2/data/dataset.manifest.json

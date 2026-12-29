@@ -1,0 +1,212 @@
+{
+  "schema": "GM-01b-approved-differences-1",
+  "differences": [
+    {
+      "fixture": "historical-01",
+      "abstract_id": "dish_宫保鸡丁_ph2_ab2",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-01",
+      "abstract_id": "dish_宫保鸡丁_ph2_ab3",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-01",
+      "abstract_id": "dish_宫保鸡丁_ph3_ab0",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-02",
+      "abstract_id": "dish_番茄炒鸡蛋_ph2_ab0",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-02",
+      "abstract_id": "dish_番茄炒鸡蛋_ph2_ab1",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-02",
+      "abstract_id": "dish_番茄炒鸡蛋_ph2_ab3",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-02",
+      "abstract_id": "dish_番茄炒鸡蛋_ph2_ab4",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-02",
+      "abstract_id": "dish_番茄炒鸡蛋_ph3_ab0",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-03",
+      "abstract_id": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph2_ab1",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-04",
+      "abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab0",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-04",
+      "abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab1",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-04",
+      "abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab2",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-04",
+      "abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph3_ab0",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-05",
+      "abstract_id": "dish_西红柿炒鸡蛋_ph2_ab1",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-05",
+      "abstract_id": "dish_西红柿炒鸡蛋_ph2_ab1",
+      "step_index": 1,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-06",
+      "abstract_id": "dish_酸辣土豆丝_ph2_ab1",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-06",
+      "abstract_id": "dish_酸辣土豆丝_ph2_ab2",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-07",
+      "abstract_id": "dish_酸辣土豆肉丝_ph2_ab1",
+      "step_index": 2,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-07",
+      "abstract_id": "dish_酸辣土豆肉丝_ph3_ab0",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-08",
+      "abstract_id": "dish_青椒炒肉丝_ph2_ab0",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-08",
+      "abstract_id": "dish_青椒炒肉丝_ph2_ab1",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-08",
+      "abstract_id": "dish_青椒炒肉丝_ph2_ab2",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    },
+    {
+      "fixture": "historical-08",
+      "abstract_id": "dish_青椒炒肉丝_ph3_ab0",
+      "step_index": 0,
+      "old": [
+        "s0"
+      ],
+      "new": []
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "dish": {
+    "dish_id": "dish_发酵酸奶",
+    "name": "发酵酸奶"
+  },
+  "device_type": "steam_roast",
+  "ingredients": [
+    {
+      "name": "原味发酵乳",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "纯牛奶",
+      "amount": 800,
+      "unit": "g",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "家庭厨房"
+    },
+    {
+      "dimension": "技法",
+      "value": "蒸"
+    },
+    {
+      "dimension": "口味",
+      "value": "酸甜"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备料",
+      "ord": 1,
+      "description": "消毒容器、混合"
+    },
+    {
+      "name": "烹饪",
+      "ord": 2,
+      "description": "蒸汽发酵"
+    },
+    {
+      "name": "出品",
+      "ord": 3,
+      "description": "冷藏"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "主烹饪"
+      }
+    ],
+    "3": [
+      {
+        "name": "冷藏"
+      }
+    ]
+  },
+  "steps": {
+    "dish_发酵酸奶_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "容器勺子开水消毒晾干；酸奶和纯牛奶放入消毒碗混合均匀，盖保鲜膜。",
+        "actions": [
+          "混合"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "纯牛奶",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "奶液",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_发酵酸奶_ph1_ab0"
+        }
+      }
+    ],
+    "dish_发酵酸奶_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "深碗放蒸盘，放入腔体下层，关炉门，水盒加满水，蒸烤箱启动【发酵酸奶】菜单，蒸汽40℃发酵6小时。",
+        "actions": [
+          "蒸",
+          "发酵",
+          "烹饪"
+        ],
+        "times": [
+          "6小时",
+          "至40℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "奶液",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "发酵酸奶",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_发酵酸奶_ph2_ab0"
+        }
+      }
+    ],
+    "dish_发酵酸奶_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "发酵结束后取出，放冰箱冷藏4小时左右，搭配水果或果酱食用。",
+        "actions": [
+          "取出",
+          "冷藏"
+        ],
+        "times": [
+          "4小时"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "发酵酸奶",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "发酵酸奶成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_发酵酸奶_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

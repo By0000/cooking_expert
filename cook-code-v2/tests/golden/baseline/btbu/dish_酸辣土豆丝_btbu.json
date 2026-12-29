@@ -1,0 +1,71 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "device_type": "btbu",
+    "source_standard_process": "dish_酸辣土豆丝_standard.json",
+    "dish_count": 1
+  },
+  "dishes": [
+    {
+      "dish_id": "dish_酸辣土豆丝",
+      "name": "酸辣土豆丝",
+      "device_type": "btbu",
+      "calls": [
+        "# 阶段: 备菜",
+        "# 抽象步骤: 食材预处理",
+        "# 函数: F_dish_酸辣土豆丝_P1_A0_Ss0",
+        "# 忽略（预处理步骤，机械臂不涉及）: 土豆去皮切丝，泡水5分钟。",
+        "# 阶段: 备菜",
+        "# 抽象步骤: 食材预处理",
+        "# 函数: F_dish_酸辣土豆丝_P1_A0_Ss1",
+        "# 忽略（预处理步骤，机械臂不涉及）: 蒜切末，姜切丝，干辣椒切段。",
+        "# 阶段: 烹调",
+        "# 抽象步骤: 热锅爆香",
+        "# 函数: F_dish_酸辣土豆丝_P2_A0_Ss0",
+        "# 警告: dish_酸辣土豆丝_ph2_ab0/s0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=False)",
+        "device.sleep(duration_ms=45000)",
+        "# 阶段: 烹调",
+        "# 抽象步骤: 热锅爆香",
+        "# 函数: F_dish_酸辣土豆丝_P2_A0_Ss1",
+        "# 名称映射: 蒜 -> 蒜瓣",
+        "device.deliver_ingredient(\"蒜瓣\")",
+        "# 名称映射: 姜 -> 姜片",
+        "device.deliver_ingredient(\"姜片\")",
+        "# 名称映射: 干辣椒 -> 辣椒段",
+        "device.deliver_ingredient(\"辣椒段\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=15000)",
+        "# 阶段: 烹调",
+        "# 抽象步骤: 主料翻炒",
+        "# 函数: F_dish_酸辣土豆丝_P2_A1_Ss0",
+        "device.deliver_ingredient(\"土豆丝\")",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=57000)",
+        "# 阶段: 烹调",
+        "# 抽象步骤: 调味入味",
+        "# 函数: F_dish_酸辣土豆丝_P2_A2_Ss0",
+        "# 警告: dish_酸辣土豆丝_ph2_ab2/s0/s0: “白醋”不在机械臂白名单，未生成投料调用",
+        "device.deliver_seasoning(\"盐\")",
+        "# 警告: dish_酸辣土豆丝_ph2_ab2/s0/s0: “白砂糖”不在机械臂白名单，未生成投料调用",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=30000)",
+        "# 阶段: 烹调",
+        "# 抽象步骤: 调味入味",
+        "# 函数: F_dish_酸辣土豆丝_P2_A2_Ss1",
+        "device.cooking(set_power=1800, is_rotate=True)",
+        "device.sleep(duration_ms=90000)",
+        "# 阶段: 美化",
+        "# 抽象步骤: 装盘出锅",
+        "# 函数: F_dish_酸辣土豆丝_P3_A0_Ss0",
+        "device.plating()"
+      ],
+      "warnings": [
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白醋”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白砂糖”不在机械臂白名单，未生成投料调用"
+      ]
+    }
+  ]
+}

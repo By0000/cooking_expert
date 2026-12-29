@@ -1,0 +1,206 @@
+{
+  "dish": {
+    "dish_id": "dish_蚝油包生菜",
+    "name": "蚝油包生菜"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "包生菜",
+      "amount": 400,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蚝油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "生抽",
+      "amount": 15,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "鸡精",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白糖",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "蚝香"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "撕片、调汁"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "爆香炒制、淋汁"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_蚝油包生菜_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "洗净包生菜，撕成片；蒜切末；碗中加蚝油、生抽、鸡精、白糖和水搅匀成料汁。",
+        "actions": [
+          "撕片",
+          "切末",
+          "混合"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "包生菜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "包生菜片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_蚝油包生菜_ph1_ab0"
+        }
+      }
+    ],
+    "dish_蚝油包生菜_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅中倒15ml油，加热至180℃，放入蒜末爆香30s，加入包生菜，大火翻炒2min。",
+        "actions": [
+          "加热",
+          "爆香",
+          "翻炒"
+        ],
+        "times": [
+          "30s",
+          "2min",
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "食用油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的包生菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_蚝油包生菜_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "生菜炒至体积缩小，倒入料汁，翻炒30s，出锅。",
+        "actions": [
+          "翻炒",
+          "出锅"
+        ],
+        "times": [
+          "30s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "料汁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "蚝油包生菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_蚝油包生菜_ph2_ab0"
+        }
+      }
+    ],
+    "dish_蚝油包生菜_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "蚝油包生菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "蚝油包生菜成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_蚝油包生菜_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,371 @@
+{
+  "dish_id": "dish_青椒炒肉丝",
+  "status": "resolved",
+  "recipe": {
+    "dish_id": "dish_青椒炒肉丝",
+    "name": "青椒炒肉丝",
+    "ingredients": [
+      {
+        "name": "青椒",
+        "amount": 150,
+        "unit": "g",
+        "category": "ingredient"
+      },
+      {
+        "name": "红椒",
+        "amount": 150,
+        "unit": "g",
+        "category": "ingredient"
+      },
+      {
+        "name": "猪肉",
+        "amount": 500,
+        "unit": "g",
+        "category": "ingredient"
+      },
+      {
+        "name": "盐",
+        "amount": 3,
+        "unit": "g",
+        "category": "seasoning"
+      },
+      {
+        "name": "料酒",
+        "amount": 10,
+        "unit": "ml",
+        "category": "seasoning"
+      },
+      {
+        "name": "淀粉",
+        "amount": 10,
+        "unit": "g",
+        "category": "ingredient"
+      },
+      {
+        "name": "生姜",
+        "amount": 10,
+        "unit": "g",
+        "category": "ingredient"
+      },
+      {
+        "name": "蒜",
+        "amount": 10,
+        "unit": "g",
+        "category": "ingredient"
+      },
+      {
+        "name": "酱油",
+        "amount": 10,
+        "unit": "ml",
+        "category": "seasoning"
+      }
+    ],
+    "steps": [
+      "生姜切丝，蒜切片。",
+      "青椒切丝，红椒切丝。",
+      "猪肉切丝，加入盐、淀粉、料酒，拌匀。",
+      "加热至160℃，倒入10ml食用油，放入姜蒜爆香。",
+      "倒入肉丝，加入酱油，大火翻炒60秒。",
+      "放入青椒丝、红椒丝，大火翻炒30秒至断生，立即出锅。"
+    ],
+    "_refine_report": [
+      {
+        "index": 0,
+        "original": "生姜切丝，蒜切片。",
+        "refined": "生姜切丝，蒜切片。",
+        "task_category": [
+          "shape"
+        ],
+        "applied_task": "shape"
+      },
+      {
+        "index": 1,
+        "original": "青椒切丝，红椒切丝。",
+        "refined": "青椒切丝，红椒切丝。",
+        "task_category": [
+          "shape"
+        ],
+        "applied_task": null
+      },
+      {
+        "index": 2,
+        "original": "猪肉切丝，加入盐、淀粉、料酒，拌匀。",
+        "refined": "猪肉切丝，加入盐、淀粉、料酒，拌匀。",
+        "task_category": [
+          "shape",
+          "ingredient_amount"
+        ],
+        "applied_task": "shape"
+      },
+      {
+        "index": 3,
+        "original": "加热至160℃，倒入10ml食用油，放入姜蒜爆香。",
+        "refined": "加热至160℃，倒入10ml食用油，放入姜蒜爆香。",
+        "task_category": [
+          "temperature"
+        ],
+        "applied_task": null
+      },
+      {
+        "index": 4,
+        "original": "倒入肉丝，加入酱油，翻炒60s。",
+        "refined": "倒入肉丝，加入酱油，大火翻炒60秒。",
+        "task_category": [
+          "time"
+        ],
+        "applied_task": "time"
+      },
+      {
+        "index": 5,
+        "original": "放入青椒丝、红椒丝，翻炒30s，出锅。",
+        "refined": "放入青椒丝、红椒丝，大火翻炒30秒至断生，立即出锅。",
+        "task_category": [
+          "time"
+        ],
+        "applied_task": "time"
+      }
+    ]
+  },
+  "structured": {
+    "tags": [
+      {
+        "dimension": "菜系",
+        "value": "家常菜"
+      },
+      {
+        "dimension": "口味",
+        "value": "咸鲜"
+      },
+      {
+        "dimension": "技法",
+        "value": "炒"
+      },
+      {
+        "dimension": "场景",
+        "value": "日常晚餐"
+      },
+      {
+        "dimension": "难度",
+        "value": "简单"
+      }
+    ],
+    "phases": [
+      {
+        "name": "备菜",
+        "ord": 1,
+        "description": "原料清洗、切配、预处理"
+      },
+      {
+        "name": "烹调",
+        "ord": 2,
+        "description": "加热烹制、翻炒煎炸、调味入味的过程"
+      },
+      {
+        "name": "美化",
+        "ord": 3,
+        "description": "装盘、点缀、摆盘"
+      }
+    ],
+    "abstracts": {
+      "1": [
+        {
+          "name": "食材切配",
+          "_abstract_id": "dish_青椒炒肉丝_ph1_ab0"
+        },
+        {
+          "name": "猪肉腌制",
+          "_abstract_id": "dish_青椒炒肉丝_ph1_ab1"
+        }
+      ],
+      "2": [
+        {
+          "name": "热油爆香",
+          "_abstract_id": "dish_青椒炒肉丝_ph2_ab0"
+        },
+        {
+          "name": "炒制肉丝",
+          "_abstract_id": "dish_青椒炒肉丝_ph2_ab1"
+        },
+        {
+          "name": "快炒断生出锅",
+          "_abstract_id": "dish_青椒炒肉丝_ph2_ab2"
+        }
+      ]
+    },
+    "steps": {
+      "dish_青椒炒肉丝_ph1_ab0": [
+        {
+          "step_id": "s0",
+          "name": "生姜切丝，蒜切片。",
+          "actions": [
+            "切"
+          ],
+          "times": [
+            "2分钟"
+          ],
+          "depends_on": [],
+          "input_state": {
+            "name": "蒜",
+            "category": "ingredient",
+            "source": "",
+            "produced_in": ""
+          },
+          "output_state": {
+            "name": "蒜片",
+            "category": "intermediate",
+            "source": "",
+            "produced_in": "dish_青椒炒肉丝_ph1_ab0"
+          },
+          "_llm_depends_on_hint": ""
+        },
+        {
+          "step_id": "s1",
+          "name": "青椒切丝，红椒切丝。",
+          "actions": [
+            "切"
+          ],
+          "times": [
+            "3分钟"
+          ],
+          "depends_on": [],
+          "input_state": {
+            "name": "红椒",
+            "category": "ingredient",
+            "source": "",
+            "produced_in": ""
+          },
+          "output_state": {
+            "name": "红椒丝",
+            "category": "intermediate",
+            "source": "",
+            "produced_in": "dish_青椒炒肉丝_ph1_ab0"
+          },
+          "_llm_depends_on_hint": ""
+        }
+      ],
+      "dish_青椒炒肉丝_ph1_ab1": [
+        {
+          "step_id": "s0",
+          "name": "猪肉切丝，加入盐、淀粉、料酒，拌匀。",
+          "actions": [
+            "切",
+            "腌制"
+          ],
+          "times": [
+            "5分钟"
+          ],
+          "depends_on": [],
+          "input_state": {
+            "name": "猪肉",
+            "category": "ingredient",
+            "source": "",
+            "produced_in": ""
+          },
+          "output_state": {
+            "name": "腌制好的肉丝",
+            "category": "intermediate",
+            "source": "",
+            "produced_in": "dish_青椒炒肉丝_ph1_ab1"
+          },
+          "_llm_depends_on_hint": ""
+        }
+      ],
+      "dish_青椒炒肉丝_ph2_ab0": [
+        {
+          "step_id": "s0",
+          "name": "加热至160℃，倒入10ml食用油，放入姜蒜爆香。",
+          "actions": [
+            "加热",
+            "倒入",
+            "放入",
+            "爆香"
+          ],
+          "times": [],
+          "depends_on": [],
+          "input_state": {
+            "name": "食用油",
+            "category": "ingredient",
+            "source": "",
+            "produced_in": ""
+          },
+          "output_state": {
+            "name": "生姜",
+            "category": "ingredient",
+            "source": "",
+            "produced_in": "dish_青椒炒肉丝_ph2_ab0"
+          },
+          "_llm_depends_on_hint": ""
+        }
+      ],
+      "dish_青椒炒肉丝_ph2_ab1": [
+        {
+          "step_id": "s0",
+          "name": "倒入肉丝，加入酱油，大火翻炒60秒。",
+          "actions": [
+            "倒入",
+            "翻炒"
+          ],
+          "times": [
+            "60秒"
+          ],
+          "depends_on": [
+            "s0"
+          ],
+          "input_state": {
+            "name": "腌制好的肉丝",
+            "category": "intermediate",
+            "source": "",
+            "produced_in": ""
+          },
+          "output_state": {
+            "name": "腌制好的肉丝",
+            "category": "intermediate",
+            "source": "",
+            "produced_in": "dish_青椒炒肉丝_ph2_ab1"
+          },
+          "_llm_depends_on_hint": ""
+        }
+      ],
+      "dish_青椒炒肉丝_ph2_ab2": [
+        {
+          "step_id": "s0",
+          "name": "放入青椒丝、红椒丝，大火翻炒30秒至断生，立即出锅。",
+          "actions": [
+            "炒"
+          ],
+          "times": [
+            "30秒"
+          ],
+          "depends_on": [],
+          "input_state": {
+            "name": "青椒丝",
+            "category": "intermediate",
+            "source": "",
+            "produced_in": ""
+          },
+          "output_state": {
+            "name": "青椒丝",
+            "category": "intermediate",
+            "source": "",
+            "produced_in": "dish_青椒炒肉丝_ph2_ab2"
+          },
+          "_llm_depends_on_hint": ""
+        }
+      ]
+    },
+    "_structure_issues": []
+  },
+  "issues": [
+    {
+      "stage": "phase_coverage",
+      "severity": "error",
+      "message": "阶段「美化」(ord=3) 没有任何抽象步骤",
+      "context": {
+        "phase_ord": 3
+      }
+    }
+  ],
+  "resolution": {
+    "note": ""
+  }
+}

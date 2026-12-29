@@ -1,0 +1,174 @@
+{
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炖"
+    },
+    {
+      "dimension": "场景",
+      "value": "家庭日常"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "原料清洗、切配、预处理"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "加热烹制、翻炒煎炸、调味入味的过程"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘、点缀、摆盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理",
+        "_abstract_id": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph1_ab0"
+      }
+    ],
+    "2": [
+      {
+        "name": "鸡肉预处理与翻炒",
+        "_abstract_id": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph2_ab0"
+      },
+      {
+        "name": "辅料炖煮",
+        "_abstract_id": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph2_ab1"
+      },
+      {
+        "name": "食材准备与调味收汁",
+        "_abstract_id": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph2_ab2"
+      }
+    ]
+  },
+  "steps": {
+    "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "鸡腿肉洗净切成块状，土豆和胡萝卜去皮切成块状。",
+        "actions": [
+          "去皮",
+          "切"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "胡萝卜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "胡萝卜块",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph1_ab0"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅中加油预热至160°C，放入鸡肉翻炒至表面变色。",
+        "actions": [
+          "预热",
+          "翻炒"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "鸡腿肉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "变色鸡肉",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph2_ab0"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph2_ab1": [
+      {
+        "step_id": "s0",
+        "name": "加入土豆、胡萝卜、生抽和适量清水，烧开后转小火在100°C下炖煮至食材熟透。",
+        "actions": [
+          "加入",
+          "烧开",
+          "转小火",
+          "炖煮"
+        ],
+        "times": [],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "变色鸡肉",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "土豆胡萝卜炖鸡腿肉",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph2_ab1"
+        },
+        "_llm_depends_on_hint": "必须在变色鸡肉等前置步骤完成后执行（依赖组内前序步骤）"
+      }
+    ],
+    "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph2_ab2": [
+      {
+        "step_id": "s0",
+        "name": "鸡腿肉300g洗净切块，土豆200g和胡萝卜100g去皮切块。锅中加食用油10ml预热，放入鸡肉翻炒至表面变色。加入土豆、胡萝卜、生抽10ml和适量清水，烧开后转小火炖煮至食材熟透。加盐3g调味并收汁，确认鸡肉完全熟透后出锅。",
+        "actions": [
+          "切",
+          "去皮",
+          "翻炒",
+          "炖煮",
+          "调味",
+          "收汁"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "鸡腿肉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "土豆胡萝卜炖鸡腿肉",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡_ph2_ab2"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ]
+  },
+  "_structure_issues": []
+}

@@ -1,0 +1,29 @@
+{
+  "integrity": "ok",
+  "conflict_status": "legacy",
+  "conflict_query_url": "/api/assets/recipe/recipe:legacy:c070d0f70cc04853f27439db8b47a0cace22d2649cc7f3f43e441845d56c81db?revision=1",
+  "primary_raw_unchanged": true,
+  "recipe_count": 265,
+  "active_primary_recipes": 47,
+  "legacy_hit_exclusion_checked": 1476,
+  "missing_generation_mappings": 254,
+  "duplicate_gen_key_groups": [
+    {
+      "gen_key": "legacy-file:2c796b092772c535bb8edf7bd18c749224522695fd16cc665f549fc63a5924f7",
+      "n": 210
+    },
+    {
+      "gen_key": "legacy-file:7766ae6f089a9dd5559bb27a17cf95baaae58041edcf102a9be70b606326db8b",
+      "n": 30
+    },
+    {
+      "gen_key": "legacy-file:f05c52db9390277c91439f35461a8f514067685bfbe4b37215f7f1b7170928f4",
+      "n": 17
+    }
+  ],
+  "valid_execution_lineage": 47,
+  "isolated_adapter_hit_and_generation": "PASS",
+  "runtime_assets": 1617,
+  "runtime_revisions": 1617,
+  "runtime_edges": 94
+}

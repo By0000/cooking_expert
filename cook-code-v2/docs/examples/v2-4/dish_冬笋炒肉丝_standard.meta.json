@@ -1,0 +1,19 @@
+{
+  "recipe_id": "dish_冬笋炒肉丝",
+  "schema_version": "V1.2",
+  "generated_at": "2026-12-08T12:33:14.824515+00:00",
+  "builder_version": "v2.4.0",
+  "canonical_hash": "sha256:22db562b321cb96e28e2a272c4302778da8359269d4457cb1fb53d5475645d08",
+  "source_hash": "sha256:609083adfb6d77c1f8e733aa2e1457824abb3901ab4123ce934bfe031299cbdc",
+  "source_ref": null,
+  "provenance_stages": [],
+  "node_counts": {
+    "L0": 1,
+    "L2": 3,
+    "L3": 3,
+    "L4": 8
+  },
+  "diagnostics": [],
+  "generation_mode": "deterministic",
+  "llm": null
+}

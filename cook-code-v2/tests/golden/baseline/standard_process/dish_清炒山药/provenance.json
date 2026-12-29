@@ -1,0 +1,36 @@
+{
+  "fixture_id": "gm-02/dish_清炒山药",
+  "source_graph": {
+    "path": "source_graph.json",
+    "sha256": "9790ed1fe24f94466a23c14efa30930bb7fe4859c17f01fabd9fae6d3a6730df",
+    "bytes": 5255
+  },
+  "expected": {
+    "path": "expected_standard_process.json",
+    "sha256": "59b4006690a7b09083db46671a54a47f9d0af4f3ea910e26a2d8def953f0cd8d"
+  },
+  "schema_version": "V1.2",
+  "generator": {
+    "module": "standard_process.builder",
+    "entry": "build_skeleton",
+    "code_commit": "1ab9820f3c4a076138c95c8bfb3c6e621d38ac5b",
+    "code_source": "stash@{0}^3",
+    "generator_file_sha256": "51e8d61cf57780ffc5fd363eac285399622addcfe41df7f4a141721ce49c60e4",
+    "dirty": false
+  },
+  "generation_mode": "no-llm",
+  "llm_enabled": false,
+  "determinism": {
+    "first_sha256": "59b4006690a7b09083db46671a54a47f9d0af4f3ea910e26a2d8def953f0cd8d",
+    "second_sha256": "59b4006690a7b09083db46671a54a47f9d0af4f3ea910e26a2d8def953f0cd8d",
+    "equal": true
+  },
+  "config": {
+    "config_file": "20260707-cooking-v3/Auto_Recipe/config/config.json",
+    "config_file_sha256": "72f1612ec099bbc05f0a9194e79c8b45c8df9ba645f11c7bf6e40c77e69deab1",
+    "pipeline_section_sha256": "b61f54e1c101e51e6552924457d7ace58be064bcf7db282e0fbd72ac1a195273"
+  },
+  "source_graph_ref_literal": "dish_清炒山药_graph.json",
+  "frozen_at": "2026-12-02T21:48:29+08:00",
+  "frozen_by": "codex/v2-0"
+}

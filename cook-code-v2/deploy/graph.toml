@@ -1,0 +1,4 @@
+[graph]
+uri = ""
+username = "neo4j"
+database = "neo4j"

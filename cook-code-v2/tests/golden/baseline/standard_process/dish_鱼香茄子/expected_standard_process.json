@@ -1,0 +1,493 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_鱼香茄子",
+  "recipe_name": "鱼香茄子",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "川菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "鱼香"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "茄子",
+      "amount": 500,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "葱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪肉末",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "郫县豆瓣酱",
+      "amount": 30,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白糖",
+      "amount": 20,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "醋",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "生抽",
+      "amount": 15,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 200,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_鱼香茄子",
+    "name": "鱼香茄子",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_鱼香茄子"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_鱼香茄子_P1",
+        "name": "备菜",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "切配、调汁"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_鱼香茄子_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_鱼香茄子_P1_A0_Ss0",
+                "name": "茄子洗净，切成长条；葱切葱花（部分留作爆香，部分最后撒），姜切末，蒜切末。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_鱼香茄子_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "茄子洗净，切成长条；葱切葱花（部分留作爆香，部分最后撒），姜切末，蒜切末。",
+                  "actions": [
+                    "切条",
+                    "切末"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "茄子",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "茄条",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_鱼香茄子_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_鱼香茄子_P1_A0_Ss1",
+                "name": "调鱼香汁：将生抽、醋、白糖、盐混合均匀。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_鱼香茄子_ph1_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "调鱼香汁：将生抽、醋、白糖、盐混合均匀。",
+                  "actions": [
+                    "混合"
+                  ],
+                  "times": [],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "白糖",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "鱼香汁",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_鱼香茄子_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_鱼香茄子_P2",
+        "name": "烹调",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "炸制、炒制、收汁"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_鱼香茄子_P2_A0",
+            "name": "炒制与调味",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_鱼香茄子_P2_A0_Ss0",
+                "name": "锅中倒入200ml食用油，加热至180℃，放入茄条炸至变软约120s，捞出沥油300s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_鱼香茄子_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "锅中倒入200ml食用油，加热至180℃，放入茄条炸至变软约120s，捞出沥油300s。",
+                  "actions": [
+                    "加热",
+                    "炸"
+                  ],
+                  "times": [
+                    "120s",
+                    "300s",
+                    "至180℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "茄条",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炸软的茄条",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_鱼香茄子_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_鱼香茄子_P2_A0_Ss1",
+                "name": "倒出大部分油，留15ml底油，加热至150℃，加入葱末、姜末、蒜末和郫县豆瓣酱，炒30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_鱼香茄子_ph2_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "倒出大部分油，留15ml底油，加热至150℃，加入葱末、姜末、蒜末和郫县豆瓣酱，炒30s。",
+                  "actions": [
+                    "加热",
+                    "炒"
+                  ],
+                  "times": [
+                    "30s",
+                    "至150℃"
+                  ],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "郫县豆瓣酱",
+                  "category": "seasoning",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炒香的豆瓣酱",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_鱼香茄子_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_鱼香茄子_P2_A0_Ss2",
+                "name": "加入沥干的茄条和猪肉末，大火翻炒至200℃，约120s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_鱼香茄子_ph2_ab0/s2"
+                },
+                "params": {
+                  "step_id": "s2",
+                  "name": "加入沥干的茄条和猪肉末，大火翻炒至200℃，约120s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "120s",
+                    "至200℃"
+                  ],
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "inputs": {
+                  "name": "猪肉末",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炒制的鱼香茄子",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_鱼香茄子_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s1"
+                  ]
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_鱼香茄子_P2_A0_Ss3",
+                "name": "倒入鱼香汁，撒上剩余葱花，快速翻炒30s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_鱼香茄子_ph2_ab0/s3"
+                },
+                "params": {
+                  "step_id": "s3",
+                  "name": "倒入鱼香汁，撒上剩余葱花，快速翻炒30s。",
+                  "actions": [
+                    "翻炒"
+                  ],
+                  "times": [
+                    "30s"
+                  ],
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "inputs": {
+                  "name": "鱼香汁",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "鱼香茄子",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_鱼香茄子_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s2"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_鱼香茄子_P3",
+        "name": "美化",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_鱼香茄子_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_鱼香茄子_P3_A0_Ss0",
+                "name": "装盘。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_鱼香茄子_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "装盘。",
+                  "actions": [
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "鱼香茄子",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "鱼香茄子成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_鱼香茄子_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

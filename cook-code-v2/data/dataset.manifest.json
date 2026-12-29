@@ -1,0 +1,14 @@
+{
+  "name": "cooking-v2-external-dataset",
+  "version": "0",
+  "description": "Index only; source data remains outside this repository.",
+  "file_count": 0,
+  "total_bytes": 0,
+  "checksum": null,
+  "external_path_key": "CULINARY_DATASET_ROOT",
+  "provenance": {
+    "source": "not yet configured",
+    "collected_at": null,
+    "authorization": "not applicable"
+  }
+}

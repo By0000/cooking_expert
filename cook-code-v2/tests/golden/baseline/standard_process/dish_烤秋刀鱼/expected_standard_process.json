@@ -1,0 +1,369 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_烤秋刀鱼",
+  "recipe_name": "烤秋刀鱼",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "智能餐厅"
+    },
+    {
+      "dimension": "技法",
+      "value": "烤"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸香"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "秋刀鱼",
+      "amount": 180,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "柠檬",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "油",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "料酒",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "孜然粉",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "黑胡椒碎",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白砂糖",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "海盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "烧烤汁",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_烤秋刀鱼",
+    "name": "烤秋刀鱼",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_烤秋刀鱼"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_烤秋刀鱼_P1",
+        "name": "备料",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "腌鱼、调汁"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_烤秋刀鱼_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_烤秋刀鱼_P1_A0_Ss0",
+                "name": "秋刀鱼洗净去内脏沥干，盐涂满鱼身内外，半个柠檬挤汁腌15分钟；烧烤汁、白砂糖、料酒、黑胡椒碎调成酱汁。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_烤秋刀鱼_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "秋刀鱼洗净去内脏沥干，盐涂满鱼身内外，半个柠檬挤汁腌15分钟；烧烤汁、白砂糖、料酒、黑胡椒碎调成酱汁。",
+                  "actions": [
+                    "腌制"
+                  ],
+                  "times": [
+                    "15分钟"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "秋刀鱼",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "腌好的秋刀鱼",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_烤秋刀鱼_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_烤秋刀鱼_P2",
+        "name": "烹饪",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "预热与烘烤"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_烤秋刀鱼_P2_A0",
+            "name": "预热",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_烤秋刀鱼_P2_A0_Ss0",
+                "name": "蒸烤箱启动【烤秋刀鱼】菜单，210℃开始预热。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_烤秋刀鱼_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "蒸烤箱启动【烤秋刀鱼】菜单，210℃开始预热。",
+                  "actions": [
+                    "预热"
+                  ],
+                  "times": [
+                    "至210℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "设备",
+                  "category": "device",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "预热完成",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_烤秋刀鱼_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "function_id": "F_dish_烤秋刀鱼_P2_A1",
+            "name": "主烹饪",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/1"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_烤秋刀鱼_P2_A1_Ss0",
+                "name": "秋刀鱼放垫油纸烤盘，刷酱汁撒孜然粉、柠檬皮屑；预热结束后放入腔体中层，关炉门，烘烤模式210℃烤14分钟至鱼皮上色金黄。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_烤秋刀鱼_ph2_ab1/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "秋刀鱼放垫油纸烤盘，刷酱汁撒孜然粉、柠檬皮屑；预热结束后放入腔体中层，关炉门，烘烤模式210℃烤14分钟至鱼皮上色金黄。",
+                  "actions": [
+                    "烤",
+                    "烹饪"
+                  ],
+                  "times": [
+                    "14分钟"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "腌好的秋刀鱼",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "烤好的秋刀鱼",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_烤秋刀鱼_ph2_ab1"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_烤秋刀鱼_P3",
+        "name": "出品",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_烤秋刀鱼_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_烤秋刀鱼_P3_A0_Ss0",
+                "name": "烤好后取出装盘食用。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_烤秋刀鱼_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "烤好后取出装盘食用。",
+                  "actions": [
+                    "取出",
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "烤好的秋刀鱼",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "烤秋刀鱼成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_烤秋刀鱼_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

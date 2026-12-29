@@ -1,0 +1,338 @@
+{
+  "dish": {
+    "dish_id": "dish_番茄炒鸡蛋",
+    "name": "番茄炒鸡蛋"
+  },
+  "ingredients": [
+    {
+      "name": "番茄",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 20,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白砂糖",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "葱花",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "口味",
+      "value": "酸甜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "原料清洗、切配、预处理"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "加热烹制、翻炒煎炸、调味入味的过程"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘、点缀、摆盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      },
+      {
+        "name": "锅具预热"
+      }
+    ],
+    "2": [
+      {
+        "name": "鸡蛋预处理"
+      },
+      {
+        "name": "热油准备"
+      },
+      {
+        "name": "番茄炒制"
+      },
+      {
+        "name": "调味"
+      },
+      {
+        "name": "混合翻炒"
+      }
+    ],
+    "3": [
+      {
+        "name": "出锅装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_番茄炒鸡蛋_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "番茄洗净切块，鸡蛋打入碗中搅散，加入1g盐拌匀。",
+        "actions": [
+          "搅散",
+          "拌匀"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "鸡蛋",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "鸡蛋",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": "dish_番茄炒鸡蛋_ph1_ab0"
+        }
+      }
+    ],
+    "dish_番茄炒鸡蛋_ph1_ab1": [
+      {
+        "step_id": "s0",
+        "name": "炒锅加热，加入10ml食用油，加热至160℃。",
+        "actions": [
+          "加热",
+          "加入"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "食用油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "食用油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": "dish_番茄炒鸡蛋_ph1_ab1"
+        }
+      }
+    ],
+    "dish_番茄炒鸡蛋_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "倒入鸡蛋液，在160℃下翻炒45s至凝固，盛出备用。",
+        "actions": [
+          "翻炒",
+          "盛出"
+        ],
+        "times": [
+          "45s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "鸡蛋",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒好的鸡蛋",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_番茄炒鸡蛋_ph2_ab0"
+        }
+      }
+    ],
+    "dish_番茄炒鸡蛋_ph2_ab1": [
+      {
+        "step_id": "s0",
+        "name": "锅中加入剩余10ml食用油，加热30s至160℃。",
+        "actions": [
+          "加热"
+        ],
+        "times": [
+          "30s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "食用油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "食用油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": "dish_番茄炒鸡蛋_ph2_ab1"
+        }
+      }
+    ],
+    "dish_番茄炒鸡蛋_ph2_ab2": [
+      {
+        "step_id": "s0",
+        "name": "锅中加入剩余10ml食用油，加热30s至160°C，放入番茄块，翻炒60s至出汁。",
+        "actions": [
+          "加热",
+          "放入",
+          "翻炒"
+        ],
+        "times": [
+          "30s",
+          "60s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "番茄",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "番茄块出汁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_番茄炒鸡蛋_ph2_ab2"
+        }
+      }
+    ],
+    "dish_番茄炒鸡蛋_ph2_ab3": [
+      {
+        "step_id": "s0",
+        "name": "加入剩余2g盐和白砂糖2g，翻炒30s使调味均匀。",
+        "actions": [
+          "加入",
+          "翻炒"
+        ],
+        "times": [
+          "30s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "番茄块出汁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "番茄块出汁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_番茄炒鸡蛋_ph2_ab3"
+        }
+      }
+    ],
+    "dish_番茄炒鸡蛋_ph2_ab4": [
+      {
+        "step_id": "s0",
+        "name": "倒入炒好的鸡蛋，翻炒45s使鸡蛋裹上番茄汁。",
+        "actions": [
+          "倒入",
+          "翻炒"
+        ],
+        "times": [
+          "45s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "炒好的鸡蛋",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒好的鸡蛋",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_番茄炒鸡蛋_ph2_ab4"
+        }
+      }
+    ],
+    "dish_番茄炒鸡蛋_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "撒入葱花，关火，翻拌15s后装盘。",
+        "actions": [
+          "撒入",
+          "关火",
+          "翻拌",
+          "装盘"
+        ],
+        "times": [
+          "15s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "番茄块出汁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "葱花",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": "dish_番茄炒鸡蛋_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

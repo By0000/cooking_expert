@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "device_type": "midea",
+    "source_standard_process": "dish_青椒肉丝_standard.json",
+    "dish_count": 1
+  },
+  "dishes": [
+    {
+      "recipe_name": "青椒炒肉丝",
+      "device_type": "midea",
+      "cooking_workflow": [
+        {
+          "step_id": "S1",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "生姜切丝，蒜切片。 切",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": null,
+            "note": "来自备菜/辅料切配"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            1
+          ],
+          "source_function_id": "F_dish_青椒炒肉丝_P1_A0_Ss0"
+        },
+        {
+          "step_id": "S2",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "青椒切丝，红椒切丝。 切",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": null,
+            "note": "来自备菜/辅料切配"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            2
+          ],
+          "source_function_id": "F_dish_青椒炒肉丝_P1_A0_Ss1"
+        },
+        {
+          "step_id": "S3",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "猪肉切丝，加入盐、淀粉、料酒，拌匀。 切 腌制",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": null,
+            "note": "来自备菜/猪肉腌制"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            3
+          ],
+          "source_function_id": "F_dish_青椒炒肉丝_P1_A1_Ss0"
+        },
+        {
+          "step_id": "S4",
+          "action": "PREHEAT",
+          "executor": "DEVICE",
+          "instruction": "加热至160℃，倒入10ml食用油，放入姜蒜爆香。 加热 倒入 放入 爆香",
+          "parameters": {
+            "mode": null,
+            "temperature_c": 160,
+            "duration_seconds": null,
+            "note": "来自烹调/爆香底料"
+          },
+          "requires_confirmation": false,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            4
+          ],
+          "source_function_id": "F_dish_青椒炒肉丝_P2_A0_Ss0"
+        },
+        {
+          "step_id": "S5",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "倒入肉丝，加入酱油，翻炒60s。 倒入 加入 翻炒",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": 60,
+            "note": "来自烹调/肉丝翻炒入味"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            5
+          ],
+          "source_function_id": "F_dish_青椒炒肉丝_P2_A1_Ss0"
+        },
+        {
+          "step_id": "S6",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "放入青椒丝、红椒丝，翻炒30s，出锅。 翻炒 出锅",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": 30,
+            "note": "来自烹调/青红椒合炒出锅"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            6
+          ],
+          "source_function_id": "F_dish_青椒炒肉丝_P2_A2_Ss0"
+        },
+        {
+          "step_id": "S7",
+          "action": "OPERATOR_CONFIRM",
+          "executor": "HUMAN",
+          "instruction": "出锅装盘。 装盘",
+          "parameters": {
+            "mode": null,
+            "temperature_c": null,
+            "duration_seconds": null,
+            "note": "来自美化/出锅装盘"
+          },
+          "requires_confirmation": true,
+          "preconditions": [],
+          "completion_condition": "",
+          "source_step_numbers": [
+            7
+          ],
+          "source_function_id": "F_dish_青椒炒肉丝_P3_A0_Ss0"
+        }
+      ],
+      "warnings": []
+    }
+  ]
+}

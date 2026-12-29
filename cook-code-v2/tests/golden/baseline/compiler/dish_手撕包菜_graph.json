@@ -1,0 +1,268 @@
+{
+  "dish": {
+    "dish_id": "dish_手撕包菜",
+    "name": "手撕包菜"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "包菜",
+      "amount": 500,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "陈醋",
+      "amount": 20,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "白糖",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "生抽",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "油",
+      "amount": 10,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜蓉",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "水淀粉",
+      "amount": 20,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "干辣椒",
+      "amount": 10,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "酸辣"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "撕片、调酱汁"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "爆炒、淋汁"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "出锅装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_手撕包菜_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "将包菜手撕成小片，洗净，沥干。",
+        "actions": [
+          "手撕",
+          "洗净"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "包菜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "包菜片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_手撕包菜_ph1_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "将干辣椒切段，与陈醋、白糖、盐、生抽、水淀粉、蒜蓉混合成酱汁。",
+        "actions": [
+          "切段",
+          "混合"
+        ],
+        "times": [],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "干辣椒",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "酱汁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_手撕包菜_ph1_ab0"
+        }
+      }
+    ],
+    "dish_手撕包菜_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅加热至240℃，倒入10ml油。",
+        "actions": [
+          "加热"
+        ],
+        "times": [
+          "至240℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "热油",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_手撕包菜_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "放入包菜，大火翻炒90s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "90s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "包菜片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的包菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_手撕包菜_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "倒入酱汁，继续翻炒60s，出锅。",
+        "actions": [
+          "翻炒",
+          "出锅"
+        ],
+        "times": [
+          "60s"
+        ],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "酱汁",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "手撕包菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_手撕包菜_ph2_ab0"
+        }
+      }
+    ],
+    "dish_手撕包菜_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "手撕包菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "手撕包菜成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_手撕包菜_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

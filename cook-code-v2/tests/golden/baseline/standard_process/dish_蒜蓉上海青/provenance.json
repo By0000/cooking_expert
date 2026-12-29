@@ -1,0 +1,36 @@
+{
+  "fixture_id": "gm-02/dish_蒜蓉上海青",
+  "source_graph": {
+    "path": "source_graph.json",
+    "sha256": "f9a13265e94e8b91f08a0ff020c3ee4016d15816c960c4057698d06b4f8fd938",
+    "bytes": 4517
+  },
+  "expected": {
+    "path": "expected_standard_process.json",
+    "sha256": "e5e6546eb6bd6aea2beba226e92b4ded39ae8063dd7906b0fa909187066e9fe3"
+  },
+  "schema_version": "V1.2",
+  "generator": {
+    "module": "standard_process.builder",
+    "entry": "build_skeleton",
+    "code_commit": "1ab9820f3c4a076138c95c8bfb3c6e621d38ac5b",
+    "code_source": "stash@{0}^3",
+    "generator_file_sha256": "51e8d61cf57780ffc5fd363eac285399622addcfe41df7f4a141721ce49c60e4",
+    "dirty": false
+  },
+  "generation_mode": "no-llm",
+  "llm_enabled": false,
+  "determinism": {
+    "first_sha256": "e5e6546eb6bd6aea2beba226e92b4ded39ae8063dd7906b0fa909187066e9fe3",
+    "second_sha256": "e5e6546eb6bd6aea2beba226e92b4ded39ae8063dd7906b0fa909187066e9fe3",
+    "equal": true
+  },
+  "config": {
+    "config_file": "20260707-cooking-v3/Auto_Recipe/config/config.json",
+    "config_file_sha256": "72f1612ec099bbc05f0a9194e79c8b45c8df9ba645f11c7bf6e40c77e69deab1",
+    "pipeline_section_sha256": "b61f54e1c101e51e6552924457d7ace58be064bcf7db282e0fbd72ac1a195273"
+  },
+  "source_graph_ref_literal": "dish_蒜蓉上海青_graph.json",
+  "frozen_at": "2026-12-02T21:48:29+08:00",
+  "frozen_by": "codex/v2-0"
+}

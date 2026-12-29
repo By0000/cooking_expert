@@ -1,0 +1,204 @@
+{
+  "dish": {
+    "dish_id": "dish_和风柚子酱烧鲷鱼",
+    "name": "和风柚子酱烧鲷鱼"
+  },
+  "device_type": "steam_roast",
+  "ingredients": [
+    {
+      "name": "鲷鱼片",
+      "amount": 800,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "味啉",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "清酒",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "麻油",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "日式酱油",
+      "amount": 22,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "柚子胡椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "智能餐厅"
+    },
+    {
+      "dimension": "技法",
+      "value": "烤"
+    },
+    {
+      "dimension": "口味",
+      "value": "日式"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备料",
+      "ord": 1,
+      "description": "调酱、腌鱼"
+    },
+    {
+      "name": "烹饪",
+      "ord": 2,
+      "description": "预热与烘烤"
+    },
+    {
+      "name": "出品",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "预热"
+      },
+      {
+        "name": "主烹饪"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_和风柚子酱烧鲷鱼_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "鲷鱼片边边红色肌红组织切掉，把所有辅料放入碗里拌匀成和风酱汁。",
+        "actions": [
+          "拌匀"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "鲷鱼片",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "腌好的鲷鱼",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_和风柚子酱烧鲷鱼_ph1_ab0"
+        }
+      }
+    ],
+    "dish_和风柚子酱烧鲷鱼_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "蒸烤箱启动【和风柚子酱烧鲷鱼】菜单，230℃开始预热。",
+        "actions": [
+          "预热"
+        ],
+        "times": [
+          "至230℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "设备",
+          "category": "device",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "预热完成",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_和风柚子酱烧鲷鱼_ph2_ab0"
+        }
+      }
+    ],
+    "dish_和风柚子酱烧鲷鱼_ph2_ab1": [
+      {
+        "step_id": "s0",
+        "name": "鲷鱼放垫烘焙纸烤盘，淋和风酱汁，预热结束后放入腔体中层，关炉门，烘烤模式230℃烹饪14分钟至鱼肉变白。",
+        "actions": [
+          "烤",
+          "烹饪"
+        ],
+        "times": [
+          "14分钟"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "腌好的鲷鱼",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "烤好的鲷鱼",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_和风柚子酱烧鲷鱼_ph2_ab1"
+        }
+      }
+    ],
+    "dish_和风柚子酱烧鲷鱼_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "烹饪完成后取出装盘即可享用。",
+        "actions": [
+          "取出",
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "烤好的鲷鱼",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "和风柚子酱烧鲷鱼成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_和风柚子酱烧鲷鱼_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

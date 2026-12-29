@@ -1,0 +1,225 @@
+{
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炖"
+    },
+    {
+      "dimension": "场景",
+      "value": "晚餐"
+    },
+    {
+      "dimension": "难度",
+      "value": "初级"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "原料清洗、切配、预处理"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "加热烹制、翻炒煎炸、调味入味的过程"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘、点缀、摆盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理",
+        "_abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph1_ab0"
+      }
+    ],
+    "2": [
+      {
+        "name": "鸡肉翻炒",
+        "_abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab0"
+      },
+      {
+        "name": "蔬菜炖煮",
+        "_abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab1"
+      },
+      {
+        "name": "调味收汁盛盘",
+        "_abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab2"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘点缀",
+        "_abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph3_ab0"
+      }
+    ]
+  },
+  "steps": {
+    "dish_联调验证鸡肉土豆炖菜20261028B_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "鸡腿肉洗净切成块状，土豆和胡萝卜去皮切成块状，小葱切成葱花。",
+        "actions": [
+          "洗净",
+          "切块",
+          "去皮",
+          "切葱花"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "鸡腿肉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "鸡腿肉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": "dish_联调验证鸡肉土豆炖菜20261028B_ph1_ab0"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅中加入食用油，加热至180°C，放入鸡腿肉翻炒至表面变色。",
+        "actions": [
+          "加热食用油",
+          "翻炒"
+        ],
+        "times": [],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "鸡腿肉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "翻炒变色的鸡腿肉",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab0"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab1": [
+      {
+        "step_id": "s0",
+        "name": "加入土豆、胡萝卜和生抽翻炒，加入适量清水烧开后转小火在100°C下炖煮至食材熟透。",
+        "actions": [
+          "翻炒",
+          "加入清水",
+          "烧开",
+          "转小火",
+          "炖煮"
+        ],
+        "times": [],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "翻炒变色的鸡腿肉",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炖煮至食材熟透的鸡腿肉土豆胡萝卜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab1"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab2": [
+      {
+        "step_id": "s0",
+        "name": "鸡腿肉洗净切块，土豆和胡萝卜去皮切块，小葱切葱花。锅中加入10ml食用油预热，放入鸡腿肉翻炒至表面变色。加入土豆、胡萝卜和10ml生抽翻炒，加入适量清水烧开后转小火炖煮约20分钟至食材熟透。加入3g盐调味并收汁，确认鸡肉完全熟透。将炖好的鸡肉和蔬菜盛入盘中，撒上5g葱花点缀后上桌。",
+        "actions": [
+          "洗净",
+          "切块",
+          "去皮",
+          "切葱花",
+          "预热",
+          "翻炒",
+          "加入",
+          "烧开",
+          "炖煮",
+          "调味",
+          "收汁",
+          "盛盘",
+          "撒葱花"
+        ],
+        "times": [
+          "约20分钟"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "鸡腿肉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炖煮至食材熟透的鸡腿肉土豆胡萝卜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab2"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_联调验证鸡肉土豆炖菜20261028B_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "将炖好的鸡肉和蔬菜盛入盘中，撒上葱花点缀后上桌。",
+        "actions": [
+          "盛入",
+          "撒",
+          "点缀",
+          "上桌"
+        ],
+        "times": [],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "炖煮至食材熟透的鸡腿肉土豆胡萝卜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炖煮至食材熟透的鸡腿肉土豆胡萝卜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_联调验证鸡肉土豆炖菜20261028B_ph3_ab0"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ]
+  },
+  "_structure_issues": []
+}

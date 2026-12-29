@@ -1,0 +1,88 @@
+{
+  "dish_id": "dish_端到端联调测试菜20261028土豆胡萝卜炖鸡",
+  "name": "端到端联调测试菜20261028土豆胡萝卜炖鸡",
+  "ingredients": [
+    {
+      "name": "鸡腿肉",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "土豆",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "生抽",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    }
+  ],
+  "steps": [
+    "鸡腿肉洗净切成块状，土豆和胡萝卜去皮切成块状。",
+    "锅中加油预热至160°C，放入鸡肉翻炒至表面变色。",
+    "加入土豆、胡萝卜、生抽和适量清水，烧开后转小火在100°C下炖煮至食材熟透。",
+    "鸡腿肉300g洗净切块，土豆200g和胡萝卜100g去皮切块。锅中加食用油10ml预热，放入鸡肉翻炒至表面变色。加入土豆、胡萝卜、生抽10ml和适量清水，烧开后转小火炖煮至食材熟透。加盐3g调味并收汁，确认鸡肉完全熟透后出锅。"
+  ],
+  "_refine_report": [
+    {
+      "index": 0,
+      "original": "鸡腿肉洗净切块，土豆和胡萝卜去皮切块。",
+      "refined": "鸡腿肉洗净切成块状，土豆和胡萝卜去皮切成块状。",
+      "task_category": [
+        "shape"
+      ],
+      "applied_task": "shape"
+    },
+    {
+      "index": 1,
+      "original": "锅中加油预热，放入鸡肉翻炒至表面变色。",
+      "refined": "锅中加油预热至160°C，放入鸡肉翻炒至表面变色。",
+      "task_category": [
+        "temperature"
+      ],
+      "applied_task": "temperature"
+    },
+    {
+      "index": 2,
+      "original": "加入土豆、胡萝卜、生抽和适量清水，烧开后转小火炖煮至食材熟透。",
+      "refined": "加入土豆、胡萝卜、生抽和适量清水，烧开后转小火在100°C下炖煮至食材熟透。",
+      "task_category": [
+        "temperature",
+        "time",
+        "ingredient_amount"
+      ],
+      "applied_task": "temperature"
+    },
+    {
+      "index": 3,
+      "original": "加盐调味并收汁，确认鸡肉完全熟透后出锅。",
+      "refined": "鸡腿肉300g洗净切块，土豆200g和胡萝卜100g去皮切块。锅中加食用油10ml预热，放入鸡肉翻炒至表面变色。加入土豆、胡萝卜、生抽10ml和适量清水，烧开后转小火炖煮至食材熟透。加盐3g调味并收汁，确认鸡肉完全熟透后出锅。",
+      "task_category": [
+        "ingredient_amount"
+      ],
+      "applied_task": "ingredient_amount"
+    }
+  ]
+}

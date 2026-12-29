@@ -1,0 +1,530 @@
+{
+  "queryable_recipe_ids": 265,
+  "recipe_statuses": {
+    "legacy": 218,
+    "HIT": 47
+  },
+  "asset_status_counts": [
+    {
+      "asset_kind": "artifact",
+      "status": "legacy",
+      "count": 1257
+    },
+    {
+      "asset_kind": "artifact",
+      "status": "valid",
+      "count": 47
+    },
+    {
+      "asset_kind": "process",
+      "status": "valid",
+      "count": 47
+    },
+    {
+      "asset_kind": "recipe",
+      "status": "legacy",
+      "count": 218
+    },
+    {
+      "asset_kind": "recipe",
+      "status": "valid",
+      "count": 48
+    }
+  ],
+  "counts": {
+    "assets": 1617,
+    "revisions": 1617,
+    "graph_projections": 48,
+    "edges": 140,
+    "generations": 1363,
+    "generation_attempts": 1
+  },
+  "revisions_per_asset": [
+    {
+      "revision": 1,
+      "count": 1617
+    }
+  ],
+  "conflict_recipes": [
+    {
+      "asset_id": "recipe:legacy:c070d0f70cc04853f27439db8b47a0cace22d2649cc7f3f43e441845d56c81db",
+      "natural_keys": "{\"recipe_id\": \"dish_冬笋炒肉丝\", \"source_variant\": \"c63b5e8d84b701f840112b3ad75c1b3cb81ecd4c54f4a63d13cbc5b6da94adb1\"}"
+    }
+  ],
+  "pytest_available": false,
+  "layer_counts": {
+    "raw": 264,
+    "refined": 9,
+    "canonical": 53,
+    "process": 47
+  },
+  "raw_id_groups": {
+    "other_id": 1,
+    "dish_id": 53,
+    "numeric_id": 210
+  },
+  "missing_raw_recipe_ids": [
+    "dish_冬笋炒肉丝"
+  ],
+  "projections": [
+    {
+      "anchor": "process:dish_冬笋炒肉丝",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_冬笋炒肉丝",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_冬笋炒肉丝",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_冬笋炒肉丝",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_南瓜粉蒸排骨",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_南瓜粉蒸排骨",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_发酵酸奶",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_发酵酸奶",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_吉祥如意八宝饭",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_吉祥如意八宝饭",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_和风柚子酱烧鲷鱼",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_和风柚子酱烧鲷鱼",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_地三鲜",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_地三鲜",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_川味烤鱼",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_川味烤鱼",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_干煸豆角",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_干煸豆角",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_干豆角炒腊肉",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_干豆角炒腊肉",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_意大利水果派",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_意大利水果派",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_手撕包菜",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_手撕包菜",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_枸杞百合蒸鸡",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_枸杞百合蒸鸡",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_桃胶雪燕糖水",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_桃胶雪燕糖水",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_泡椒猪皮",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_泡椒猪皮",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_洋葱炒肉片",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_洋葱炒肉片",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_清炒小菜",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_清炒小菜",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_清炒山药",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_清炒山药",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_清炒时蔬",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_清炒时蔬",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_清炒油麦菜",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_清炒油麦菜",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_清炒西兰花",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_清炒西兰花",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_港式菠萝包",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_港式菠萝包",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_烤秋刀鱼",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_烤秋刀鱼",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_焗口蘑配鱼子酱",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_焗口蘑配鱼子酱",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_白灼生菜",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_白灼生菜",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_笋尖炒肉",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_笋尖炒肉",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_糟卤鸭",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_糟卤鸭",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_脆皮乳鸽",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_脆皮乳鸽",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_芝士虾仁披萨",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_芝士虾仁披萨",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_花旗参炖鸡汤",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_花旗参炖鸡汤",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_芹菜炒肉丝",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_芹菜炒肉丝",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_苹果烤猪排",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_苹果烤猪排",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_茭白丝炒肉丝",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_茭白丝炒肉丝",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_荷兰豆炒腊肉",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_荷兰豆炒腊肉",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_蒜苗炒腊肉",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_蒜苗炒腊肉",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_蒜蓉上海青",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_蒜蓉上海青",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_蒜蓉空心菜",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_蒜蓉空心菜",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_蒜蓉西兰花",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_蒜蓉西兰花",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_蚝油包生菜",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_蚝油包生菜",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_西红柿炒土豆片",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_西红柿炒土豆片",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_酱爆茄子",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_酱爆茄子",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_酸辣土豆肉丝",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_酸辣土豆肉丝",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_醋溜图土豆丝",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_醋溜图土豆丝",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_青椒炒土豆片",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_青椒炒土豆片",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_韭菜花炒肉",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_韭菜花炒肉",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_鱼香茄子",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_鱼香茄子",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_鸡头米浓汤烩羊肚菌",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_鸡头米浓汤烩羊肚菌",
+      "sync_status": "pending"
+    },
+    {
+      "anchor": "process:dish_黑木耳炒山药",
+      "revision": 1,
+      "operation": "upsert",
+      "recipe_id": "dish_黑木耳炒山药",
+      "sync_status": "pending"
+    }
+  ],
+  "valid_execution_counts": {
+    "btbu_robot": 29,
+    "midea_steam_roast": 18
+  },
+  "raw_archive_sources": {
+    "20260707-cooking-v3\\Auto_Recipe\\data\\graph_data\\examples": 1,
+    "20260707-cooking-v3\\cooking\\workspace\\recipes": 12,
+    "cooking-process\\data\\cooking_data": 210,
+    "cooking-process\\data\\raw": 210,
+    "data\\cooking_data": 210,
+    "data\\output\\宫保鸡丁": 1
+  },
+  "read_only_no_revision_change": true,
+  "api_checks": [
+    {
+      "name": "recipe_list",
+      "method": "GET",
+      "path": "/api/recipes",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "active_layers",
+      "method": "GET",
+      "path": "/api/recipes/dish_地三鲜",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "legacy_raw",
+      "method": "GET",
+      "path": "/api/recipes/0",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "refined_layer",
+      "method": "GET",
+      "path": "/api/recipes/dish_宫保鸡丁",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "process",
+      "method": "GET",
+      "path": "/api/recipes/dish_地三鲜/process",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "historical_versions",
+      "method": "GET",
+      "path": "/api/recipes/dish_冬笋炒肉丝/assets",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "current_graph",
+      "method": "GET",
+      "path": "/api/recipes/dish_地三鲜/graph",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "ingredient_search",
+      "method": "GET",
+      "path": "/api/graph/find?label=Ingredient&name=冬笋",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "legacy_graph_download",
+      "method": "GET",
+      "path": "/api/assets/artifact/artifact:legacy:7d4abf78e1aadee7e3181c8166c3f2172077f9f37882c2c51a97945b9a531b19",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "legacy_execution_download",
+      "method": "GET",
+      "path": "/api/assets/artifact/artifact:legacy:267c748725710ea63fc68deff964e3e16ed2a4a77a338fec009284a3a9bd6628",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "btbu_robot_read",
+      "method": "GET",
+      "path": "/api/assets/artifact/artifact:dish_冬笋炒肉丝:btbu_robot",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "midea_steam_roast_read",
+      "method": "GET",
+      "path": "/api/assets/artifact/artifact:dish_冬笋炒肉丝:midea_steam_roast",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "repeat_read",
+      "method": "GET",
+      "path": "/api/recipes/dish_地三鲜",
+      "status_code": 200,
+      "result": "PASS"
+    },
+    {
+      "name": "repeat_read",
+      "method": "GET",
+      "path": "/api/recipes/dish_地三鲜",
+      "status_code": 200,
+      "result": "PASS"
+    }
+  ],
+  "live_http": [
+    {
+      "url": "http://127.0.0.1:8003/",
+      "error_type": "URLError"
+    },
+    {
+      "url": "http://127.0.0.1:8003/api/recipes",
+      "error_type": "URLError"
+    }
+  ]
+}

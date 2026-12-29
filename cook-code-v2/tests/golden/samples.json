@@ -1,0 +1,105 @@
+{
+  "schema_version": "V2-0",
+  "samples": [
+    {
+      "id": "ordinary-recipe",
+      "category": "普通菜谱",
+      "historical_reference": "20260707-cooking-v3/Auto_Recipe/data/output/dish_青椒炒肉丝_graph.json",
+      "replay_input": null,
+      "recorded_responses": null,
+      "replay_mode": "not_run",
+      "replay_status": "not_recovered",
+      "reason": "结构完整、含三阶段且属于实际设备基线覆盖的常规菜谱。"
+    },
+    {
+      "id": "missing-temperature",
+      "category": "缺温度",
+      "historical_reference": "20260707-cooking-v3/Auto_Recipe/data/output/dish_酸辣土豆丝_graph.json",
+      "replay_input": null,
+      "recorded_responses": null,
+      "replay_mode": "not_run",
+      "replay_status": "not_recovered",
+      "reason": "步骤没有独立 temperature 字段，温度信息仅可能出现在自然语言步骤名中。"
+    },
+    {
+      "id": "missing-time",
+      "category": "缺时间",
+      "historical_reference": "20260707-cooking-v3/Auto_Recipe/data/output/dish_宫保鸡丁_graph.json",
+      "replay_input": null,
+      "recorded_responses": null,
+      "replay_mode": "not_run",
+      "replay_status": "not_recovered",
+      "reason": "至少一个步骤的 times 为空，验证缺失时间时的确定性骨架行为。"
+    },
+    {
+      "id": "missing-quantity",
+      "category": "缺用量",
+      "historical_reference": "20260707-cooking-v3/Auto_Recipe/data/output/dish_青椒炒土豆片_graph.json",
+      "replay_input": null,
+      "recorded_responses": null,
+      "replay_mode": "not_run",
+      "replay_status": "not_recovered",
+      "reason": "步骤输入状态不提供 quantity 字段，验证缺用量输入仍保留可追溯节点。"
+    },
+    {
+      "id": "missing-shape",
+      "category": "缺形状",
+      "historical_reference": "20260707-cooking-v3/Auto_Recipe/data/output/dish_酸辣土豆肉丝_graph.json",
+      "replay_input": null,
+      "recorded_responses": null,
+      "replay_mode": "not_run",
+      "replay_status": "not_recovered",
+      "reason": "步骤输入状态不提供 shape 字段，验证缺形状输入不会改变函数树结构。"
+    },
+    {
+      "id": "multi-step",
+      "category": "多步骤",
+      "historical_reference": "20260707-cooking-v3/Auto_Recipe/data/output/dish_宫保鸡丁_graph.json",
+      "replay_input": null,
+      "recorded_responses": null,
+      "replay_mode": "not_run",
+      "replay_status": "not_recovered",
+      "reason": "该样本包含多个阶段与多个步骤，覆盖节点顺序和 children 递归。"
+    },
+    {
+      "id": "no-refinement-needed",
+      "category": "无需精细化",
+      "historical_reference": "20260707-cooking-v3/Auto_Recipe/data/output/dish_酸辣土豆丝_graph.json",
+      "replay_input": null,
+      "recorded_responses": null,
+      "replay_mode": "not_run",
+      "replay_status": "not_recovered",
+      "reason": "没有额外可填充的精细化字段，验证 no-llm 骨架直接通过路径。"
+    },
+    {
+      "id": "abnormal-input",
+      "category": "异常输入",
+      "historical_reference": "cooking-v2/tests/golden/samples/abnormal-input.json",
+      "replay_input": "golden/samples/abnormal-input.json",
+      "recorded_responses": null,
+      "replay_mode": "not_run",
+      "replay_status": "input_available_no_recorded_expectation",
+      "reason": "phases 使用错误的字符串类型；解析器应稳定拒绝并报告输入错误。"
+    },
+    {
+      "id": "llm-malformed-response",
+      "category": "LLM 返回异常",
+      "historical_reference": "cooking-v2/tests/fixtures/llm/malformed-response.json",
+      "replay_input": null,
+      "recorded_responses": ["fixtures/llm/malformed-response.json"],
+      "replay_mode": "controlled_fixture_unit_test_only",
+      "replay_status": "response_available_input_not_recovered",
+      "reason": "故意截断的 JSON 响应；LLM JSON 解析层应复现可诊断失败。"
+    },
+    {
+      "id": "historical-real-sample",
+      "category": "历史真实样例",
+      "historical_reference": "20260707-cooking-v3/Auto_Recipe/data/output/dish_青椒炒肉丝_graph.json",
+      "replay_input": null,
+      "recorded_responses": null,
+      "replay_mode": "not_run",
+      "replay_status": "not_recovered",
+      "reason": "青椒炒肉丝是用户实际使用过且同时存在历史工艺参考的真实菜谱。"
+    }
+  ]
+}

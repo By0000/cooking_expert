@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cooking-v2.invalid/schemas/diagnostic.schema.json",
+  "title": "Recipe Diagnostic",
+  "type": "object",
+  "properties": {
+    "code": {"type": "string", "minLength": 1},
+    "severity": {"enum": ["error", "warning", "info"]},
+    "message": {"type": "string"},
+    "location": {
+      "type": "object",
+      "properties": {"phase_ord": {"type": "integer", "minimum": 1}, "abstract_id": {"type": "string"}, "step_id": {"type": "string"}},
+      "additionalProperties": false
+    }
+  },
+  "required": ["code", "severity", "message", "location"],
+  "additionalProperties": false
+}

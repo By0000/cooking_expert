@@ -1,0 +1,197 @@
+{
+  "dish": {
+    "dish_id": "dish_糟卤鸭",
+    "name": "糟卤鸭"
+  },
+  "device_type": "steam_roast",
+  "ingredients": [
+    {
+      "name": "鸭腿",
+      "amount": 600,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "糟卤汁",
+      "amount": 500,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "香葱段",
+      "amount": 20,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "姜片",
+      "amount": 20,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡汁",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "热水",
+      "amount": 600,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "八角",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "花椒",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "家庭厨房"
+    },
+    {
+      "dimension": "技法",
+      "value": "蒸"
+    },
+    {
+      "dimension": "口味",
+      "value": "糟香"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备料",
+      "ord": 1,
+      "description": "焯水、装碗"
+    },
+    {
+      "name": "烹饪",
+      "ord": 2,
+      "description": "营养纯蒸"
+    },
+    {
+      "name": "出品",
+      "ord": 3,
+      "description": "冷藏切块"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "主烹饪"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_糟卤鸭_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "鸭子去杂质洗净焯水备用；耐高温汤碗放鸭腿、八角、花椒、姜片、葱段、糟卤汁、盐、鸡汁、热水，封保鲜膜。",
+        "actions": [
+          "焯水"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "鸭腿",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "装碗鸭腿",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_糟卤鸭_ph1_ab0"
+        }
+      }
+    ],
+    "dish_糟卤鸭_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "汤碗放蒸盘，放入腔体下层，关炉门，水盒加满水，蒸烤箱启动【糟卤鸭】菜单，营养纯蒸模式100℃烹饪50分钟。",
+        "actions": [
+          "蒸",
+          "烹饪"
+        ],
+        "times": [
+          "50分钟",
+          "至100℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "装碗鸭腿",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "蒸好的糟卤鸭",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_糟卤鸭_ph2_ab0"
+        }
+      }
+    ],
+    "dish_糟卤鸭_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "鸭腿继续泡汤汁晾凉封膜放冰箱冷藏4小时以上；取出砍块摆盘，淋糟卤汁。",
+        "actions": [
+          "冷藏",
+          "装盘"
+        ],
+        "times": [
+          "4小时"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "蒸好的糟卤鸭",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "糟卤鸭成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_糟卤鸭_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

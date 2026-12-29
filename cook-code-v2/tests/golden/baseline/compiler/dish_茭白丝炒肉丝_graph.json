@@ -1,0 +1,355 @@
+{
+  "dish": {
+    "dish_id": "dish_茭白丝炒肉丝",
+    "name": "茭白丝炒肉丝"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "猪肉",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "茭白",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "生抽",
+      "amount": 5,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "蚝油",
+      "amount": 5,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "糖",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "鸡精",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "葱",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "切配、腌制、焯水"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "炒制调味"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_茭白丝炒肉丝_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "猪肉切丝，加入蚝油、生抽拌匀，腌制300s。",
+        "actions": [
+          "切丝",
+          "腌制"
+        ],
+        "times": [
+          "300s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "猪肉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "腌好的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_茭白丝炒肉丝_ph1_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "茭白去皮切丝，焯水至变色，投入凉水中冷却，沥干水。",
+        "actions": [
+          "切丝",
+          "焯水"
+        ],
+        "times": [],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "茭白",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "茭白丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_茭白丝炒肉丝_ph1_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "胡萝卜切丝，葱切花，蒜切末。",
+        "actions": [
+          "切丝",
+          "切花",
+          "切末"
+        ],
+        "times": [],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "胡萝卜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "胡萝卜丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_茭白丝炒肉丝_ph1_ab0"
+        }
+      }
+    ],
+    "dish_茭白丝炒肉丝_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "热锅，加入10ml食用油，加热至180℃，放入肉丝炒熟，盛出备用。",
+        "actions": [
+          "加热",
+          "炒熟",
+          "盛出"
+        ],
+        "times": [
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "腌好的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒好的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_茭白丝炒肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "锅内加入5ml食用油，加热至160℃，放入葱花、蒜末爆香。",
+        "actions": [
+          "加热",
+          "爆香"
+        ],
+        "times": [
+          "至160℃"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "葱",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "爆香底料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_茭白丝炒肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "放入胡萝卜丝，加入10ml水，炒至软塌。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "胡萝卜丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒软的胡萝卜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_茭白丝炒肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s3",
+        "name": "放入茭白丝，炒匀，加入盐、糖、鸡精、生抽。",
+        "actions": [
+          "翻炒",
+          "调味"
+        ],
+        "times": [],
+        "depends_on": [
+          "s2"
+        ],
+        "input_state": {
+          "name": "茭白丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "调味的茭白",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_茭白丝炒肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s4",
+        "name": "放入肉丝，翻炒均匀，盛出。",
+        "actions": [
+          "翻炒",
+          "盛出"
+        ],
+        "times": [],
+        "depends_on": [
+          "s3"
+        ],
+        "input_state": {
+          "name": "炒好的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "茭白丝炒肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_茭白丝炒肉丝_ph2_ab0"
+        }
+      }
+    ],
+    "dish_茭白丝炒肉丝_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "茭白丝炒肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "茭白丝炒肉丝成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_茭白丝炒肉丝_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

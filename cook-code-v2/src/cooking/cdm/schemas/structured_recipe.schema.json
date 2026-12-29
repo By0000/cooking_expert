@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cooking-v2.invalid/schemas/structured_recipe.schema.json",
+  "title": "Structured Recipe (frozen legacy final_json shape)",
+  "type": "object",
+  "$defs": {
+    "ingredient": {
+      "type": "object",
+      "properties": {
+        "name": {"type": "string"},
+        "amount": {"type": ["number", "null"]},
+        "unit": {"type": "string"},
+        "category": {"enum": ["ingredient", "seasoning"]}
+      },
+      "required": ["name", "amount", "unit", "category"],
+      "additionalProperties": false
+    },
+    "tag": {
+      "type": "object",
+      "properties": {"dimension": {"type": "string"}, "value": {"type": "string"}},
+      "required": ["dimension", "value"],
+      "additionalProperties": false
+    },
+    "phase": {
+      "type": "object",
+      "properties": {"name": {"type": "string"}, "ord": {"type": "integer", "minimum": 1}, "description": {"type": "string"}},
+      "required": ["name", "ord"],
+      "additionalProperties": false
+    },
+    "state": {
+      "type": "object",
+      "properties": {"name": {"type": "string"}, "category": {"type": "string"}, "source": {"type": "string"}, "produced_in": {"type": "string"}},
+      "required": ["name", "category", "source", "produced_in"],
+      "additionalProperties": false
+    },
+    "step": {
+      "type": "object",
+      "properties": {
+        "step_id": {"type": "string", "minLength": 1},
+        "name": {"type": "string", "minLength": 1},
+        "actions": {"type": "array", "items": {"type": "string"}},
+        "times": {"type": "array", "items": {"type": "string"}},
+        "depends_on": {"type": "array", "items": {"type": "string"}},
+        "input_state": {"$ref": "#/$defs/state"},
+        "output_state": {"$ref": "#/$defs/state"}
+      },
+      "required": ["step_id", "name", "actions", "times", "depends_on", "input_state", "output_state"],
+      "additionalProperties": false
+    }
+  },
+  "properties": {
+    "dish": {
+      "type": "object",
+      "properties": {"dish_id": {"type": "string", "pattern": "^dish_.+$"}, "name": {"type": "string", "minLength": 1}},
+      "required": ["dish_id", "name"],
+      "additionalProperties": false
+    },
+    "device_type": {"enum": ["robot", "steam_roast"]},
+    "ingredients": {"type": "array", "items": {"$ref": "#/$defs/ingredient"}},
+    "tags": {"type": "array", "items": {"$ref": "#/$defs/tag"}},
+    "phases": {"type": "array", "items": {"$ref": "#/$defs/phase"}},
+    "abstracts": {
+      "type": "object",
+      "propertyNames": {"pattern": "^[1-9][0-9]*$"},
+      "additionalProperties": {"type": "array", "items": {"type": "object", "properties": {"name": {"type": "string", "minLength": 1}}, "required": ["name"], "additionalProperties": false}}
+    },
+    "steps": {"type": "object", "additionalProperties": {"type": "array", "items": {"$ref": "#/$defs/step"}}}
+  },
+  "required": ["dish", "ingredients", "tags", "phases", "abstracts", "steps"],
+  "additionalProperties": false
+}

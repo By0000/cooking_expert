@@ -1,0 +1,359 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_意大利水果派",
+  "recipe_name": "意大利水果派",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "智能餐厅"
+    },
+    {
+      "dimension": "技法",
+      "value": "烤"
+    },
+    {
+      "dimension": "口味",
+      "value": "甜"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "低筋面粉",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "黄油",
+      "amount": 125,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡蛋",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "草莓酱",
+      "amount": 120,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白砂糖",
+      "amount": 75,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "泡打粉",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "香草精",
+      "amount": 1,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_意大利水果派",
+    "name": "意大利水果派",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_意大利水果派"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_意大利水果派_P1",
+        "name": "备料",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "打发黄油、和面、整形"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_意大利水果派_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_意大利水果派_P1_A0_Ss0",
+                "name": "黄油软化加糖打发，分次加鸡蛋打发；加低筋面粉、泡打粉、香草精拌匀成团，冷藏松弛20分钟；分两份擀开，一份做派底一份切细条编网。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_意大利水果派_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "黄油软化加糖打发，分次加鸡蛋打发；加低筋面粉、泡打粉、香草精拌匀成团，冷藏松弛20分钟；分两份擀开，一份做派底一份切细条编网。",
+                  "actions": [
+                    "打发",
+                    "拌匀",
+                    "松弛"
+                  ],
+                  "times": [
+                    "20分钟"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "低筋面粉",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "派坯",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_意大利水果派_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_意大利水果派_P2",
+        "name": "烹饪",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "预热与烘烤"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_意大利水果派_P2_A0",
+            "name": "预热",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_意大利水果派_P2_A0_Ss0",
+                "name": "蒸烤箱启动【意大利水果派】菜单，190℃开始预热。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_意大利水果派_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "蒸烤箱启动【意大利水果派】菜单，190℃开始预热。",
+                  "actions": [
+                    "预热"
+                  ],
+                  "times": [
+                    "至190℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "设备",
+                  "category": "device",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "预热完成",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_意大利水果派_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          },
+          {
+            "function_id": "F_dish_意大利水果派_P2_A1",
+            "name": "主烹饪",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/1"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_意大利水果派_P2_A1_Ss0",
+                "name": "派模放圆形面皮，倒草莓酱刷匀底，铺细条面片编网，预热结束后模具放烤架置腔体中层，关炉门，烘烤模式190℃烤22分钟至上色金黄。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_意大利水果派_ph2_ab1/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "派模放圆形面皮，倒草莓酱刷匀底，铺细条面片编网，预热结束后模具放烤架置腔体中层，关炉门，烘烤模式190℃烤22分钟至上色金黄。",
+                  "actions": [
+                    "烤",
+                    "烹饪"
+                  ],
+                  "times": [
+                    "22分钟"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "派坯",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "烤好的水果派",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_意大利水果派_ph2_ab1"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_意大利水果派_P3",
+        "name": "出品",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "切块装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_意大利水果派_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_意大利水果派_P3_A0_Ss0",
+                "name": "烤好之后取出切块食用。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_意大利水果派_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "烤好之后取出切块食用。",
+                  "actions": [
+                    "取出",
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "烤好的水果派",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "意大利水果派成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_意大利水果派_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

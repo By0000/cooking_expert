@@ -1,0 +1,261 @@
+{
+  "dish": {
+    "dish_id": "dish_黑木耳炒山药",
+    "name": "黑木耳炒山药"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "山药",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "泡发的木耳",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "青椒",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "蒜",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "清淡"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "切配、浸泡"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "爆香炒制、调味"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_黑木耳炒山药_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "胡萝卜切片，青椒切片；山药去皮切薄片，放入水中浸泡300s。",
+        "actions": [
+          "切片",
+          "浸泡"
+        ],
+        "times": [
+          "300s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "山药",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "山药片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_黑木耳炒山药_ph1_ab0"
+        }
+      }
+    ],
+    "dish_黑木耳炒山药_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "热锅，加入15ml食用油，加热至180℃；放入蒜片爆香30s。",
+        "actions": [
+          "加热",
+          "爆香"
+        ],
+        "times": [
+          "30s",
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "食用油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "爆香底料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_黑木耳炒山药_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "放入胡萝卜，翻炒120s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "120s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "胡萝卜片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的胡萝卜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_黑木耳炒山药_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "放入黑木耳、青椒、山药，翻炒180s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "180s"
+        ],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "山药片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的山药物料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_黑木耳炒山药_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s3",
+        "name": "加入盐，翻炒30s。",
+        "actions": [
+          "调味",
+          "翻炒"
+        ],
+        "times": [
+          "30s"
+        ],
+        "depends_on": [
+          "s2"
+        ],
+        "input_state": {
+          "name": "盐",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "黑木耳炒山药",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_黑木耳炒山药_ph2_ab0"
+        }
+      }
+    ],
+    "dish_黑木耳炒山药_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "黑木耳炒山药",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "黑木耳炒山药成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_黑木耳炒山药_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_桃胶雪燕糖水",
+  "recipe_name": "桃胶雪燕糖水",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "场景",
+      "value": "家庭厨房"
+    },
+    {
+      "dimension": "技法",
+      "value": "蒸"
+    },
+    {
+      "dimension": "口味",
+      "value": "甜"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "设备",
+      "value": "微蒸烤一体机"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "干桃胶",
+      "amount": 8,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干雪燕",
+      "amount": 7,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "冰糖",
+      "amount": 15,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "水",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_桃胶雪燕糖水",
+    "name": "桃胶雪燕糖水",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_桃胶雪燕糖水"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_桃胶雪燕糖水_P1",
+        "name": "备料",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "泡发"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_桃胶雪燕糖水_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_桃胶雪燕糖水_P1_A0_Ss0",
+                "name": "桃胶和雪燕分别碗里加纯净水泡发12小时以上；挑去桃胶黑色杂质，沥去水分。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_桃胶雪燕糖水_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "桃胶和雪燕分别碗里加纯净水泡发12小时以上；挑去桃胶黑色杂质，沥去水分。",
+                  "actions": [
+                    "泡发"
+                  ],
+                  "times": [
+                    "12小时"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "干桃胶",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "泡发的桃胶雪燕",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_桃胶雪燕糖水_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_桃胶雪燕糖水_P2",
+        "name": "烹饪",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "营养纯蒸"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_桃胶雪燕糖水_P2_A0",
+            "name": "主烹饪",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_桃胶雪燕糖水_P2_A0_Ss0",
+                "name": "桃胶、雪燕、冰糖和水放进汤煲或炖盅盖好，放蒸盘置腔体下层，关炉门，水盒加水，蒸烤箱启动【桃胶雪燕糖水】菜单，营养纯蒸模式100℃烹饪1小时。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_桃胶雪燕糖水_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "桃胶、雪燕、冰糖和水放进汤煲或炖盅盖好，放蒸盘置腔体下层，关炉门，水盒加水，蒸烤箱启动【桃胶雪燕糖水】菜单，营养纯蒸模式100℃烹饪1小时。",
+                  "actions": [
+                    "蒸",
+                    "烹饪"
+                  ],
+                  "times": [
+                    "1小时",
+                    "至100℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "泡发的桃胶雪燕",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "炖好的糖水",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_桃胶雪燕糖水_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_桃胶雪燕糖水_P3",
+        "name": "出品",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "加枸杞装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_桃胶雪燕糖水_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_桃胶雪燕糖水_P3_A0_Ss0",
+                "name": "烹饪结束后取出，加少许枸杞配色，稍凉即可食用。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_桃胶雪燕糖水_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "烹饪结束后取出，加少许枸杞配色，稍凉即可食用。",
+                  "actions": [
+                    "取出",
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "炖好的糖水",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "桃胶雪燕糖水成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_桃胶雪燕糖水_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

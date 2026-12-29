@@ -1,0 +1,2055 @@
+{
+  "recipe_id": "dish_冬笋炒肉丝",
+  "schema_version": "1",
+  "source_assets": {
+    "recipe": {
+      "kind": "recipe",
+      "asset_id": "recipe:dish_冬笋炒肉丝",
+      "revision": 1,
+      "content_hash": "sha256:aee046bad80be8179423eda10eb3d23c7339bf37798e6bbab309251c9c02d7c5",
+      "semantic_fingerprint": "sha256:69cdd17f1c63036d00e72556d749c247763c61a510368b41d3e206cd18026bcc"
+    },
+    "process": {
+      "kind": "process",
+      "asset_id": "process:dish_冬笋炒肉丝",
+      "revision": 1,
+      "content_hash": "sha256:8abfe8c6ea83f9677614ce3945dccc561118b0d9be4312969c2fcbe1ca6836c5",
+      "semantic_fingerprint": "sha256:2904db04bede300c25cfdabe9daa0a648274a84c218131cb96ebfe026c2b1ccc"
+    }
+  },
+  "nodes": [
+    {
+      "label": "Action",
+      "key": "sha256:03a392bd1b19ed7f243e8e7203197b5a994e0b712e2801815125f5ef780a3db6",
+      "properties": {
+        "name": "焯水"
+      }
+    },
+    {
+      "label": "Action",
+      "key": "sha256:097f391edad95d64c9644d6c07aea8ec84a2b81e20d4d737ec6abc0021a6b8dc",
+      "properties": {
+        "name": "焖"
+      }
+    },
+    {
+      "label": "Action",
+      "key": "sha256:1415135e163c34301caf1b8d7dcf5a45749edee67b7cff0de28ff3227c42d2a2",
+      "properties": {
+        "name": "盛出"
+      }
+    },
+    {
+      "label": "Action",
+      "key": "sha256:18f9276e38e954cd99900bdc8d11f805622fbfe8d613103750b3259c714d1369",
+      "properties": {
+        "name": "装盘"
+      }
+    },
+    {
+      "label": "Action",
+      "key": "sha256:1aac6f2e137a5837dad688861c3491c1aace5c5e00a56335f19954881f31e947",
+      "properties": {
+        "name": "切丝"
+      }
+    },
+    {
+      "label": "Action",
+      "key": "sha256:70f1d91f4b1bc7faa5a88b1be6a7e2830edae576b9232aae4acd65ca8d104640",
+      "properties": {
+        "name": "加热"
+      }
+    },
+    {
+      "label": "Action",
+      "key": "sha256:77df38e8db0ca0d113f482fbb7fb804b47dfedef022bd069df9110d3b59f2cd9",
+      "properties": {
+        "name": "调味"
+      }
+    },
+    {
+      "label": "Action",
+      "key": "sha256:c32e43758c88d857648b6de8553807d94f3bcb93ba17efc5a5daa0b3271c27d3",
+      "properties": {
+        "name": "腌制"
+      }
+    },
+    {
+      "label": "Action",
+      "key": "sha256:e46220fa686dfc1216785996340850bf03486877125c402002181c7d18ee7156",
+      "properties": {
+        "name": "爆香"
+      }
+    },
+    {
+      "label": "Action",
+      "key": "sha256:eb97e655368fb3218911640671d71035e563f70b7dd8368ec6bbf92944dac00a",
+      "properties": {
+        "name": "翻炒"
+      }
+    },
+    {
+      "label": "Hyperedge",
+      "key": "dish_冬笋炒肉丝_ph1_ab0/s0",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "abstract_id": "dish_冬笋炒肉丝_ph1_ab0",
+        "step_id": "s0",
+        "seq": 0,
+        "phase_ord": 1,
+        "times": [
+          "600s"
+        ]
+      }
+    },
+    {
+      "label": "Hyperedge",
+      "key": "dish_冬笋炒肉丝_ph1_ab0/s1",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "abstract_id": "dish_冬笋炒肉丝_ph1_ab0",
+        "step_id": "s1",
+        "seq": 1,
+        "phase_ord": 1,
+        "times": [
+          "300s"
+        ]
+      }
+    },
+    {
+      "label": "Hyperedge",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s0",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "abstract_id": "dish_冬笋炒肉丝_ph2_ab0",
+        "step_id": "s0",
+        "seq": 2,
+        "phase_ord": 2,
+        "times": [
+          "60s",
+          "至160℃"
+        ]
+      }
+    },
+    {
+      "label": "Hyperedge",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s1",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "abstract_id": "dish_冬笋炒肉丝_ph2_ab0",
+        "step_id": "s1",
+        "seq": 3,
+        "phase_ord": 2,
+        "times": [
+          "60s",
+          "至160℃"
+        ]
+      }
+    },
+    {
+      "label": "Hyperedge",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s2",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "abstract_id": "dish_冬笋炒肉丝_ph2_ab0",
+        "step_id": "s2",
+        "seq": 4,
+        "phase_ord": 2,
+        "times": [
+          "120s"
+        ]
+      }
+    },
+    {
+      "label": "Hyperedge",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s3",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "abstract_id": "dish_冬笋炒肉丝_ph2_ab0",
+        "step_id": "s3",
+        "seq": 5,
+        "phase_ord": 2,
+        "times": []
+      }
+    },
+    {
+      "label": "Hyperedge",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s4",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "abstract_id": "dish_冬笋炒肉丝_ph2_ab0",
+        "step_id": "s4",
+        "seq": 6,
+        "phase_ord": 2,
+        "times": [
+          "30s"
+        ]
+      }
+    },
+    {
+      "label": "Hyperedge",
+      "key": "dish_冬笋炒肉丝_ph3_ab0/s0",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "abstract_id": "dish_冬笋炒肉丝_ph3_ab0",
+        "step_id": "s0",
+        "seq": 7,
+        "phase_ord": 3,
+        "times": []
+      }
+    },
+    {
+      "label": "Ingredient",
+      "key": "sha256:31cdde4243281b13e88245da92a627633be021120bb6e0c7431361198afe9c03",
+      "properties": {
+        "name": "米酒"
+      }
+    },
+    {
+      "label": "Ingredient",
+      "key": "sha256:468e06acf3f8a2f0cfbcd9885916223f02d9a9a8a7bc6bbff28b394b388e5dc4",
+      "properties": {
+        "name": "蒜"
+      }
+    },
+    {
+      "label": "Ingredient",
+      "key": "sha256:5d9980333b6fd99dafcb16975db1fa82b295cc31a83ef4d557f51711b2151622",
+      "properties": {
+        "name": "猪肉"
+      }
+    },
+    {
+      "label": "Ingredient",
+      "key": "sha256:83e551b7b5f301148dfcc60bbc9ec4ebaf7a803346cda5c65b9b61a7f2f0ad33",
+      "properties": {
+        "name": "葱"
+      }
+    },
+    {
+      "label": "Ingredient",
+      "key": "sha256:8400b016fccb8624ec05ae402512a623e473d3f4b8315afa281ec363313be639",
+      "properties": {
+        "name": "姜"
+      }
+    },
+    {
+      "label": "Ingredient",
+      "key": "sha256:8474088fe7333c30d5cb61bd7458b2e451ce1b86469b4a0b5e56dc69148a1e4b",
+      "properties": {
+        "name": "冬笋"
+      }
+    },
+    {
+      "label": "Recipe",
+      "key": "dish_冬笋炒肉丝",
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "name": "冬笋炒肉丝",
+        "canonical_hash": "sha256:0484a1f512d8991da4f4cecb45496b83ebb62374f35240d5cffad7df270660c7",
+        "projector_version": "v2.6.0"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:2a2ea8278ca406944cb2ab6e2308f03eb90d25e15a2f1326c4923f434b8fede9",
+      "properties": {
+        "level": "L4",
+        "function_kind": "leaf",
+        "definition_json": "{\"level\": \"L4\", \"kind\": \"leaf\", \"actions\": [\"加热\", \"翻炒\", \"盛出\"]}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:31b1047df4fecb3c10ab7e69934853b9875f49d55466f917eed13daf4a44804c",
+      "properties": {
+        "level": "L3",
+        "function_kind": "abstract",
+        "definition_json": "{\"level\": \"L3\", \"kind\": \"abstract\", \"role\": \"装盘\"}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:3dc8feb921e279bcf921634a49af2cd3c006ec2d7c67eb391a7c5f20412e2e51",
+      "properties": {
+        "level": "L2",
+        "function_kind": "stage",
+        "definition_json": "{\"level\": \"L2\", \"kind\": \"stage\", \"role\": \"烹调\"}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:44035e1e4e6946da622a58e37910aad28d1354966c48c6acb133631597430c2b",
+      "properties": {
+        "level": "L2",
+        "function_kind": "stage",
+        "definition_json": "{\"level\": \"L2\", \"kind\": \"stage\", \"role\": \"美化\"}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:472e4b5f8531fcb29316eed8cf3faae0667b87fc758ff839c5041a91bcddd16f",
+      "properties": {
+        "level": "L4",
+        "function_kind": "leaf",
+        "definition_json": "{\"level\": \"L4\", \"kind\": \"leaf\", \"actions\": [\"加热\", \"爆香\", \"翻炒\"]}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:59cee8454000703c8f28e56e761d21d31af43e4a95604c70bc4d26d05e4bd214",
+      "properties": {
+        "level": "L4",
+        "function_kind": "leaf",
+        "definition_json": "{\"level\": \"L4\", \"kind\": \"leaf\", \"actions\": [\"焖\"]}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:7ea9ffcccb64d27dce0de4fa08dca63a4302c731871245c5fe93f93cc4e7cb06",
+      "properties": {
+        "level": "L0",
+        "function_kind": "root",
+        "definition_json": "{\"level\": \"L0\", \"kind\": \"root\"}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:7ee3d59949205001f8b11b637f70536c49d091e2f84af041f6c5f95479135eee",
+      "properties": {
+        "level": "L3",
+        "function_kind": "abstract",
+        "definition_json": "{\"level\": \"L3\", \"kind\": \"abstract\", \"role\": \"炒制与调味\"}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:83cb1f375eac64b956a694567407e6e87ff83699d441f526fc1730f79f1a0ff3",
+      "properties": {
+        "level": "L4",
+        "function_kind": "leaf",
+        "definition_json": "{\"level\": \"L4\", \"kind\": \"leaf\", \"actions\": [\"切丝\", \"焯水\"]}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:845fece69d246bc286c75aee603eb7921a3bb23ed0a8c190d2da5fe37b5685a6",
+      "properties": {
+        "level": "L4",
+        "function_kind": "leaf",
+        "definition_json": "{\"level\": \"L4\", \"kind\": \"leaf\", \"actions\": [\"切丝\", \"腌制\"]}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:a324f79134244c305bbf7031deda551dabeb98887c004c87e6acc43622a325af",
+      "properties": {
+        "level": "L2",
+        "function_kind": "stage",
+        "definition_json": "{\"level\": \"L2\", \"kind\": \"stage\", \"role\": \"备菜\"}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:b825e39b84fe6073c637ff0a47a2608ed852cb8606d92ceeaaec9ac93afe732a",
+      "properties": {
+        "level": "L4",
+        "function_kind": "leaf",
+        "definition_json": "{\"level\": \"L4\", \"kind\": \"leaf\", \"actions\": [\"装盘\"]}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:b9bb157311b4dcee829fd29455c6490cb5c7f89e673d5fbbb61a97cc31e63588",
+      "properties": {
+        "level": "L4",
+        "function_kind": "leaf",
+        "definition_json": "{\"level\": \"L4\", \"kind\": \"leaf\", \"actions\": [\"翻炒\"]}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:cef4b021367625d370ba58fb4df38dd63f14281d2fd9d3a71ed6fe252a1787cc",
+      "properties": {
+        "level": "L3",
+        "function_kind": "abstract",
+        "definition_json": "{\"level\": \"L3\", \"kind\": \"abstract\", \"role\": \"食材预处理\"}"
+      }
+    },
+    {
+      "label": "StandardFunction",
+      "key": "sha256:f7de1c8d7b8368e844c6887e57b91426874791262b1fa0f1834249cb2710a7e8",
+      "properties": {
+        "level": "L4",
+        "function_kind": "leaf",
+        "definition_json": "{\"level\": \"L4\", \"kind\": \"leaf\", \"actions\": [\"调味\"]}"
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph1_ab0/s0:INPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "猪肉",
+        "category": "ingredient",
+        "source": "",
+        "produced_in": ""
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph1_ab0/s0:OUTPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "腌好的肉丝",
+        "category": "intermediate",
+        "source": "",
+        "produced_in": "dish_冬笋炒肉丝_ph1_ab0"
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph1_ab0/s1:INPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "冬笋",
+        "category": "ingredient",
+        "source": "",
+        "produced_in": ""
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph1_ab0/s1:OUTPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "冬笋丝",
+        "category": "intermediate",
+        "source": "",
+        "produced_in": "dish_冬笋炒肉丝_ph1_ab0"
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s0:INPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "腌好的肉丝",
+        "category": "intermediate",
+        "source": "",
+        "produced_in": ""
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s0:OUTPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "炒好的肉丝",
+        "category": "intermediate",
+        "source": "",
+        "produced_in": "dish_冬笋炒肉丝_ph2_ab0"
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s1:INPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "冬笋丝",
+        "category": "intermediate",
+        "source": "",
+        "produced_in": ""
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s1:OUTPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "炒制的冬笋",
+        "category": "intermediate",
+        "source": "",
+        "produced_in": "dish_冬笋炒肉丝_ph2_ab0"
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s2:INPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "水",
+        "category": "ingredient",
+        "source": "",
+        "produced_in": ""
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s2:OUTPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "焖煮的冬笋",
+        "category": "intermediate",
+        "source": "",
+        "produced_in": "dish_冬笋炒肉丝_ph2_ab0"
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s3:INPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "盐",
+        "category": "seasoning",
+        "source": "",
+        "produced_in": ""
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s3:OUTPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "调味的冬笋",
+        "category": "intermediate",
+        "source": "",
+        "produced_in": "dish_冬笋炒肉丝_ph2_ab0"
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s4:INPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "炒好的肉丝",
+        "category": "intermediate",
+        "source": "",
+        "produced_in": ""
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph2_ab0/s4:OUTPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "冬笋炒肉丝",
+        "category": "intermediate",
+        "source": "",
+        "produced_in": "dish_冬笋炒肉丝_ph2_ab0"
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph3_ab0/s0:INPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "冬笋炒肉丝",
+        "category": "intermediate",
+        "source": "",
+        "produced_in": ""
+      }
+    },
+    {
+      "label": "State",
+      "key": "dish_冬笋炒肉丝_ph3_ab0/s0:OUTPUT",
+      "properties": {
+        "owner_recipe_id": "dish_冬笋炒肉丝",
+        "recipe_id": "dish_冬笋炒肉丝",
+        "scope": "instance",
+        "name": "冬笋炒肉丝成品",
+        "category": "dish",
+        "source": "",
+        "produced_in": "dish_冬笋炒肉丝_ph3_ab0"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:20a828800a10aef65998101c593041f04d4c6dc01f70c9e7d564008cd06b12f7",
+      "properties": {
+        "name": "炒制的冬笋",
+        "category": "intermediate",
+        "scope": "definition"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:38caa770d54acb8045dac6f1156aa49ced84cb6092e89eddec54805270498e81",
+      "properties": {
+        "name": "腌好的肉丝",
+        "category": "intermediate",
+        "scope": "definition"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:5b42b188f8e418ad5564a2d00348a8659d3a8d14584238802aefe0b5069c4a5c",
+      "properties": {
+        "name": "炒好的肉丝",
+        "category": "intermediate",
+        "scope": "definition"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:5df0398b7c0e85b972aa8d95b1c8c7e6b54de8a98e4b81fa14f8ff3b4137c093",
+      "properties": {
+        "name": "猪肉",
+        "category": "ingredient",
+        "scope": "definition"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:6ebc55e1e08688fcb05c2d2c7047593d8e28c4f9017c8c7a4722bf86fc3d24b2",
+      "properties": {
+        "name": "水",
+        "category": "ingredient",
+        "scope": "definition"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:71994eb36950783f0f85f11bc0df11afe67d13534ad2ae08b9e54ba34b42bcd7",
+      "properties": {
+        "name": "冬笋炒肉丝成品",
+        "category": "dish",
+        "scope": "definition"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:7e35c48bde5964601c3f54615e97662aaff95bf1a6a4a5170b6846db329896b0",
+      "properties": {
+        "name": "盐",
+        "category": "seasoning",
+        "scope": "definition"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:8c25b5c9c6737a2d1881d803a2d8bcebad269882185435fa55ccb96fd047cf81",
+      "properties": {
+        "name": "调味的冬笋",
+        "category": "intermediate",
+        "scope": "definition"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:b0a0ac245f0e20adc86665043868044d607dd833db43c602c547bd5c65802fbe",
+      "properties": {
+        "name": "焖煮的冬笋",
+        "category": "intermediate",
+        "scope": "definition"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:d29967ef844f8c68ab7064ac5f1f8fce97968b096964166e359fbc751c104231",
+      "properties": {
+        "name": "冬笋丝",
+        "category": "intermediate",
+        "scope": "definition"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:e2f09fb55f5781ff6ff6a6bf9ca6ca8903006768b653741f9279eb00db55ffd2",
+      "properties": {
+        "name": "冬笋",
+        "category": "ingredient",
+        "scope": "definition"
+      }
+    },
+    {
+      "label": "State",
+      "key": "sha256:f0bc1b844323979e815296ff2fff3df55a62873cfa7d70e39577b51a4293fb1e",
+      "properties": {
+        "name": "冬笋炒肉丝",
+        "category": "intermediate",
+        "scope": "definition"
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s1"
+      ],
+      "to": [
+        "Action",
+        "sha256:eb97e655368fb3218911640671d71035e563f70b7dd8368ec6bbf92944dac00a"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "HAS_INGREDIENT",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Ingredient",
+        "sha256:8400b016fccb8624ec05ae402512a623e473d3f4b8315afa281ec363313be639"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "ingredient",
+        "occurrence": 4,
+        "amount": 5,
+        "unit": "g",
+        "category": "ingredient"
+      }
+    },
+    {
+      "type": "OUTPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s2"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s2:OUTPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "output"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph1_ab0/s0:OUTPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:38caa770d54acb8045dac6f1156aa49ced84cb6092e89eddec54805270498e81"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "HAS_STEP",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph3_ab0/s0"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s3:INPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:7e35c48bde5964601c3f54615e97662aaff95bf1a6a4a5170b6846db329896b0"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:b9bb157311b4dcee829fd29455c6490cb5c7f89e673d5fbbb61a97cc31e63588"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss4",
+        "source_ref": "dish_冬笋炒肉丝_ph2_ab0/s4"
+      }
+    },
+    {
+      "type": "HAS_INGREDIENT",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Ingredient",
+        "sha256:468e06acf3f8a2f0cfbcd9885916223f02d9a9a8a7bc6bbff28b394b388e5dc4"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "ingredient",
+        "occurrence": 3,
+        "amount": 10,
+        "unit": "g",
+        "category": "ingredient"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:59cee8454000703c8f28e56e761d21d31af43e4a95604c70bc4d26d05e4bd214"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss2",
+        "source_ref": "dish_冬笋炒肉丝_ph2_ab0/s2"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s1:OUTPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:20a828800a10aef65998101c593041f04d4c6dc01f70c9e7d564008cd06b12f7"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s3"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s2"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "IMPLEMENTS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s4"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:b9bb157311b4dcee829fd29455c6490cb5c7f89e673d5fbbb61a97cc31e63588"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss4",
+        "params_json": "{\"step_id\": \"s4\", \"actions\": [\"翻炒\"], \"times\": [\"30s\"], \"depends_on\": [\"s3\"]}"
+      }
+    },
+    {
+      "type": "OUTPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph3_ab0/s0"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph3_ab0/s0:OUTPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "output"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:cef4b021367625d370ba58fb4df38dd63f14281d2fd9d3a71ed6fe252a1787cc"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P1_A0",
+        "source_ref": "1/0"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:7ea9ffcccb64d27dce0de4fa08dca63a4302c731871245c5fe93f93cc4e7cb06"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝",
+        "source_ref": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "IMPLEMENTS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph3_ab0/s0"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:b825e39b84fe6073c637ff0a47a2608ed852cb8606d92ceeaaec9ac93afe732a"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P3_A0_Ss0",
+        "params_json": "{\"step_id\": \"s0\", \"actions\": [\"装盘\"], \"times\": [], \"depends_on\": []}"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:b825e39b84fe6073c637ff0a47a2608ed852cb8606d92ceeaaec9ac93afe732a"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P3_A0_Ss0",
+        "source_ref": "dish_冬笋炒肉丝_ph3_ab0/s0"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s0"
+      ],
+      "to": [
+        "Action",
+        "sha256:70f1d91f4b1bc7faa5a88b1be6a7e2830edae576b9232aae4acd65ca8d104640"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "IMPLEMENTS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s3"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:f7de1c8d7b8368e844c6887e57b91426874791262b1fa0f1834249cb2710a7e8"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss3",
+        "params_json": "{\"step_id\": \"s3\", \"actions\": [\"调味\"], \"times\": [], \"depends_on\": [\"s2\"]}"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph3_ab0/s0:OUTPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:71994eb36950783f0f85f11bc0df11afe67d13534ad2ae08b9e54ba34b42bcd7"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "OUTPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s3"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s3:OUTPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "output"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s2:INPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:6ebc55e1e08688fcb05c2d2c7047593d8e28c4f9017c8c7a4722bf86fc3d24b2"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "INPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s1"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph1_ab0/s1:INPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "input"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s3"
+      ],
+      "to": [
+        "Action",
+        "sha256:77df38e8db0ca0d113f482fbb7fb804b47dfedef022bd069df9110d3b59f2cd9"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s4:INPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:5b42b188f8e418ad5564a2d00348a8659d3a8d14584238802aefe0b5069c4a5c"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "OUTPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s0"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph1_ab0/s0:OUTPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "output"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph3_ab0/s0:INPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:f0bc1b844323979e815296ff2fff3df55a62873cfa7d70e39577b51a4293fb1e"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s1"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s0"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph1_ab0/s1:INPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:e2f09fb55f5781ff6ff6a6bf9ca6ca8903006768b653741f9279eb00db55ffd2"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:31b1047df4fecb3c10ab7e69934853b9875f49d55466f917eed13daf4a44804c"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P3_A0",
+        "source_ref": "3/0"
+      }
+    },
+    {
+      "type": "HAS_STEP",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s2"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s1"
+      ],
+      "to": [
+        "Action",
+        "sha256:70f1d91f4b1bc7faa5a88b1be6a7e2830edae576b9232aae4acd65ca8d104640"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s0"
+      ],
+      "to": [
+        "Action",
+        "sha256:eb97e655368fb3218911640671d71035e563f70b7dd8368ec6bbf92944dac00a"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "INPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s0"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s0:INPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "input"
+      }
+    },
+    {
+      "type": "INPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s0"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph1_ab0/s0:INPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "input"
+      }
+    },
+    {
+      "type": "OUTPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s4"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s4:OUTPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "output"
+      }
+    },
+    {
+      "type": "INPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s2"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s2:INPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "input"
+      }
+    },
+    {
+      "type": "HAS_STEP",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s1"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "INPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s4"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s4:INPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "input"
+      }
+    },
+    {
+      "type": "HAS_INGREDIENT",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Ingredient",
+        "sha256:83e551b7b5f301148dfcc60bbc9ec4ebaf7a803346cda5c65b9b61a7f2f0ad33"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "ingredient",
+        "occurrence": 5,
+        "amount": 10,
+        "unit": "g",
+        "category": "ingredient"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:a324f79134244c305bbf7031deda551dabeb98887c004c87e6acc43622a325af"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P1",
+        "source_ref": "1"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s1"
+      ],
+      "to": [
+        "Action",
+        "sha256:1aac6f2e137a5837dad688861c3491c1aace5c5e00a56335f19954881f31e947"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "HAS_STEP",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s4"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s0"
+      ],
+      "to": [
+        "Action",
+        "sha256:1415135e163c34301caf1b8d7dcf5a45749edee67b7cff0de28ff3227c42d2a2"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph1_ab0/s0:INPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:5df0398b7c0e85b972aa8d95b1c8c7e6b54de8a98e4b81fa14f8ff3b4137c093"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "OUTPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s1"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph1_ab0/s1:OUTPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "output"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s1"
+      ],
+      "to": [
+        "Action",
+        "sha256:03a392bd1b19ed7f243e8e7203197b5a994e0b712e2801815125f5ef780a3db6"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s4"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s3"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:f7de1c8d7b8368e844c6887e57b91426874791262b1fa0f1834249cb2710a7e8"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss3",
+        "source_ref": "dish_冬笋炒肉丝_ph2_ab0/s3"
+      }
+    },
+    {
+      "type": "IMPLEMENTS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s0"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:845fece69d246bc286c75aee603eb7921a3bb23ed0a8c190d2da5fe37b5685a6"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P1_A0_Ss0",
+        "params_json": "{\"step_id\": \"s0\", \"actions\": [\"切丝\", \"腌制\"], \"times\": [\"600s\"], \"depends_on\": []}"
+      }
+    },
+    {
+      "type": "INPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s1"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s1:INPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "input"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:845fece69d246bc286c75aee603eb7921a3bb23ed0a8c190d2da5fe37b5685a6"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P1_A0_Ss0",
+        "source_ref": "dish_冬笋炒肉丝_ph1_ab0/s0"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s4:OUTPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:f0bc1b844323979e815296ff2fff3df55a62873cfa7d70e39577b51a4293fb1e"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "IMPLEMENTS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s0"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:2a2ea8278ca406944cb2ab6e2308f03eb90d25e15a2f1326c4923f434b8fede9"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss0",
+        "params_json": "{\"step_id\": \"s0\", \"actions\": [\"加热\", \"翻炒\", \"盛出\"], \"times\": [\"60s\", \"至160℃\"], \"depends_on\": []}"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:83cb1f375eac64b956a694567407e6e87ff83699d441f526fc1730f79f1a0ff3"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P1_A0_Ss1",
+        "source_ref": "dish_冬笋炒肉丝_ph1_ab0/s1"
+      }
+    },
+    {
+      "type": "OUTPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s0"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s0:OUTPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "output"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:2a2ea8278ca406944cb2ab6e2308f03eb90d25e15a2f1326c4923f434b8fede9"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss0",
+        "source_ref": "dish_冬笋炒肉丝_ph2_ab0/s0"
+      }
+    },
+    {
+      "type": "HAS_STEP",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s0"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph3_ab0/s0"
+      ],
+      "to": [
+        "Action",
+        "sha256:18f9276e38e954cd99900bdc8d11f805622fbfe8d613103750b3259c714d1369"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s3:OUTPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:8c25b5c9c6737a2d1881d803a2d8bcebad269882185435fa55ccb96fd047cf81"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s2"
+      ],
+      "to": [
+        "Action",
+        "sha256:097f391edad95d64c9644d6c07aea8ec84a2b81e20d4d737ec6abc0021a6b8dc"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "HAS_STEP",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s0"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "IMPLEMENTS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s1"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:83cb1f375eac64b956a694567407e6e87ff83699d441f526fc1730f79f1a0ff3"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P1_A0_Ss1",
+        "params_json": "{\"step_id\": \"s1\", \"actions\": [\"切丝\", \"焯水\"], \"times\": [\"300s\"], \"depends_on\": [\"s0\"]}"
+      }
+    },
+    {
+      "type": "HAS_STEP",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s3"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "HAS_STEP",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s1"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "HAS_INGREDIENT",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Ingredient",
+        "sha256:8474088fe7333c30d5cb61bd7458b2e451ce1b86469b4a0b5e56dc69148a1e4b"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "ingredient",
+        "occurrence": 0,
+        "amount": 200,
+        "unit": "g",
+        "category": "ingredient"
+      }
+    },
+    {
+      "type": "HAS_INGREDIENT",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Ingredient",
+        "sha256:31cdde4243281b13e88245da92a627633be021120bb6e0c7431361198afe9c03"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "ingredient",
+        "occurrence": 2,
+        "amount": 10,
+        "unit": "ml",
+        "category": "seasoning"
+      }
+    },
+    {
+      "type": "INPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph3_ab0/s0"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph3_ab0/s0:INPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "input"
+      }
+    },
+    {
+      "type": "INPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s3"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s3:INPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "input"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s0:OUTPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:5b42b188f8e418ad5564a2d00348a8659d3a8d14584238802aefe0b5069c4a5c"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s1:INPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:d29967ef844f8c68ab7064ac5f1f8fce97968b096964166e359fbc751c104231"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s2"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s1"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "IMPLEMENTS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s1"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:472e4b5f8531fcb29316eed8cf3faae0667b87fc758ff839c5041a91bcddd16f"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss1",
+        "params_json": "{\"step_id\": \"s1\", \"actions\": [\"加热\", \"爆香\", \"翻炒\"], \"times\": [\"60s\", \"至160℃\"], \"depends_on\": [\"s0\"]}"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s2:OUTPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:b0a0ac245f0e20adc86665043868044d607dd833db43c602c547bd5c65802fbe"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s4"
+      ],
+      "to": [
+        "Action",
+        "sha256:eb97e655368fb3218911640671d71035e563f70b7dd8368ec6bbf92944dac00a"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s0"
+      ],
+      "to": [
+        "Action",
+        "sha256:1aac6f2e137a5837dad688861c3491c1aace5c5e00a56335f19954881f31e947"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "IMPLEMENTS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s2"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:59cee8454000703c8f28e56e761d21d31af43e4a95604c70bc4d26d05e4bd214"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss2",
+        "params_json": "{\"step_id\": \"s2\", \"actions\": [\"焖\"], \"times\": [\"120s\"], \"depends_on\": [\"s1\"]}"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s1"
+      ],
+      "to": [
+        "Action",
+        "sha256:e46220fa686dfc1216785996340850bf03486877125c402002181c7d18ee7156"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:7ee3d59949205001f8b11b637f70536c49d091e2f84af041f6c5f95479135eee"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2_A0",
+        "source_ref": "2/0"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:3dc8feb921e279bcf921634a49af2cd3c006ec2d7c67eb391a7c5f20412e2e51"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2",
+        "source_ref": "2"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:44035e1e4e6946da622a58e37910aad28d1354966c48c6acb133631597430c2b"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P3",
+        "source_ref": "3"
+      }
+    },
+    {
+      "type": "PERFORMS",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s0"
+      ],
+      "to": [
+        "Action",
+        "sha256:c32e43758c88d857648b6de8553807d94f3bcb93ba17efc5a5daa0b3271c27d3"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "action"
+      }
+    },
+    {
+      "type": "DEPENDS_ON",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s1"
+      ],
+      "to": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph1_ab0/s0"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "HAS_INGREDIENT",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "Ingredient",
+        "sha256:5d9980333b6fd99dafcb16975db1fa82b295cc31a83ef4d557f51711b2151622"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "ingredient",
+        "occurrence": 1,
+        "amount": 150,
+        "unit": "g",
+        "category": "ingredient"
+      }
+    },
+    {
+      "type": "OUTPUT",
+      "from": [
+        "Hyperedge",
+        "dish_冬笋炒肉丝_ph2_ab0/s1"
+      ],
+      "to": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s1:OUTPUT"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "role": "output"
+      }
+    },
+    {
+      "type": "HAS_STANDARD_FUNCTION",
+      "from": [
+        "Recipe",
+        "dish_冬笋炒肉丝"
+      ],
+      "to": [
+        "StandardFunction",
+        "sha256:472e4b5f8531fcb29316eed8cf3faae0667b87fc758ff839c5041a91bcddd16f"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝",
+        "function_id": "F_dish_冬笋炒肉丝_P2_A0_Ss1",
+        "source_ref": "dish_冬笋炒肉丝_ph2_ab0/s1"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph1_ab0/s1:OUTPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:d29967ef844f8c68ab7064ac5f1f8fce97968b096964166e359fbc751c104231"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    },
+    {
+      "type": "DEFINED_BY",
+      "from": [
+        "State",
+        "dish_冬笋炒肉丝_ph2_ab0/s0:INPUT"
+      ],
+      "to": [
+        "State",
+        "sha256:38caa770d54acb8045dac6f1156aa49ced84cb6092e89eddec54805270498e81"
+      ],
+      "properties": {
+        "recipe_id": "dish_冬笋炒肉丝"
+      }
+    }
+  ],
+  "operation": "upsert"
+}

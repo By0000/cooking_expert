@@ -1,195 +1,210 @@
-# CulinaryMaster 工作区
+# CookingSystem
 
-这是烹饪菜谱处理项目的总工作区。当前版本把前端、两个 FastAPI 后端、Neo4j 图数据库和测试输出放在同一个根目录下。
+CookingSystem 是一个本地运行的烹饪知识库和菜谱工艺系统，包含两个可以同时启动的应用：
 
-## 目录结构
+- **Cooking Expert（V2）**：菜谱编译、工艺生成、设备适配和 Agent 工作台。
+- **CKBMS**：共享知识库的浏览、编辑、版本和归档管理界面。
 
-```text
-D:/work/cooking-code/
-├── CulinaryMaster/                    # React + TypeScript 前端与本地启动器
-├── cooking-process/
-│   └── backend/services/recipe/       # 菜谱精细化 FastAPI 服务，默认 5001
-├── 20260707-cooking-v3/
-│   ├── cooking/                        # 工艺、图谱与 Auto_Recipe FastAPI 服务，默认 8003
-│   └── Auto_Recipe/data/               # 流水线输入、精细化中间结果和实际输出
-├── data/
-│   ├── input/                          # 本工作区的输入测试文件
-│   └── output/                         # 输出格式示例
-└── README.md
-```
-
-前端的详细接口说明和配置说明见 [CulinaryMaster/README.md](CulinaryMaster/README.md) 与 [CulinaryMaster/docs/internal-api.md](CulinaryMaster/docs/internal-api.md)。`cooking-process/README.md` 介绍的是较早的多阶段项目结构；当前 CulinaryMaster 集成以这里记录的两个 FastAPI 服务（5001、8003）为准。
-
-## 前端当前状态
-
-CulinaryMaster 已完成第三阶段重构，首页、用户功能和管理功能现在使用独立布局与导航：
-
-- 用户端包含视频转菜谱、菜谱转流程图、菜谱转工艺、智能问答和执行中心。
-- 管理端包含菜谱库、视频库、工艺文件库和设备库，支持批量导入、资源关联、版本与状态管理。
-- 管理端可以携带菜谱、视频、设备和工艺上下文跳转用户端继续处理。
-- 面包屑、错误边界、加载状态和删除确认使用统一组件；用户端与管理端具有不同主题。
-
-前端实现集中在 `CulinaryMaster/src/pages/User`、`CulinaryMaster/src/pages/Admin` 和 `CulinaryMaster/src/components`。详细模块说明及测试命令见 [CulinaryMaster/README.md](CulinaryMaster/README.md)，本次重构记录见 [工作记录/WORKLOG_2026-11-05.md](工作记录/WORKLOG_2026-11-05.md)。
-
-## 处理链路
-
-```text
-前端上传（可选用 data/input 中的样例文件）
-        │
-        ▼
-菜谱精细化服务（5001）
-        │  精细化菜名、食材和步骤
-        ▼
-工艺/图谱服务（8003）
-        │  结构化图谱、Neo4j 导入、SVG 渲染、工艺文件
-        ▼
-菜谱库 / 工艺文件库 / 执行中心
-```
-
-`data/input` 是供手动选择上传的测试样例目录，不会被后端自动监控。菜谱文件进入前端后，应先完成精细化并保存结果，再提交工艺流水线。流水线成功后会生成图谱 JSON、Neo4j 图谱、SVG 图和完整工艺文件。
+两个应用通过 `cook-data-core` 访问同一份 SQLite 注册表和 JSON 资产。默认数据目录是 `cook-code-v2/var/graph-demo`，其中必须存在 `registry.sqlite3`。
 
 ## 环境要求
 
-- Windows PowerShell 或 Miniconda Prompt
-- Miniconda/Anaconda
-- Node.js 与 npm
-- Neo4j（本机服务或独立安装目录）
-- 可用的 DeepSeek 或通义 API Key（需要执行 LLM 精细化时）
+- Windows（当前启动脚本为 `.bat`）
+- Python 3.11 或更高版本
+- Node.js 22 LTS（包含 npm）
+- 可选：LLM API 配置；没有模型配置时仍可启动并浏览已有数据
+- 可选：Neo4j；基础启动和本地 SQLite 图谱不依赖 Neo4j
 
-建议使用项目已记录的 Conda 环境：`culinary-master`，Python 版本为 3.11。
-
-首次安装 Python 依赖：
+检查版本：
 
 ```powershell
-Set-Location "D:\work\cooking-code"
-conda create -n culinary-master python=3.11 -y
-conda activate culinary-master
-python -m pip install --upgrade pip
-python -m pip install -r "cooking-process\backend\services\recipe\requirements.txt"
-python -m pip install -r "20260707-cooking-v3\cooking\requirements.txt"
+python --version
+node --version
+npm --version
 ```
 
-首次安装前端依赖：
+## 首次安装
+
+在项目根目录 `D:\work\cookingsystem` 执行：
 
 ```powershell
-Set-Location "D:\work\cooking-code\CulinaryMaster"
+# 安装共享数据层
+python -m pip install -e .\cook-data-core
+
+# 安装 Cooking Expert 后端及测试依赖
+python -m pip install -e ".\cook-code-v2[test]"
+
+# 安装 CKBMS 后端依赖
+python -m pip install -r .\cook-database\backend\requirements.txt
+
+# 安装两个前端的 npm 依赖
+cd .\cook-code-v2\frontend
 npm install
+cd ..\..\cook-database
+npm install
+cd ..
 ```
 
-## 一键启动
+如果只使用其中一个应用，可以只安装对应的前端和后端依赖。
 
-每次打开新的 PowerShell 窗口时执行：
+## 一键启动（推荐）
+
+双击项目根目录的 `start-all.bat`，或在 PowerShell 中执行：
 
 ```powershell
-conda activate culinary-master
-$env:CULINARY_PYTHON_EXECUTABLE = "$env:CONDA_PREFIX\python.exe"
-Set-Location "D:\work\cooking-code\CulinaryMaster"
-npm run dev
+.\start-all.bat
 ```
 
-然后打开 Vite 输出的本地地址，在首页点击“一键启动本地服务”。上传的原始文件和精细化结果由 8003 服务存入 `20260707-cooking-v3\Auto_Recipe\data` 对应目录。启动器会检查或启动：
+脚本会打开两个终端窗口：
 
-| 服务 | 地址 | 用途 |
+| 服务 | 地址 | 说明 |
 | --- | --- | --- |
-| CulinaryMaster | Vite 输出地址 | 前端界面 |
-| 菜谱精细化 | `http://127.0.0.1:5001` | FastAPI `/api/process`，SSE 精细化 |
-| 工艺/图谱 | `http://127.0.0.1:8003` | FastAPI 工艺流水线、图谱与 SVG |
-| Neo4j | `bolt://127.0.0.1:7687` | 图数据库 |
+| Cooking Expert API | `http://127.0.0.1:8003` | V2 FastAPI 后端 |
+| Cooking Expert 前端 | `http://127.0.0.1:5173` | V2 React/Vite 工作台 |
+| CKBMS API | `http://127.0.0.1:8004` | 知识库管理后端 |
+| CKBMS 前端 | `http://127.0.0.1:5174` | 知识库管理界面 |
 
-如果 Neo4j 没有作为 Windows 服务运行，可以在另一个 PowerShell 窗口中启动：
+启动后打开：
 
-```powershell
-Set-Location "Neo4j安装目录\bin"
-.\neo4j.bat console
-```
+- Cooking Expert：<http://127.0.0.1:5173>
+- CKBMS：<http://127.0.0.1:5174>
+- Cooking Expert API 文档：<http://127.0.0.1:8003/docs>
+- CKBMS 健康检查：<http://127.0.0.1:8004/api/health>
 
-也可以在启动前设置 Neo4j 安装目录：
-
-```powershell
-$env:CULINARY_NEO4J_HOME = "D:\path\to\neo4j"
-```
-
-这里的目录应包含 `bin\neo4j.bat`。Neo4j 密码和 LLM 配置放在 `CulinaryMaster\local-secrets.json`，该文件只保存在本机，不要提交真实密钥。
-
-## LLM 配置
-
-复制模板并编辑本机配置：
+停止项目端口上的服务：
 
 ```powershell
-Set-Location "D:\work\cooking-code\CulinaryMaster"
-Copy-Item local-secrets.example.json local-secrets.json
-notepad local-secrets.json
+.\stop-all.bat
 ```
 
-至少配置以下内容：
+## 分别启动
 
-```json
-{
-  "recipe_refinement": {
-    "provider": "deepseek",
-    "model_name": "deepseek-chat",
-    "api_key": "你的 DeepSeek API Key"
-  },
-  "neo4j": {
-    "password": "你的 Neo4j 密码"
-  }
-}
+需要单独运行某个应用时，可以使用根目录脚本：
+
+```powershell
+# 仅启动 Cooking Expert（8003 + 5173）
+.\start-expert.bat
+
+# 仅启动 CKBMS（8004 + 5174）
+.\start-database.bat
 ```
 
-可选的 `llm.channels` 通道名必须与 `20260707-cooking-v3/cooking/config.json` 中的通道名完全一致。DeepSeek 使用 OpenAI 兼容接口；不要把 API Key 写入源码、测试文件或提交记录。
+也可以手动启动，便于查看单个进程的日志。
 
-## 输出文件
+### Cooking Expert
 
-实际流水线输出目录是：
+终端一：
+
+```powershell
+cd .\cook-code-v2
+$env:PYTHONPATH = "..\cook-data-core\src;src"
+$env:COOKING_DATA_ROOT = "$PWD\var\graph-demo"
+python -m apps.api.main
+```
+
+终端二：
+
+```powershell
+cd .\cook-code-v2\frontend
+npm run dev -- --port 5173
+```
+
+### CKBMS
+
+终端一：
+
+```powershell
+cd .\cook-database
+$env:PYTHONPATH = "..\cook-data-core\src;."
+$env:COOKING_DATA_ROOT = "..\cook-code-v2\var\graph-demo"
+python -m backend.main
+```
+
+终端二：
+
+```powershell
+cd .\cook-database
+npm run dev -- --port 5174
+```
+
+两个应用必须使用同一个 `COOKING_DATA_ROOT`，否则看到的菜谱和资产会不一致。也可以在启动前把它设置为其他数据目录，但该目录必须包含 `registry.sqlite3` 和 `assets`：
+
+```powershell
+$env:COOKING_DATA_ROOT = "D:\\data\\cooking\\graph-demo"
+```
+
+## 常用开发命令
+
+Cooking Expert 测试：
+
+```powershell
+cd .\cook-code-v2
+python -m pytest -p no:cacheprovider tests -q
+```
+
+CKBMS 前端检查和构建：
+
+```powershell
+cd .\cook-database
+npm test
+npm run build
+npm run check:backend
+```
+
+## 目录说明
 
 ```text
-20260707-cooking-v3/Auto_Recipe/data/output/
+cook-code-v2/       Cooking Expert V2 后端、前端、配置和运行数据
+cook-database/      CKBMS React/Vite 前端及独立 FastAPI 管理后端
+cook-data-core/     两个应用共用的 SQLite/资产仓储和数据契约
+scripts/            项目级辅助脚本
+docs/               架构、接口、迁移和验收文档
+start-all.bat       同时启动两个应用
+start-expert.bat    启动 Cooking Expert
+start-database.bat  启动 CKBMS
+stop-all.bat        停止 5173/5174/8003/8004 端口进程
 ```
 
-常见文件命名如下：
+## 常见问题
 
-| 文件 | 内容 |
-| --- | --- |
-| `dish_<菜名>_graph.json` | 图谱结构化数据：菜品、食材、L1 标签、阶段、抽象步骤和具体步骤 |
-| `dish_<菜名>_graph.svg` | 从 Neo4j 图谱渲染出的 SVG 流程图 |
-| `dish_<菜名>_process.md` | 完整工艺流程：食材、动作、时间和输入/输出状态 |
+### 提示 `Shared registry not found`
 
-根目录的 `data/output` 是便于查看和对接的示例目录。目前包含：
-
-- [dish_西红柿炒鸡蛋_graph.json](data/output/dish_西红柿炒鸡蛋_graph.json)
-- [dish_西红柿炒鸡蛋_process.md](data/output/dish_西红柿炒鸡蛋_process.md)
-- [data/output/README.md](data/output/README.md)
-
-输入测试文件示例位于 [data/input/自动化测试_番茄鸡蛋.txt](data/input/自动化测试_番茄鸡蛋.txt)。
-
-## 接口文档与检查
-
-服务启动后可以打开 FastAPI 自动文档：
-
-- `http://127.0.0.1:5001/docs`
-- `http://127.0.0.1:8003/docs`
-
-在 `CulinaryMaster` 目录执行前端构建和接口检查：
+启动脚本找不到共享数据库。确认文件存在：
 
 ```powershell
-Set-Location "D:\work\cooking-code\CulinaryMaster"
-npm run build
-npm run test:internal-api
-npm run test:recipe-graph
-npm run test:graph-display
-npm run check:internal-services
+Test-Path .\cook-code-v2\var\graph-demo\registry.sqlite3
 ```
 
-`check:internal-services` 需要两个后端已经启动；如果 Neo4j 尚未启动，检查会提示图谱依赖不可用，但不会说明前端构建失败。
+如果使用自定义数据目录，先设置 `COOKING_DATA_ROOT`，再重新启动。
 
-## 路径覆盖
+### 端口已被占用
 
-默认启动器按本 README 的同级目录结构查找后端。如果目录被移动，可以在运行 `npm run dev` 前覆盖：
+关闭占用端口的旧进程，或执行：
 
 ```powershell
-$env:CULINARY_RECIPE_SERVICE_DIR = "D:\path\to\recipe"
-$env:CULINARY_PIPELINE_SERVICE_DIR = "D:\path\to\cooking"
-$env:CULINARY_LOCAL_SECRETS_FILE = "D:\path\to\local-secrets.json"
+.\stop-all.bat
 ```
 
-如需完整配置项、请求体和响应格式，请继续阅读 [CulinaryMaster/README.md](CulinaryMaster/README.md) 和 [CulinaryMaster/docs/internal-api.md](CulinaryMaster/docs/internal-api.md)。
+然后再次运行启动脚本。默认端口为 8003、8004、5173 和 5174。
+
+### 页面能打开但接口报错
+
+先检查对应后端：
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:8003/api/health
+Invoke-RestMethod http://127.0.0.1:8004/api/health
+```
+
+再确认前后端使用了相同的 `COOKING_DATA_ROOT`，并查看后端终端中的异常信息。
+
+### PowerShell 无法执行 `npm`
+
+Windows 执行策略限制时可以使用 `npm.cmd` 替代 `npm`，例如 `npm.cmd install` 和 `npm.cmd run dev`。
+
+## 进一步阅读
+
+- `cook-code-v2/README.md`：Cooking Expert 的完整配置、模型、Neo4j、CLI 和部署说明
+- `cook-database/README.md`：CKBMS 页面、接口和测试说明
+- `docs/ARCHITECTURE.md`：整体架构说明
+- `docs/API.md`：项目 API 说明

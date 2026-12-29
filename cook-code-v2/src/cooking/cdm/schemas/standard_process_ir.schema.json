@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cooking-v2.invalid/schemas/standard_process_ir.schema.json",
+  "title": "Standard Process IR V1.2",
+  "type": "object",
+  "$defs": {
+    "ingredient": {"type": "object", "properties": {"name": {"type": "string"}, "amount": {"type": ["number", "null"]}, "unit": {"type": "string"}, "category": {"enum": ["ingredient", "seasoning"]}}, "required": ["name", "amount", "unit", "category"]},
+    "tag": {"type": "object", "properties": {"dimension": {"type": "string"}, "value": {"type": "string"}}, "required": ["dimension", "value"]},
+    "node": {"type": "object", "properties": {"function_id": {"type": "string"}, "name": {"type": "string"}, "level": {"enum": ["L0", "L2", "L3", "L4"]}, "kind": {"enum": ["root", "stage", "abstract", "leaf"]}, "source_ref": {"oneOf": [{"type": "object", "properties": {"layer": {"type": "string"}, "key": {}}, "required": ["layer", "key"]}, {"type": "string"}]}, "params": {}, "inputs": {}, "outputs": {}, "constraints": {}, "children": {"oneOf": [{"type": "array", "items": {"$ref": "#/$defs/node"}}, {"type": "string"}]}}, "required": ["function_id", "name", "level", "kind", "source_ref", "params", "inputs", "outputs", "constraints", "children"], "additionalProperties": true}
+  },
+  "properties": {
+    "schema_version": {"const": "V1.2"},
+    "dish_id": {"type": "string"},
+    "recipe_name": {"type": "string"},
+    "source_graph_ref": {"type": "string"},
+    "tags": {"type": "array", "items": {"$ref": "#/$defs/tag"}},
+    "ingredients": {"type": "array", "items": {"$ref": "#/$defs/ingredient"}},
+    "root_function": {"$ref": "#/$defs/node"}
+  },
+  "required": ["schema_version", "dish_id", "recipe_name", "source_graph_ref", "tags", "ingredients", "root_function"],
+  "additionalProperties": true
+}

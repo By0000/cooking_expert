@@ -1,0 +1,388 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_清炒山药",
+  "recipe_name": "清炒山药",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "清淡"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "铁棍山药",
+      "amount": 300,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "黄瓜",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "胡萝卜",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干木耳",
+      "amount": 15,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "鸡精",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_清炒山药",
+    "name": "清炒山药",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_清炒山药"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_清炒山药_P1",
+        "name": "备菜",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "切配、泡发、焯水"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_清炒山药_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_清炒山药_P1_A0_Ss0",
+                "name": "山药去皮洗净切片，放入白醋水浸泡120s；胡萝卜去皮切菱形块，黄瓜去心切菱形块；干木耳泡发600s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒山药_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "山药去皮洗净切片，放入白醋水浸泡120s；胡萝卜去皮切菱形块，黄瓜去心切菱形块；干木耳泡发600s。",
+                  "actions": [
+                    "切片",
+                    "切菱形块",
+                    "浸泡",
+                    "泡发"
+                  ],
+                  "times": [
+                    "120s",
+                    "600s"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "山药",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "山药片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒山药_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_清炒山药_P1_A0_Ss1",
+                "name": "黄瓜在100℃沸水焯水30s，捞出过凉；山药焯水60s，捞出过凉；木耳焯水30s，捞出过凉。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒山药_ph1_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "黄瓜在100℃沸水焯水30s，捞出过凉；山药焯水60s，捞出过凉；木耳焯水30s，捞出过凉。",
+                  "actions": [
+                    "焯水"
+                  ],
+                  "times": [
+                    "30s",
+                    "60s",
+                    "30s",
+                    "至100℃"
+                  ],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "山药片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "焯好的山药物料",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒山药_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_清炒山药_P2",
+        "name": "烹调",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "炒制调味"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_清炒山药_P2_A0",
+            "name": "炒制与调味",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_清炒山药_P2_A0_Ss0",
+                "name": "锅中倒15ml油，180℃煸炒胡萝卜60s。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒山药_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "锅中倒15ml油，180℃煸炒胡萝卜60s。",
+                  "actions": [
+                    "煸炒"
+                  ],
+                  "times": [
+                    "60s",
+                    "至180℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "胡萝卜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "煸炒的胡萝卜",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒山药_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_清炒山药_P2_A0_Ss1",
+                "name": "加入山药、黄瓜、木耳，加盐和鸡精，翻炒30s，出锅。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒山药_ph2_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "加入山药、黄瓜、木耳，加盐和鸡精，翻炒30s，出锅。",
+                  "actions": [
+                    "翻炒",
+                    "调味",
+                    "出锅"
+                  ],
+                  "times": [
+                    "30s"
+                  ],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "山药片",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "清炒山药",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_清炒山药_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_清炒山药_P3",
+        "name": "美化",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_清炒山药_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_清炒山药_P3_A0_Ss0",
+                "name": "装盘。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_清炒山药_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "装盘。",
+                  "actions": [
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "清炒山药",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "清炒山药成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_清炒山药_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

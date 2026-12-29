@@ -1,0 +1,345 @@
+{
+  "dish_酸辣土豆丝": {
+    "/audit/anomalies": {
+      "old": [
+        {
+          "type": "no_previous_sleep",
+          "line": 29,
+          "detail": "土豆丝投料前最近 sleep 为爆香后 sleep(30000)，已按 15000 折算为 15000；但该行投料前原文 sleep(30000) 属爆香步骤，与主料翻炒步骤时长 60s 无关，折算归属存疑",
+          "needs_human": false
+        },
+        {
+          "type": "multiple_deliveries",
+          "line": 19,
+          "detail": "蒜瓣/姜片/辣椒段连续三条净菜投料，已按规则 5 只扣一次取 15000，correct=true，无异常",
+          "needs_human": false
+        },
+        {
+          "type": "time_conflict",
+          "line": 0,
+          "detail": "食用油加热无明确时长，系统默认 60000ms 与原文'加热至180℃'无时长描述一致，但属默认值，建议人工确认",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_酸辣土豆丝_ph2_ab0/s0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白醋”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白砂糖”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        }
+      ],
+      "new": [
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_酸辣土豆丝_ph2_ab0/s0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白醋”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白砂糖”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        }
+      ]
+    },
+    "/audit/warnings": {
+      "old": [
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白醋”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白砂糖”不在机械臂白名单，未生成投料调用"
+      ],
+      "new": [
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: 未解析到加热时间，使用默认 60000ms",
+        "F_dish_酸辣土豆丝_P2_A1/s0: depends_on 自引用，已忽略",
+        "F_dish_酸辣土豆丝_P2_A2/s0: depends_on 自引用，已忽略",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白醋”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白砂糖”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    "/execution/warnings": {
+      "old": [
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: 未解析到加热时间，使用默认 60000ms",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白醋”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白砂糖”不在机械臂白名单，未生成投料调用"
+      ],
+      "new": [
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: “食用油”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab0/s0/s0: 未解析到加热时间，使用默认 60000ms",
+        "F_dish_酸辣土豆丝_P2_A1/s0: depends_on 自引用，已忽略",
+        "F_dish_酸辣土豆丝_P2_A2/s0: depends_on 自引用，已忽略",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白醋”不在机械臂白名单，未生成投料调用",
+        "dish_酸辣土豆丝_ph2_ab2/s0/s0: “白砂糖”不在机械臂白名单，未生成投料调用"
+      ]
+    },
+    "/midea/cooking_workflow/S1/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S2/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S3/instruction": {
+      "old": "热锅，加入30ml食用油，加热至180℃。 热锅 加入 加热",
+      "new": "热锅，加入30ml食用油，加热至180℃。 热锅 加油 加热"
+    },
+    "/midea/cooking_workflow/S3/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S3/parameters/note": {
+      "old": "来自烹调/热锅下油",
+      "new": "来自烹调/热锅爆香"
+    },
+    "/midea/cooking_workflow/S4/instruction": {
+      "old": "放入蒜末、姜丝、干辣椒段，爆香30s。 爆香",
+      "new": "放入蒜末、姜丝、干辣椒段，在180℃下爆香30s。 爆香"
+    },
+    "/midea/cooking_workflow/S4/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S4/parameters/note": {
+      "old": "来自烹调/爆香调料",
+      "new": "来自烹调/热锅爆香"
+    },
+    "/midea/cooking_workflow/S4/parameters/temperature_c": {
+      "old": null,
+      "new": 180
+    },
+    "/midea/cooking_workflow/S4/source_function_id": {
+      "old": "F_dish_酸辣土豆丝_P2_A1_Ss0",
+      "new": "F_dish_酸辣土豆丝_P2_A0_Ss1"
+    },
+    "/midea/cooking_workflow/S5/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S5/parameters/note": {
+      "old": "来自烹调/翻炒主料",
+      "new": "来自烹调/主料翻炒"
+    },
+    "/midea/cooking_workflow/S5/source_function_id": {
+      "old": "F_dish_酸辣土豆丝_P2_A2_Ss0",
+      "new": "F_dish_酸辣土豆丝_P2_A1_Ss0"
+    },
+    "/midea/cooking_workflow/S6/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S6/parameters/note": {
+      "old": "来自烹调/调味炒匀",
+      "new": "来自烹调/调味入味"
+    },
+    "/midea/cooking_workflow/S6/source_function_id": {
+      "old": "F_dish_酸辣土豆丝_P2_A3_Ss0",
+      "new": "F_dish_酸辣土豆丝_P2_A2_Ss0"
+    },
+    "/midea/cooking_workflow/S7/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S7/parameters/note": {
+      "old": "来自烹调/炒至断生",
+      "new": "来自烹调/调味入味"
+    },
+    "/midea/cooking_workflow/S7/source_function_id": {
+      "old": "F_dish_酸辣土豆丝_P2_A4_Ss0",
+      "new": "F_dish_酸辣土豆丝_P2_A2_Ss1"
+    },
+    "/midea/cooking_workflow/S8/instruction": {
+      "old": "盛出装盘。 盛出",
+      "new": "盛出装盘。 盛出装盘"
+    },
+    "/midea/cooking_workflow/S8/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S8/parameters/note": {
+      "old": "来自美化/盛出装盘",
+      "new": "来自美化/装盘出锅"
+    },
+    "/midea/schema_version": {
+      "new": "1.0"
+    },
+    "/tag": {
+      "new": "88.528.909/chufang.001.002.003"
+    }
+  },
+  "dish_青椒炒肉丝": {
+    "/audit/anomalies": {
+      "old": [
+        {
+          "type": "multiple_deliveries",
+          "line": 21,
+          "detail": "deliver_ingredient(\"蒜瓣\") 前无 sleep（前一条为 device.cooking），按规则 6 不折算，但该处无对应 changes 记录，需确认是否属跨步骤投料应关联后续 sleep(60000)",
+          "needs_human": true
+        },
+        {
+          "type": "no_previous_sleep",
+          "line": 21,
+          "detail": "蒜瓣投料前最近一条为 cooking 而非 sleep，无法折算；同时其后的 sleep(60000) 已被酱油投料按 3000 折算为 57000，存在多投料共用同一 sleep 的折算归属存疑",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": 20,
+          "detail": "盐（seasoning）投料前无 sleep，按规则 6 不折算，无 changes 记录，符合规则但需人工确认调味时机是否合理",
+          "needs_human": true
+        },
+        {
+          "type": "no_previous_sleep",
+          "line": 13,
+          "detail": "投料前没有可折算的 sleep，未执行提前量折算",
+          "needs_human": true
+        },
+        {
+          "type": "no_previous_sleep",
+          "line": 20,
+          "detail": "投料前没有可折算的 sleep，未执行提前量折算",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph1_ab1/s0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph1_ab1/s0/s0: “淀粉”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph1_ab1/s0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph2_ab2/s0/s0: “红椒”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        }
+      ],
+      "new": [
+        {
+          "type": "no_previous_sleep",
+          "line": 13,
+          "detail": "投料前没有可折算的 sleep，未执行提前量折算",
+          "needs_human": true
+        },
+        {
+          "type": "no_previous_sleep",
+          "line": 20,
+          "detail": "投料前没有可折算的 sleep，未执行提前量折算",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph1_ab1/s0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph1_ab1/s0/s0: “淀粉”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph1_ab1/s0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        },
+        {
+          "type": "not_in_whitelist",
+          "line": null,
+          "detail": "dish_青椒炒肉丝_ph2_ab2/s0/s0: “红椒”不在机械臂白名单，未生成投料调用",
+          "needs_human": true
+        }
+      ]
+    },
+    "/audit/warnings": {
+      "old": [
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “淀粉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph2_ab0/s0/s0: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_青椒炒肉丝_ph2_ab2/s0/s0: “红椒”不在机械臂白名单，未生成投料调用"
+      ],
+      "new": [
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “淀粉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+        "F_dish_青椒炒肉丝_P2_A0/s0: depends_on 自引用，已忽略",
+        "dish_青椒炒肉丝_ph2_ab0/s0/s0: 未解析到翻炒时间，使用默认 60000ms",
+        "F_dish_青椒炒肉丝_P2_A1/s0: depends_on 自引用，已忽略",
+        "dish_青椒炒肉丝_ph2_ab2/s0/s0: “红椒”不在机械臂白名单，未生成投料调用",
+        "F_dish_青椒炒肉丝_P3_A0/s0: depends_on 自引用，已忽略"
+      ]
+    },
+    "/execution/warnings": {
+      "old": [
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “淀粉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph2_ab0/s0/s0: 未解析到翻炒时间，使用默认 60000ms",
+        "dish_青椒炒肉丝_ph2_ab2/s0/s0: “红椒”不在机械臂白名单，未生成投料调用"
+      ],
+      "new": [
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “猪肉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “淀粉”不在机械臂白名单，未生成投料调用",
+        "dish_青椒炒肉丝_ph1_ab1/s0/s0: “料酒”不在机械臂白名单，未生成投料调用",
+        "F_dish_青椒炒肉丝_P2_A0/s0: depends_on 自引用，已忽略",
+        "dish_青椒炒肉丝_ph2_ab0/s0/s0: 未解析到翻炒时间，使用默认 60000ms",
+        "F_dish_青椒炒肉丝_P2_A1/s0: depends_on 自引用，已忽略",
+        "dish_青椒炒肉丝_ph2_ab2/s0/s0: “红椒”不在机械臂白名单，未生成投料调用",
+        "F_dish_青椒炒肉丝_P3_A0/s0: depends_on 自引用，已忽略"
+      ]
+    },
+    "/midea/cooking_workflow/S1/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S2/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S3/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S4/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S5/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S6/parameters/mode": {
+      "old": null
+    },
+    "/midea/cooking_workflow/S7/parameters/mode": {
+      "old": null
+    },
+    "/midea/schema_version": {
+      "new": "1.0"
+    },
+    "/tag": {
+      "new": "88.528.909/chufang.001.002.002"
+    }
+  }
+}

@@ -1,0 +1,2196 @@
+{
+  "schema_version": "V2-3-golden-analysis-1",
+  "frozen_files": 53,
+  "self_loop_count": 19,
+  "self_loops": [
+    {
+      "file": "dish_宫保鸡丁_graph.json",
+      "abstract_id": "dish_宫保鸡丁_ph2_ab2",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_宫保鸡丁_graph.json",
+      "abstract_id": "dish_宫保鸡丁_ph2_ab3",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_宫保鸡丁_graph.json",
+      "abstract_id": "dish_宫保鸡丁_ph3_ab0",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_番茄炒鸡蛋_graph.json",
+      "abstract_id": "dish_番茄炒鸡蛋_ph2_ab0",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_番茄炒鸡蛋_graph.json",
+      "abstract_id": "dish_番茄炒鸡蛋_ph2_ab1",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_番茄炒鸡蛋_graph.json",
+      "abstract_id": "dish_番茄炒鸡蛋_ph2_ab3",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_番茄炒鸡蛋_graph.json",
+      "abstract_id": "dish_番茄炒鸡蛋_ph2_ab4",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_番茄炒鸡蛋_graph.json",
+      "abstract_id": "dish_番茄炒鸡蛋_ph3_ab0",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_联调验证鸡肉土豆炖菜20261028B_graph.json",
+      "abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab0",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_联调验证鸡肉土豆炖菜20261028B_graph.json",
+      "abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab1",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_联调验证鸡肉土豆炖菜20261028B_graph.json",
+      "abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph2_ab2",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_联调验证鸡肉土豆炖菜20261028B_graph.json",
+      "abstract_id": "dish_联调验证鸡肉土豆炖菜20261028B_ph3_ab0",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_西红柿炒鸡蛋_graph.json",
+      "abstract_id": "dish_西红柿炒鸡蛋_ph2_ab1",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_酸辣土豆丝_graph.json",
+      "abstract_id": "dish_酸辣土豆丝_ph2_ab1",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_酸辣土豆丝_graph.json",
+      "abstract_id": "dish_酸辣土豆丝_ph2_ab2",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_青椒炒肉丝_graph.json",
+      "abstract_id": "dish_青椒炒肉丝_ph2_ab0",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_青椒炒肉丝_graph.json",
+      "abstract_id": "dish_青椒炒肉丝_ph2_ab1",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_青椒炒肉丝_graph.json",
+      "abstract_id": "dish_青椒炒肉丝_ph2_ab2",
+      "step_id": "s0"
+    },
+    {
+      "file": "dish_青椒炒肉丝_graph.json",
+      "abstract_id": "dish_青椒炒肉丝_ph3_ab0",
+      "step_id": "s0"
+    }
+  ],
+  "phase_mismatch_file_count": 46,
+  "phase_mismatches": [
+    {
+      "file": "dish_冬笋炒肉丝_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配、腌制、焯水"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香焖炒"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_南瓜粉蒸排骨_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "腌排骨、备南瓜"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "营养纯蒸"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "撒葱装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_发酵酸奶_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "消毒容器、混合"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "蒸汽发酵"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "冷藏"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_吉祥如意八宝饭_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "泡米、铺料"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "营养纯蒸（含暂停继续）"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "倒扣装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_和风柚子酱烧鲷鱼_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "调酱、腌鱼"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "预热与烘烤"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_地三鲜_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "煎制、焖炒、勾芡"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_川味烤鱼_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "处理鱼与配菜"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "烤鱼与炒料（含外部炒锅工序）"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "组装装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_干煸豆角_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "折段、切配"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "干煸、炒肉、调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "出锅装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_干豆角炒腊肉_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、泡发"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "出锅装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_意大利水果派_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "打发黄油、和面、整形"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "预热与烘烤"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "切块装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_手撕包菜_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "撕片、调酱汁"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆炒、淋汁"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "出锅装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_枸杞百合蒸鸡_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "切配、腌制"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "营养纯蒸"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "撒葱装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_桃胶雪燕糖水_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "泡发"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "营养纯蒸"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "加枸杞装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_泡椒猪皮_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "去毛、切条、煮制"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_洋葱炒肉片_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热煎炒、调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "出锅装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_清炒小菜_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "炒制调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_清炒山药_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配、泡发、焯水"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "炒制调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_清炒时蔬_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配、浸泡"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制、勾芡"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_清炒油麦菜_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "备料"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_清炒西兰花_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配、焯水、打蛋"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "炒制调味、勾芡"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_港式菠萝包_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "揉面、发酵、包制"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "发酵与烘烤"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "晾凉装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_烤秋刀鱼_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "腌鱼、调汁"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "预热与烘烤"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_焗口蘑配鱼子酱_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "食材预处理"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "预热与烘烤"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "装饰装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_白灼生菜_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "清洗"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "汆烫"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "淋汁装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_笋尖炒肉_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料切配"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制、焖煮"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "出锅装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_糟卤鸭_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "焯水、装碗"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "营养纯蒸"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "冷藏切块"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_脆皮乳鸽_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "白卤水与预处理"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "蒸卤、挂皮、热风烤（含暂停继续）"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_芝士虾仁披萨_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "揉面发酵、备料"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "预热与烘烤"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "切块装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_花旗参炖鸡汤_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "汆水、装煲"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "营养纯蒸"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "调味装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_芹菜炒肉丝_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料切配、腌制"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "出锅装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_苹果烤猪排_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "腌猪排、炒配菜"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "预热与烘烤（含外部炒锅工序）"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_茭白丝炒肉丝_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配、腌制、焯水"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "炒制调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_荷兰豆炒腊肉_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "干煸炒制"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "出锅装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_蒜苗炒腊肉_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料切配"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "煸炒调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_蒜蓉上海青_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配、焯水"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "调酱汁"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "淋汁装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_蒜蓉空心菜_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切段"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制、调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_蒜蓉西兰花_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配、焯水"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制、调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_蚝油包生菜_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "撕片、调汁"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制、淋汁"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_西红柿炒土豆片_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "炒制调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_酱爆茄子_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切块、腌制、炸制"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "炒酱、合炒"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_酸辣土豆肉丝_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切丝、浸泡"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制、调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_醋溜图土豆丝_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切丝、浸泡"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制、调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_青椒炒土豆片_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制、调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_鱼香茄子_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配、调汁"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "炸制、炒制、收汁"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_鸡头米浓汤烩羊肚菌_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备料",
+            "ord": 1,
+            "description": "泡发、切配"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹饪",
+            "ord": 2,
+            "description": "营养纯蒸（含中途加料）"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "出品",
+            "ord": 3,
+            "description": "盛碗装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    },
+    {
+      "file": "dish_黑木耳炒山药_graph.json",
+      "differences": [
+        {
+          "ord": 1,
+          "recorded": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "切配、浸泡"
+          },
+          "current": {
+            "name": "备菜",
+            "ord": 1,
+            "description": "原料清洗、切配、预处理"
+          }
+        },
+        {
+          "ord": 2,
+          "recorded": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "爆香炒制、调味"
+          },
+          "current": {
+            "name": "烹调",
+            "ord": 2,
+            "description": "加热烹制、翻炒煎炸、调味入味的过程"
+          }
+        },
+        {
+          "ord": 3,
+          "recorded": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘"
+          },
+          "current": {
+            "name": "美化",
+            "ord": 3,
+            "description": "装盘、点缀、摆盘"
+          }
+        }
+      ]
+    }
+  ],
+  "intermediate_output_mismatch_count": 8,
+  "intermediate_output_mismatches": [
+    {
+      "dish": "dish_宫保鸡丁",
+      "intermediate_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_宫保鸡丁/04_structured.json",
+      "intermediate_sha256": "sha256:03d02504fcf811a7228f0b38f078086a788cb6d7922faf3171f98eb23a2a8a42",
+      "output_path": "20260707-cooking-v3/Auto_Recipe/data/output/dish_宫保鸡丁_graph.json",
+      "output_sha256": "sha256:20fb25945636206013788a68f7414ff3ad4129882994a3688bf64e8012244e65",
+      "interpretation": "generation mismatch; output is not assumed to be the same pure Compiler generation"
+    },
+    {
+      "dish": "dish_番茄炒鸡蛋",
+      "intermediate_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_番茄炒鸡蛋/04_structured.json",
+      "intermediate_sha256": "sha256:d95cf4389d7d2b0a958e00b765031a8886141e929cf16959533613c7e26194eb",
+      "output_path": "20260707-cooking-v3/Auto_Recipe/data/output/dish_番茄炒鸡蛋_graph.json",
+      "output_sha256": "sha256:18155198f7ecf97c2f9cbc6424bad7cbbccadc60ab2932a5bf83ad243461b90d",
+      "interpretation": "generation mismatch; output is not assumed to be the same pure Compiler generation"
+    },
+    {
+      "dish": "dish_联调验证鸡肉土豆炖菜20261028B",
+      "intermediate_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_联调验证鸡肉土豆炖菜20261028B/04_structured.json",
+      "intermediate_sha256": "sha256:f47d269b19da3e1b6e765952d287ccc3bed1007f2b084410812a5f08e0437963",
+      "output_path": "20260707-cooking-v3/Auto_Recipe/data/output/dish_联调验证鸡肉土豆炖菜20261028B_graph.json",
+      "output_sha256": "sha256:894292eb3a700bc9418c98a183b1da3dcf34e5d0c107ab83532dfab746760c22",
+      "interpretation": "generation mismatch; output is not assumed to be the same pure Compiler generation"
+    },
+    {
+      "dish": "dish_西红柿炒鸡蛋",
+      "intermediate_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_西红柿炒鸡蛋/04_structured.json",
+      "intermediate_sha256": "sha256:cdbda900d33d83bee6f229125da7472c2c9aba7a8d848f842afd93be9a10a606",
+      "output_path": "20260707-cooking-v3/Auto_Recipe/data/output/dish_西红柿炒鸡蛋_graph.json",
+      "output_sha256": "sha256:7aa0baa058241b6c51e70577be185e605310bfb572e07d0aae56ca24245d3624",
+      "interpretation": "generation mismatch; output is not assumed to be the same pure Compiler generation"
+    },
+    {
+      "dish": "dish_酸辣土豆丝",
+      "intermediate_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_酸辣土豆丝/04_structured.json",
+      "intermediate_sha256": "sha256:b9f4dae4f44405d1d0841043dc5768108e855131f0ce8f0e39164bb0f77a3a99",
+      "output_path": "20260707-cooking-v3/Auto_Recipe/data/output/dish_酸辣土豆丝_graph.json",
+      "output_sha256": "sha256:d0b44981701e07e4f1f2cb1ecd0a84e4e53be43e31fd78ba938b690827917c73",
+      "interpretation": "generation mismatch; output is not assumed to be the same pure Compiler generation"
+    },
+    {
+      "dish": "dish_酸辣土豆肉丝",
+      "intermediate_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_酸辣土豆肉丝/04_structured.json",
+      "intermediate_sha256": "sha256:c684dffc4b36d505448c0295cca669d498dace034ebdc73ac246915eaefdd31c",
+      "output_path": "20260707-cooking-v3/Auto_Recipe/data/output/dish_酸辣土豆肉丝_graph.json",
+      "output_sha256": "sha256:50a8ab39fdfb8352b323ae70ac2841c0d6cb177ca965986089e7a6e35363ca6d",
+      "interpretation": "generation mismatch; output is not assumed to be the same pure Compiler generation"
+    },
+    {
+      "dish": "dish_青椒炒肉丝",
+      "intermediate_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_青椒炒肉丝/04_structured.json",
+      "intermediate_sha256": "sha256:077937853a0ea330b4ce29277a97206fd6590728bb574943c691bb84e6e0053e",
+      "output_path": "20260707-cooking-v3/Auto_Recipe/data/output/dish_青椒炒肉丝_graph.json",
+      "output_sha256": "sha256:bc664303ddc4bed40087051adc1f045e0fefb5282527e858d472561262b0fe4f",
+      "interpretation": "generation mismatch; output is not assumed to be the same pure Compiler generation"
+    },
+    {
+      "dish": "dish_韭菜花炒肉",
+      "intermediate_path": "20260707-cooking-v3/Auto_Recipe/data/intermediate/dish_韭菜花炒肉/04_structured.json",
+      "intermediate_sha256": "sha256:94a259fca96aff6364617bd4dadd5ed1ba87af6126da453d0994d4f54c7c10b7",
+      "output_path": "20260707-cooking-v3/Auto_Recipe/data/output/dish_韭菜花炒肉_graph.json",
+      "output_sha256": "sha256:221b88fb08edfcd7a7d1a845dfd447544edb48e2ab2c210ca822a42a7ab4c05e",
+      "interpretation": "generation mismatch; output is not assumed to be the same pure Compiler generation"
+    }
+  ]
+}

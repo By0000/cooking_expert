@@ -1,0 +1,341 @@
+{
+  "schema_version": "V1.2",
+  "dish_id": "dish_蒜蓉上海青",
+  "recipe_name": "蒜蓉上海青",
+  "source_graph_ref": "source_graph.json",
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "焯"
+    },
+    {
+      "dimension": "口味",
+      "value": "清淡"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "ingredients": [
+    {
+      "name": "上海青",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "大蒜",
+      "amount": 30,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒸鱼豉油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "芝麻油",
+      "amount": 5,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "植物油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "root_function": {
+    "function_id": "F_dish_蒜蓉上海青",
+    "name": "蒜蓉上海青",
+    "level": "L0",
+    "kind": "root",
+    "source_ref": {
+      "layer": "L0",
+      "key": "dish_蒜蓉上海青"
+    },
+    "params": {},
+    "inputs": {},
+    "outputs": {},
+    "constraints": {},
+    "children": [
+      {
+        "function_id": "F_dish_蒜蓉上海青_P1",
+        "name": "备菜",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "1"
+        },
+        "params": {
+          "ord": 1,
+          "description": "切配、焯水"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_蒜蓉上海青_P1_A0",
+            "name": "食材预处理",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "1/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_蒜蓉上海青_P1_A0_Ss0",
+                "name": "上海青根部切十字花刀；水烧开至100℃，加盐、植物油，放入上海青茎部焯45s，捞出摆盘。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_蒜蓉上海青_ph1_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "上海青根部切十字花刀；水烧开至100℃，加盐、植物油，放入上海青茎部焯45s，捞出摆盘。",
+                  "actions": [
+                    "切花刀",
+                    "焯水"
+                  ],
+                  "times": [
+                    "45s",
+                    "至100℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "上海青",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "焯好的上海青",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_蒜蓉上海青_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              },
+              {
+                "function_id": "F_dish_蒜蓉上海青_P1_A0_Ss1",
+                "name": "大蒜切末。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_蒜蓉上海青_ph1_ab0/s1"
+                },
+                "params": {
+                  "step_id": "s1",
+                  "name": "大蒜切末。",
+                  "actions": [
+                    "切末"
+                  ],
+                  "times": [],
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "inputs": {
+                  "name": "大蒜",
+                  "category": "ingredient",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "蒜末",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_蒜蓉上海青_ph1_ab0"
+                },
+                "constraints": {
+                  "depends_on": [
+                    "s0"
+                  ]
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_蒜蓉上海青_P2",
+        "name": "烹调",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "2"
+        },
+        "params": {
+          "ord": 2,
+          "description": "调酱汁"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_蒜蓉上海青_P2_A0",
+            "name": "调汁",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "2/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_蒜蓉上海青_P2_A0_Ss0",
+                "name": "锅中加10ml植物油，加热至160℃，放入蒜末翻炒30s；加入盐、水，烧开至沸腾，加入蒸鱼豉油、芝麻油，搅匀成酱汁。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_蒜蓉上海青_ph2_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "锅中加10ml植物油，加热至160℃，放入蒜末翻炒30s；加入盐、水，烧开至沸腾，加入蒸鱼豉油、芝麻油，搅匀成酱汁。",
+                  "actions": [
+                    "加热",
+                    "翻炒",
+                    "调味"
+                  ],
+                  "times": [
+                    "30s",
+                    "至160℃"
+                  ],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "蒜末",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "蒜蓉酱汁",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": "dish_蒜蓉上海青_ph2_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "function_id": "F_dish_蒜蓉上海青_P3",
+        "name": "美化",
+        "level": "L2",
+        "kind": "stage",
+        "source_ref": {
+          "layer": "L2",
+          "key": "3"
+        },
+        "params": {
+          "ord": 3,
+          "description": "淋汁装盘"
+        },
+        "inputs": {},
+        "outputs": {},
+        "constraints": {},
+        "children": [
+          {
+            "function_id": "F_dish_蒜蓉上海青_P3_A0",
+            "name": "装盘",
+            "level": "L3",
+            "kind": "abstract",
+            "source_ref": {
+              "layer": "L3",
+              "key": "3/0"
+            },
+            "params": {},
+            "inputs": {},
+            "outputs": {},
+            "constraints": {},
+            "children": [
+              {
+                "function_id": "F_dish_蒜蓉上海青_P3_A0_Ss0",
+                "name": "将酱汁淋在上海青上。",
+                "level": "L4",
+                "kind": "leaf",
+                "source_ref": {
+                  "layer": "L4",
+                  "key": "dish_蒜蓉上海青_ph3_ab0/s0"
+                },
+                "params": {
+                  "step_id": "s0",
+                  "name": "将酱汁淋在上海青上。",
+                  "actions": [
+                    "淋汁",
+                    "装盘"
+                  ],
+                  "times": [],
+                  "depends_on": []
+                },
+                "inputs": {
+                  "name": "蒜蓉酱汁",
+                  "category": "intermediate",
+                  "source": "",
+                  "produced_in": ""
+                },
+                "outputs": {
+                  "name": "蒜蓉上海青成品",
+                  "category": "dish",
+                  "source": "",
+                  "produced_in": "dish_蒜蓉上海青_ph3_ab0"
+                },
+                "constraints": {
+                  "depends_on": []
+                },
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "before": {
+    "assets": 1617,
+    "revisions": 1617,
+    "graph_projections": 48,
+    "edges": 140
+  },
+  "after": {
+    "assets": 1617,
+    "revisions": 1617,
+    "graph_projections": 48,
+    "edges": 140
+  },
+  "duplicate_assets": 0,
+  "existing_revisions_and_blobs_unchanged": true
+}

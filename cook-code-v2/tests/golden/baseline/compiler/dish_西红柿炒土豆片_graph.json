@@ -1,0 +1,262 @@
+{
+  "dish": {
+    "dish_id": "dish_西红柿炒土豆片",
+    "name": "西红柿炒土豆片"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "小土豆",
+      "amount": 240,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "西红柿",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "酱油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "葱",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "番茄酱",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "食用油",
+      "amount": 15,
+      "unit": "ml",
+      "category": "ingredient"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "酸甜"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "切配"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "炒制调味"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_西红柿炒土豆片_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "土豆削皮洗净切片；西红柿切块，葱切葱花。",
+        "actions": [
+          "切片",
+          "切块",
+          "切葱花"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "土豆",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "土豆片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒土豆片_ph1_ab0"
+        }
+      }
+    ],
+    "dish_西红柿炒土豆片_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅烧至180℃，加入15ml食用油；放入葱花，翻炒15s。",
+        "actions": [
+          "加热",
+          "翻炒"
+        ],
+        "times": [
+          "15s",
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "葱",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "爆香底料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒土豆片_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "放入土豆片，翻炒60s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "60s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "土豆片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的土豆片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒土豆片_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "放入西红柿，翻炒60s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "60s"
+        ],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "西红柿",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的西红柿土豆",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒土豆片_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s3",
+        "name": "放入酱油、盐，翻炒均匀；放入番茄酱，炒60s；再翻炒60s，出锅。",
+        "actions": [
+          "调味",
+          "翻炒",
+          "出锅"
+        ],
+        "times": [
+          "60s",
+          "60s"
+        ],
+        "depends_on": [
+          "s2"
+        ],
+        "input_state": {
+          "name": "酱油",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "西红柿炒土豆片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_西红柿炒土豆片_ph2_ab0"
+        }
+      }
+    ],
+    "dish_西红柿炒土豆片_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "西红柿炒土豆片",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "西红柿炒土豆片成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_西红柿炒土豆片_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

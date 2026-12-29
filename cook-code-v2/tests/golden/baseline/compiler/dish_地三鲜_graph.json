@@ -1,0 +1,277 @@
+{
+  "dish": {
+    "dish_id": "dish_地三鲜",
+    "name": "地三鲜"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "土豆",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "茄子",
+      "amount": 150,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "青椒",
+      "amount": 80,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "水淀粉",
+      "amount": 50,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 3,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "鸡精",
+      "amount": 2,
+      "unit": "g",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "东北菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "切配"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "煎制、焖炒、勾芡"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_地三鲜_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "茄子切滚刀块，青椒切块，土豆切厚片。",
+        "actions": [
+          "切块",
+          "切片"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "茄子",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "茄块",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_地三鲜_ph1_ab0"
+        }
+      }
+    ],
+    "dish_地三鲜_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅中加热15ml油至180℃，放入茄子、土豆、青椒煎120s，捞出备用。",
+        "actions": [
+          "加热",
+          "煎"
+        ],
+        "times": [
+          "120s",
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "茄块",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "煎好的蔬菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_地三鲜_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "锅中留10ml底油至200℃，倒入煎好的蔬菜快速翻炒30s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "30s",
+          "至200℃"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "煎好的蔬菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "翻炒的蔬菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_地三鲜_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "加入30ml水，焖60s。",
+        "actions": [
+          "焖"
+        ],
+        "times": [
+          "60s"
+        ],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "水",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "焖的蔬菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_地三鲜_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s3",
+        "name": "加入盐、鸡精，翻炒均匀。",
+        "actions": [
+          "调味",
+          "翻炒"
+        ],
+        "times": [],
+        "depends_on": [
+          "s2"
+        ],
+        "input_state": {
+          "name": "盐",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "调味的蔬菜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_地三鲜_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s4",
+        "name": "倒入水淀粉，翻炒至汤汁浓稠，出锅。",
+        "actions": [
+          "勾芡",
+          "翻炒",
+          "出锅"
+        ],
+        "times": [],
+        "depends_on": [
+          "s3"
+        ],
+        "input_state": {
+          "name": "水淀粉",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "地三鲜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_地三鲜_ph2_ab0"
+        }
+      }
+    ],
+    "dish_地三鲜_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "装盘。",
+        "actions": [
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "地三鲜",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "地三鲜成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_地三鲜_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

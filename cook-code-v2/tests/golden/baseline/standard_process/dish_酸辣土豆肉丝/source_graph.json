@@ -1,0 +1,372 @@
+{
+  "dish": {
+    "dish_id": "dish_酸辣土豆肉丝",
+    "name": "酸辣土豆肉丝"
+  },
+  "device_type": "robot",
+  "ingredients": [
+    {
+      "name": "青椒",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "醋",
+      "amount": 30,
+      "unit": "ml",
+      "category": "seasoning"
+    },
+    {
+      "name": "盐",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "味精",
+      "amount": 5,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "白砂糖",
+      "amount": 30,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "土豆",
+      "amount": 200,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "蒜",
+      "amount": 10,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "干辣椒",
+      "amount": 4,
+      "unit": "g",
+      "category": "seasoning"
+    },
+    {
+      "name": "姜",
+      "amount": 5,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "猪肉",
+      "amount": 100,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "洋葱",
+      "amount": 50,
+      "unit": "g",
+      "category": "ingredient"
+    },
+    {
+      "name": "食用油",
+      "amount": 30,
+      "unit": "ml",
+      "category": "ingredient"
+    },
+    {
+      "name": "生抽",
+      "amount": 10,
+      "unit": "ml",
+      "category": "seasoning"
+    }
+  ],
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "川菜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "口味",
+      "value": "酸辣"
+    },
+    {
+      "dimension": "难度",
+      "value": "中等"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "切丝、浸泡"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "爆香炒制、调味"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材预处理"
+      }
+    ],
+    "2": [
+      {
+        "name": "炒制与调味"
+      }
+    ],
+    "3": [
+      {
+        "name": "装盘"
+      }
+    ]
+  },
+  "steps": {
+    "dish_酸辣土豆肉丝_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "土豆切丝，泡水5分钟；猪肉切丝，青椒切丝，洋葱切丝，蒜切末，姜切片，干辣椒切段。",
+        "actions": [
+          "切丝",
+          "切片",
+          "切段",
+          "切末",
+          "浸泡"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "土豆",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "土豆丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_酸辣土豆肉丝_ph1_ab0"
+        }
+      }
+    ],
+    "dish_酸辣土豆肉丝_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "热锅，加入30ml食用油，加热至180℃。",
+        "actions": [
+          "加热"
+        ],
+        "times": [
+          "至180℃"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "食用油",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "热油",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_酸辣土豆肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s1",
+        "name": "放入蒜末、姜片、干辣椒段，爆香30s。",
+        "actions": [
+          "爆香"
+        ],
+        "times": [
+          "30s"
+        ],
+        "depends_on": [
+          "s0"
+        ],
+        "input_state": {
+          "name": "蒜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "爆香底料",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_酸辣土豆肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s2",
+        "name": "放入猪肉丝，翻炒60s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "60s"
+        ],
+        "depends_on": [
+          "s1"
+        ],
+        "input_state": {
+          "name": "猪肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒散的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_酸辣土豆肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s3",
+        "name": "放入青椒丝、洋葱丝，翻炒60s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "60s"
+        ],
+        "depends_on": [
+          "s2"
+        ],
+        "input_state": {
+          "name": "青椒丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的椒丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_酸辣土豆肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s4",
+        "name": "放入土豆丝，翻炒30s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "30s"
+        ],
+        "depends_on": [
+          "s3"
+        ],
+        "input_state": {
+          "name": "土豆丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "炒制的土豆丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_酸辣土豆肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s5",
+        "name": "加入盐、味精、白砂糖、白醋、生抽、水，翻炒均匀30s。",
+        "actions": [
+          "调味",
+          "翻炒"
+        ],
+        "times": [
+          "30s"
+        ],
+        "depends_on": [
+          "s4"
+        ],
+        "input_state": {
+          "name": "白砂糖",
+          "category": "seasoning",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "调味的土豆肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_酸辣土豆肉丝_ph2_ab0"
+        }
+      },
+      {
+        "step_id": "s6",
+        "name": "继续翻炒至土豆丝熟透，约120s。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "120s"
+        ],
+        "depends_on": [
+          "s5"
+        ],
+        "input_state": {
+          "name": "调味的土豆肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "酸辣土豆肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_酸辣土豆肉丝_ph2_ab0"
+        }
+      }
+    ],
+    "dish_酸辣土豆肉丝_ph3_ab0": [
+      {
+        "step_id": "s0",
+        "name": "盛出装盘。",
+        "actions": [
+          "盛出",
+          "装盘"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "酸辣土豆肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "酸辣土豆肉丝成品",
+          "category": "dish",
+          "source": "",
+          "produced_in": "dish_酸辣土豆肉丝_ph3_ab0"
+        }
+      }
+    ]
+  }
+}

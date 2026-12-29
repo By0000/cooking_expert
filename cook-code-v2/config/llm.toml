@@ -1,0 +1,17 @@
+[providers]
+# Provider credentials are supplied only by secrets.toml or environment at runtime.
+# Keep this committed template empty.
+
+
+[providers.deepseek]
+kind = "openai_compat"
+model = "deepseek-v4-flash"
+base_url = "https://api.deepseek.com"
+
+[routing]
+agent = "deepseek"
+standardize = "deepseek"
+classify = "deepseek"
+refine = "deepseek"
+structure = "deepseek"
+standard_process = "deepseek"

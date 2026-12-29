@@ -1,0 +1,198 @@
+{
+  "tags": [
+    {
+      "dimension": "菜系",
+      "value": "家常菜"
+    },
+    {
+      "dimension": "口味",
+      "value": "咸鲜"
+    },
+    {
+      "dimension": "技法",
+      "value": "炒"
+    },
+    {
+      "dimension": "场景",
+      "value": "家常"
+    },
+    {
+      "dimension": "难度",
+      "value": "简单"
+    }
+  ],
+  "phases": [
+    {
+      "name": "备菜",
+      "ord": 1,
+      "description": "原料清洗、切配、预处理"
+    },
+    {
+      "name": "烹调",
+      "ord": 2,
+      "description": "加热烹制、翻炒煎炸、调味入味的过程"
+    },
+    {
+      "name": "美化",
+      "ord": 3,
+      "description": "装盘、点缀、摆盘"
+    }
+  ],
+  "abstracts": {
+    "1": [
+      {
+        "name": "食材准备与猪肉腌制",
+        "_abstract_id": "dish_韭菜花炒肉_ph1_ab0"
+      }
+    ],
+    "2": [
+      {
+        "name": "爆香蒜末",
+        "_abstract_id": "dish_韭菜花炒肉_ph2_ab0"
+      },
+      {
+        "name": "翻炒肉丝",
+        "_abstract_id": "dish_韭菜花炒肉_ph2_ab1"
+      },
+      {
+        "name": "炒制韭菜花调味",
+        "_abstract_id": "dish_韭菜花炒肉_ph2_ab2"
+      }
+    ]
+  },
+  "steps": {
+    "dish_韭菜花炒肉_ph1_ab0": [
+      {
+        "step_id": "s0",
+        "name": "韭菜花洗净切段，姜切丝，蒜切末。",
+        "actions": [
+          "洗净",
+          "切段",
+          "切丝",
+          "切末"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "韭菜花",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "韭菜花段",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_韭菜花炒肉_ph1_ab0"
+        },
+        "_llm_depends_on_hint": ""
+      },
+      {
+        "step_id": "s1",
+        "name": "猪肉切丝，加入1g盐、5ml生抽、5g淀粉和5ml清水，搅拌均匀腌制900s。",
+        "actions": [
+          "切丝",
+          "腌制",
+          "搅拌"
+        ],
+        "times": [
+          "900秒"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "猪肉",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "腌制好的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_韭菜花炒肉_ph1_ab0"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_韭菜花炒肉_ph2_ab0": [
+      {
+        "step_id": "s0",
+        "name": "锅加热至180℃，倒入15ml食用油，蒜末爆香。",
+        "actions": [
+          "加热",
+          "倒入",
+          "爆香"
+        ],
+        "times": [],
+        "depends_on": [],
+        "input_state": {
+          "name": "蒜",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "蒜末",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_韭菜花炒肉_ph2_ab0"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_韭菜花炒肉_ph2_ab1": [
+      {
+        "step_id": "s0",
+        "name": "倒入肉丝翻炒至变色，约需翻炒60秒。",
+        "actions": [
+          "翻炒"
+        ],
+        "times": [
+          "60秒"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "腌制好的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "腌制好的肉丝",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_韭菜花炒肉_ph2_ab1"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ],
+    "dish_韭菜花炒肉_ph2_ab2": [
+      {
+        "step_id": "s0",
+        "name": "倒入韭菜花在180°C下翻炒，加入5ml清水、1g盐、5ml生抽翻炒60s。",
+        "actions": [
+          "翻炒",
+          "加入"
+        ],
+        "times": [
+          "60s"
+        ],
+        "depends_on": [],
+        "input_state": {
+          "name": "韭菜花",
+          "category": "ingredient",
+          "source": "",
+          "produced_in": ""
+        },
+        "output_state": {
+          "name": "韭菜花段",
+          "category": "intermediate",
+          "source": "",
+          "produced_in": "dish_韭菜花炒肉_ph2_ab2"
+        },
+        "_llm_depends_on_hint": ""
+      }
+    ]
+  },
+  "_structure_issues": []
+}
